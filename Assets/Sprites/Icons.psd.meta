@@ -110,7 +110,175 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Player_Luffy
+      name: player_Luffy
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2a6131a527bcb74fa9863afa6c63587
+      internalID: -1324520413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player_Teach
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b3141f6e311970408a0fcac3089fbe3
+      internalID: 1901969426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player_Shanks
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cce38acd75483de499238960e6d9027d
+      internalID: 208735472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player_Buggy
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1280
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f0f32567104d5045b0f6d5c17d0f9c2
+      internalID: 1062043403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player_Edward
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73a5c00d1a62e4b43b0adfe93c627516
+      internalID: -1314451874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player_Charlotte
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9de3f465309341c41b7ef7c07f6263ff
+      internalID: 1391153924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player_Kaido
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 585207486db9e964e84f68231aac18b4
+      internalID: -63472832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: player_Roger
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39984549e9544bf4d90369f60337e89b
+      internalID: 1122495896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: select_Luffy
       rect:
         serializedVersion: 2
         x: 0
@@ -124,14 +292,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b62c4edbc2e29e2449beca162301ebe3
-      internalID: 636160229
+      spriteID: aabc0b060a6e2634d9d2ac922d5397a9
+      internalID: 775594633
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Teach
+      name: select_Teach
       rect:
         serializedVersion: 2
         x: 256
@@ -145,14 +313,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ed48ef7c8540b7b41a108cce1365baf8
-      internalID: 992883018
+      spriteID: a02fb6b366f02b3438e0e469182032c8
+      internalID: -546987478
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Shanks
+      name: select_Shanks
       rect:
         serializedVersion: 2
         x: 512
@@ -166,14 +334,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 59cb6bc9fa41087469e5562acd9125c4
-      internalID: 323577004
+      spriteID: 68765c9b5db9b124586c99716f59b6d9
+      internalID: 1847549540
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Buggy
+      name: select_Buggy
       rect:
         serializedVersion: 2
         x: 768
@@ -187,14 +355,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 35743182e7a083f4f817b18863180f44
-      internalID: -2131985468
+      spriteID: e16a80519fac8df4daf9200bf2842024
+      internalID: -1062149399
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Edward
+      name: select_Edward
       rect:
         serializedVersion: 2
         x: 0
@@ -208,14 +376,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 47727315dae353c408128afa919be627
-      internalID: 1896432040
+      spriteID: e33c6bad077baed43b4c9202240584d0
+      internalID: -671056693
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Charlotte
+      name: select_Charlotte
       rect:
         serializedVersion: 2
         x: 256
@@ -229,14 +397,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 611f6c448fd618e4aa5ea7e53d27ab34
-      internalID: -1022171161
+      spriteID: 5d24f492ceb66884381672100637a2cc
+      internalID: 194859186
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Kaido
+      name: select_Kaido
       rect:
         serializedVersion: 2
         x: 512
@@ -250,14 +418,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 915acdd12116cfb4590b5117f8dceee8
-      internalID: 666932585
+      spriteID: 01621c4e93719934f99cc8a2af9816bb
+      internalID: 1830679992
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Player_Roger
+      name: select_Roger
       rect:
         serializedVersion: 2
         x: 768
@@ -271,14 +439,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: df0358bb5e9eb6c44a808de8ff4c00c5
-      internalID: 1779032823
+      spriteID: f8682584183e1c74dab8bf33d5552b0a
+      internalID: 660706646
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Icon_Luffy
+      name: logo_Luffy
       rect:
         serializedVersion: 2
         x: 0
@@ -292,14 +460,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f79804cfb13b322458a9c73df7ab3f31
-      internalID: 1077802006
+      spriteID: dcb76ea703eb37d478bae9661bc6be21
+      internalID: -1296827221
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Icon_Teach
+      name: logo_Teach
       rect:
         serializedVersion: 2
         x: 256
@@ -313,14 +481,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 59699ef6ba65a8744918188496c644a3
-      internalID: 1620192967
+      spriteID: 3a2a96e52c03cf04dab5640fa132913f
+      internalID: -192709018
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Icon_Shanks
+      name: logo_Shanks
       rect:
         serializedVersion: 2
         x: 512
@@ -334,14 +502,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 86b856b95c6d923418158eba636a1986
-      internalID: -1151834818
+      spriteID: e87838d41133d604c86f13862fb3302a
+      internalID: 1842575097
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Icon_Buggy
+      name: logo_Buggy
       rect:
         serializedVersion: 2
         x: 768
@@ -355,14 +523,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 919eaafeeeec0bf4ca0572da536a3f15
-      internalID: -140546670
+      spriteID: 2cb7b9f6f5bc09b4d81922ec81d3e72d
+      internalID: -1288662460
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Icon_Edward
+      name: logo_Edward
       rect:
         serializedVersion: 2
         x: 0
@@ -376,14 +544,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8dff8a56fe2258c4aabff0543034242e
-      internalID: -1332978290
+      spriteID: 9aeb84c2e844f754b9c771c2caa18c88
+      internalID: 1115437400
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Icon_Charlotte
+      name: logo_Charlotte
       rect:
         serializedVersion: 2
         x: 256
@@ -397,14 +565,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 12fa19b86d4fe05478586b3cf67040fc
-      internalID: 2002896951
+      spriteID: 2a3998f154bcfb347805fb8239400a74
+      internalID: -306946953
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Icon_Kaido
+      name: logo_Kaido
       rect:
         serializedVersion: 2
         x: 512
@@ -418,14 +586,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5e295b986ccf5324883d241b88ea3b5f
-      internalID: 1205447455
+      spriteID: 941b5609cf237e34da18eae2f32b724a
+      internalID: 2032479495
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Icon_Roger
+      name: logo_Roger
       rect:
         serializedVersion: 2
         x: 768
@@ -439,8 +607,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 70ded9a623a727843a6f1efbbae3c69e
-      internalID: -448390187
+      spriteID: 4f75225d08a9f8e4a92a56dd7824d626
+      internalID: -370519759
       vertices: []
       indices: 
       edges: []
@@ -456,22 +624,30 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      Icon_Buggy: -140546670
-      Icon_Charlotte: 2002896951
-      Icon_Edward: -1332978290
-      Icon_Kaido: 1205447455
-      Icon_Luffy: 1077802006
-      Icon_Roger: -448390187
-      Icon_Shanks: -1151834818
-      Icon_Teach: 1620192967
-      Player_Buggy: -2131985468
-      Player_Charlotte: -1022171161
-      Player_Edward: 1896432040
-      Player_Kaido: 666932585
-      Player_Luffy: 636160229
-      Player_Roger: 1779032823
-      Player_Shanks: 323577004
-      Player_Teach: 992883018
+      logo_Buggy: -1288662460
+      logo_Charlotte: -306946953
+      logo_Edward: 1115437400
+      logo_Kaido: 2032479495
+      logo_Luffy: -1296827221
+      logo_Roger: -370519759
+      logo_Shanks: 1842575097
+      logo_Teach: -192709018
+      player_Buggy: 1062043403
+      player_Charlotte: 1391153924
+      player_Edward: -1314451874
+      player_Kaido: -63472832
+      player_Luffy: -1324520413
+      player_Roger: 1122495896
+      player_Shanks: 208735472
+      player_Teach: 1901969426
+      select_Buggy: -1062149399
+      select_Charlotte: 194859186
+      select_Edward: -671056693
+      select_Kaido: 1830679992
+      select_Luffy: 775594633
+      select_Roger: 660706646
+      select_Shanks: 1847549540
+      select_Teach: -546987478
   mipmapLimitGroupName: 
   pSDRemoveMatte: 1
   userData: 
