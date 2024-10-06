@@ -1,0 +1,241 @@
+fileFormatVersion: 2
+guid: e6207c7e246abe14ebb228be8cf367b2
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: logo_op_alt
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 384
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c736d544144c94f44b3ae506ae414ebc
+      internalID: 1052229523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_op_alt_bw
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 384
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a2812e6848ab484698ab41d9752a8c7
+      internalID: -1319568799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_OP
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 1280
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bf2491cdebf5874f9597ccf73c00013
+      internalID: 551077246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 978f408397cec4c4c91a47d132253f96
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      logo_OP: 551077246
+      logo_op_alt: 1052229523
+      logo_op_alt_bw: -1319568799
+      opm_Logos_1: 619565826
+      opm_Logos_10: -1888937561
+      opm_Logos_11: 690507895
+      opm_Logos_12: -64497803
+      opm_Logos_13: -993217345
+      opm_Logos_14: -2143012140
+      opm_Logos_15: -433812517
+      opm_Logos_16: -1022337125
+      opm_Logos_17: 1758019997
+      opm_Logos_18: 1192764010
+      opm_Logos_19: -689841360
+      opm_Logos_2: 319935693
+      opm_Logos_20: 926963852
+      opm_Logos_21: -258619494
+      opm_Logos_22: 799662146
+      opm_Logos_23: 450131649
+      opm_Logos_24: -2035658082
+      opm_Logos_25: -1947347516
+      opm_Logos_26: -1099307833
+      opm_Logos_27: 2039154458
+      opm_Logos_28: -2077297877
+      opm_Logos_29: 1899211560
+      opm_Logos_3: 1045820218
+      opm_Logos_30: -1520586646
+      opm_Logos_31: 673391612
+      opm_Logos_32: -604228234
+      opm_Logos_33: -802871653
+      opm_Logos_34: -1898963179
+      opm_Logos_35: 1361949441
+      opm_Logos_36: 911594561
+      opm_Logos_37: 1043053035
+      opm_Logos_38: 1568232529
+      opm_Logos_39: 1286374829
+      opm_Logos_4: 1038437864
+      opm_Logos_41: 812473775
+      opm_Logos_42: -1257926919
+      opm_Logos_44: -1894115507
+      opm_Logos_45: 325196850
+      opm_Logos_46: 522458177
+      opm_Logos_47: -380456671
+      opm_Logos_48: 438038095
+      opm_Logos_49: 1380107020
+      opm_Logos_5: -1466016588
+      opm_Logos_50: 534490562
+      opm_Logos_6: 983129083
+      opm_Logos_7: 1201423019
+      opm_Logos_8: 2101191710
+      opm_Logos_9: -833441548
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
