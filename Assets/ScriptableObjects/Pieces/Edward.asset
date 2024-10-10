@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1122d42a43cfe141929cf1d5f502e90, type: 3}
+  m_Name: Edward
+  m_EditorClassIdentifier: 
+  playerPiece: 4
+  playerPieceName: EDWARD NEWGATE
+  playerPieceNameFontSize: 30
+  playerPieceArtActive: {fileID: -1314451874, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
+  playerPieceArtDeActive: {fileID: -671056693, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
+  playerPieceFlag: {fileID: 1115437400, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
+  playerPiecePortrait: {fileID: -136439104, guid: 64268db5ce146c84ba52484a611826e6, type: 3}
+  playerPieceDescription: Edward "Whitebeard" Newgate, Glass Cannon
+  playerPieceHP: 5
+  playerPieceATK: 2
+  playerPieceDEF: 1
+  playerPieceEvade: 0
+  playerPieceModel: {fileID: 0}

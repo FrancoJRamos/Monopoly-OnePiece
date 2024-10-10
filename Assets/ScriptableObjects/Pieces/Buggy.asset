@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1122d42a43cfe141929cf1d5f502e90, type: 3}
+  m_Name: Buggy
+  m_EditorClassIdentifier: 
+  playerPiece: 0
+  playerPieceName: BUGGY THE CLOWN
+  playerPieceNameFontSize: 30
+  playerPieceArtActive: {fileID: 1062043403, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
+  playerPieceArtDeActive: {fileID: -1062149399, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
+  playerPieceFlag: {fileID: -1288662460, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
+  playerPiecePortrait: {fileID: 375573899, guid: 64268db5ce146c84ba52484a611826e6, type: 3}
+  playerPieceDescription: '"Star Clown" Buggy, evade tank'
+  playerPieceHP: 7
+  playerPieceATK: -1
+  playerPieceDEF: -1
+  playerPieceEvade: 2
+  playerPieceModel: {fileID: 0}

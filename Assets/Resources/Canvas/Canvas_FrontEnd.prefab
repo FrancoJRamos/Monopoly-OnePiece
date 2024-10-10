@@ -133,8 +133,9 @@ GameObject:
   - component: {fileID: 8925484287235115130}
   - component: {fileID: 1778346987267910558}
   - component: {fileID: 4121864802074654838}
+  - component: {fileID: 762505987776223765}
   m_Layer: 5
-  m_Name: canvas_FrontEnd
+  m_Name: Canvas_FrontEnd
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -226,6 +227,18 @@ MonoBehaviour:
   m_BlockingMask:
     serializedVersion: 2
     m_Bits: 4294967295
+--- !u!114 &762505987776223765
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 885287254822786965}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ba261bf0b74f91478ddafe211e802d1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1024690668041090815
 GameObject:
   m_ObjectHideFlags: 0
@@ -1142,7 +1155,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 4156490426183725921}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 762505987776223765}
+        m_TargetAssemblyTypeName: FrontEnd, Assembly-CSharp
+        m_MethodName: OnPlayNowClicked
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &3034147806807023159
 GameObject:
   m_ObjectHideFlags: 0
@@ -2652,7 +2677,7 @@ MonoBehaviour:
     m_PressedTrigger: Pressed
     m_SelectedTrigger: Selected
     m_DisabledTrigger: Disabled
-  m_Interactable: 0
+  m_Interactable: 1
   m_TargetGraphic: {fileID: 7696902499701905802}
   m_OnClick:
     m_PersistentCalls:
@@ -2694,10 +2719,10 @@ RectTransform:
   m_Father: {fileID: 7925832501190273736}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 1024, y: 1024}
-  m_Pivot: {x: 0, y: 1}
+  m_SizeDelta: {x: 0, y: 578.6758}
+  m_Pivot: {x: 0.5, y: 1}
 --- !u!114 &3988651404884683189
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2711,17 +2736,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Padding:
-    m_Left: 48
+    m_Left: 0
     m_Right: 0
-    m_Top: 94
+    m_Top: -178
     m_Bottom: 0
-  m_ChildAlignment: 0
+  m_ChildAlignment: 4
   m_StartCorner: 0
   m_StartAxis: 0
-  m_CellSize: {x: 315, y: 315}
-  m_Spacing: {x: 72.5, y: 114.5}
+  m_CellSize: {x: 275, y: 275}
+  m_Spacing: {x: 200, y: 0}
   m_Constraint: 1
-  m_ConstraintCount: 2
+  m_ConstraintCount: 4
 --- !u!222 &1873762437993062660
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -2795,7 +2820,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 1788475248, guid: 2fca1c3304ad35f418a9af078dc471e1, type: 3}
+  m_Sprite: {fileID: 201834814, guid: 61f48d58a4e6a544181b1465e5b00e56, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1

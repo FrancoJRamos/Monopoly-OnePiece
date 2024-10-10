@@ -1,0 +1,10 @@
+using UnityEngine;
+
+[CreateAssetMenu(fileName ="New Reference",menuName ="Create Reference")]
+public class soReference : ScriptableObject
+{
+    [NamedArray(typeof(ePlayerPiece))] public soPlayerPiece[] playerPieces; //make an array of player pieces, to be initiallized in unity
+    [NamedArray(typeof(ePlayerType))] public soPlayerType[] playerTypes;    //make an array of player types, to be initialized in unity
+    public Color[] playerColors;                                          //update color from an so array or from the player piece
+
+}
