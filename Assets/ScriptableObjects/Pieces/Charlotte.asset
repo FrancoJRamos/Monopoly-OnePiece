@@ -19,7 +19,8 @@ MonoBehaviour:
   playerPieceArtDeActive: {fileID: 194859186, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
   playerPieceFlag: {fileID: -306946953, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
   playerPiecePortrait: {fileID: 82242916, guid: 64268db5ce146c84ba52484a611826e6, type: 3}
-  playerPieceDescription: '"Big Mom" Defense Tank'
+  playerPieceDescriptionHeader: CHARLOTTE "BIG MOM" LINLIN
+  playerPieceDescriptionBody: def tank
   playerPieceHP: 7
   playerPieceATK: -1
   playerPieceDEF: 2

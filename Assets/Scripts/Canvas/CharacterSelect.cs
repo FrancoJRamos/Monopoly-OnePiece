@@ -16,6 +16,6 @@ public class CharacterSelect : MonoBehaviour
 
     public void OnPlayerPieceClicked()
     {
-        Debug.Log("<color=yellow>Player Piece Clicked");
+        Debug.Log("<color=yellow>Player Piece(Character Select) Clicked");
     }
 }

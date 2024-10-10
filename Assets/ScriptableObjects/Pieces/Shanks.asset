@@ -19,7 +19,8 @@ MonoBehaviour:
   playerPieceArtDeActive: {fileID: 1847549540, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
   playerPieceFlag: {fileID: 1842575097, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
   playerPiecePortrait: {fileID: -2091621268, guid: 64268db5ce146c84ba52484a611826e6, type: 3}
-  playerPieceDescription: '"Red Hair" Shanks All Around'
+  playerPieceDescriptionHeader: '"RED-HAIR" SHANKS'
+  playerPieceDescriptionBody: all around
   playerPieceHP: 10
   playerPieceATK: -1
   playerPieceDEF: 0

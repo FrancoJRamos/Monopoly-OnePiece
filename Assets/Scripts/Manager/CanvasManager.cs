@@ -2,11 +2,11 @@ using UnityEngine;
 
 public class CanvasManager : MonoBehaviour
 {
-    public static CanvasManager Instance;
+    public static CanvasManager instance;
 
     private void Awake()
     {
-        Instance = this;
+        instance = this;
     }
 
     public void ShowCanvasFrontEnd()

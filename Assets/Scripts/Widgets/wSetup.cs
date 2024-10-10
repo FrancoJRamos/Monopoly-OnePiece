@@ -30,28 +30,45 @@ public class wSetup : MonoBehaviour
 
         //update button assets
         ShowButton();
-        //update color?
+        //update color
         SetColor();
     }
 
     public void OnPieceClicked()
     {
-        Debug.Log("<color=yellow>Player Piece clicked");
-        CanvasManager.Instance.ShowCanvasCharacterSelect();
+        Debug.Log("<color=yellow>Player Piece(wSetup) clicked");
+        //CanvasManager.instance.ShowCanvasCharacterSelect();
+
+        thisPlayer.IncrementPlayerPiece();
+        ShowButton();
+        if (PlayerManager.instance.CheckForDupePieces(thisPlayer.playerIndex))
+        {
+            OnPieceClicked();
+        }
+    }
+
+    public void OnPieceSelected()
+    {
+        //coming from character select to update setup screen?
+
     }
 
     public void OnTypeClicked()
     {
         thisPlayer.IncrementPlayerType();
         ShowButton();
-
+        GetComponentInParent<Setup>().CheckForPlayButton();
+        if (PlayerManager.instance.CheckForDupePieces(thisPlayer.playerIndex))
+        {
+            OnPieceClicked();
+        }
     }
 
     public void SetColor()
     {
         foreach (Image i in buttons)
         {
-
+            i.color = thisPlayer.playerColor;
         }
     }
     public void ShowButton()
@@ -60,6 +77,7 @@ public class wSetup : MonoBehaviour
         pieceText.text = thisPlayer.so_PlayerPiece.playerPieceName;
         typeImage.sprite = thisPlayer.so_PlayerType.playerTypeArt;
         typeText.text = thisPlayer.so_PlayerType.playerTypeName;
+        pieceText.fontSize = thisPlayer.so_PlayerPiece.playerPieceNameFontSize;
 
         if(thisPlayer.so_PlayerType.playerType == ePlayerType.none)
         {

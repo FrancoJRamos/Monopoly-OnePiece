@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 4121864802074654838}
   - component: {fileID: 6668518813692112722}
   m_Layer: 5
-  m_Name: Canvas_Setup
+  m_Name: canvas_Setup
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -321,7 +321,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 265657026, guid: a340a7b6033038a44a829398683403ee, type: 3}
+  m_Sprite: {fileID: 88086650, guid: 61f48d58a4e6a544181b1465e5b00e56, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2073,7 +2073,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: dafec60ce4f30184ebdeb850d125cf1b, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 449114b1d5df55d4d954d6b0421b6147, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1

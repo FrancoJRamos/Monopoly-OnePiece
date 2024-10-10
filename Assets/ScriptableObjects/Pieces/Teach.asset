@@ -19,7 +19,8 @@ MonoBehaviour:
   playerPieceArtDeActive: {fileID: -546987478, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
   playerPieceFlag: {fileID: -192709018, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
   playerPiecePortrait: {fileID: 1098524059, guid: 64268db5ce146c84ba52484a611826e6, type: 3}
-  playerPieceDescription: Marshall D. "Blackbeard" Teach Trap Specialist
+  playerPieceDescriptionHeader: MARSHALL D. "BLACKBEARD" TEACH
+  playerPieceDescriptionBody: trap specialist
   playerPieceHP: 5
   playerPieceATK: 0
   playerPieceDEF: 1

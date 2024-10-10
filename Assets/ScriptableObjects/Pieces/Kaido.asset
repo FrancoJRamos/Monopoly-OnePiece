@@ -19,7 +19,8 @@ MonoBehaviour:
   playerPieceArtDeActive: {fileID: 1830679992, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
   playerPieceFlag: {fileID: 2032479495, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
   playerPiecePortrait: {fileID: 186354605, guid: 64268db5ce146c84ba52484a611826e6, type: 3}
-  playerPieceDescription: '"King of Beasts" Kaido Offense Specialist'
+  playerPieceDescriptionHeader: KAIDO "KING OF THE BEASTS"
+  playerPieceDescriptionBody: offense specialist
   playerPieceHP: 7
   playerPieceATK: 2
   playerPieceDEF: -1

@@ -2,12 +2,12 @@ using UnityEngine;
 
 public class GameManager : MonoBehaviour
 {
-    public static GameManager Instance;
+    public static GameManager instance;
     public soReference so_ref;
 
     private void Awake()
     {
-        Instance = this;
+        instance = this;
     }
 
     private void Start()
@@ -16,8 +16,8 @@ public class GameManager : MonoBehaviour
 
         //set volume to 1
         //create your players
-        PlayerManager.Instance.CreatePlayers();
+        PlayerManager.instance.CreatePlayers();
         //load front end1
-        CanvasManager.Instance.ShowCanvasFrontEnd();
+        CanvasManager.instance.ShowCanvasFrontEnd();
     }
 }

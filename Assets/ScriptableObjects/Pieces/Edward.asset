@@ -19,7 +19,8 @@ MonoBehaviour:
   playerPieceArtDeActive: {fileID: -671056693, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
   playerPieceFlag: {fileID: 1115437400, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
   playerPiecePortrait: {fileID: -136439104, guid: 64268db5ce146c84ba52484a611826e6, type: 3}
-  playerPieceDescription: Edward "Whitebeard" Newgate, Glass Cannon
+  playerPieceDescriptionHeader: EDWARD "WHITEBEARD" NEWGATE
+  playerPieceDescriptionBody: glass cannon
   playerPieceHP: 5
   playerPieceATK: 2
   playerPieceDEF: 1

@@ -3,19 +3,19 @@ using UnityEngine.UI;
 
 public class PlayerManager : MonoBehaviour
 {
-    public static PlayerManager Instance;
+    public static PlayerManager instance;
     public Player[] players;
     public const int maxPlayers = 4;
     //[SerializeField] private GameObject playButton;
 
     private void Awake()
     {
-        Instance = this;
+        instance = this;
     }
 
     public void CreatePlayers()
     {
-        GameManager gm = GameManager.Instance;
+        GameManager gm = GameManager.instance;
         players = new Player[maxPlayers];
 
         for (int i = 0; i < maxPlayers; i++)
@@ -26,7 +26,7 @@ public class PlayerManager : MonoBehaviour
             players[i].playerIndex = i;
             players[i].playerName = players[i].name;            //change the variable in player script
             players[i].so_PlayerPiece = gm.so_ref.playerPieces[i];//initialize so_playerpiece in player script with the so object found in ref using the index of i
-            
+            players[i].playerColor = gm.so_ref.playerColors[i];
         }
 
         players[0].so_PlayerType = gm.so_ref.playerTypes[(int)ePlayerType.human];
