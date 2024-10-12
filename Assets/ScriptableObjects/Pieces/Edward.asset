@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a1122d42a43cfe141929cf1d5f502e90, type: 3}
   m_Name: Edward
   m_EditorClassIdentifier: 
-  playerPiece: 4
+  playerPiece: 6
   playerPieceName: EDWARD NEWGATE
   playerPieceNameFontSize: 30
   playerPieceArtActive: {fileID: -1314451874, guid: cf411e3cf1855f5468154bcca5141948, type: 3}

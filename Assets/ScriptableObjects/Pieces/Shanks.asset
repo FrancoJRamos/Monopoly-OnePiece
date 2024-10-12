@@ -21,7 +21,7 @@ MonoBehaviour:
   playerPiecePortrait: {fileID: -2091621268, guid: 64268db5ce146c84ba52484a611826e6, type: 3}
   playerPieceDescriptionHeader: '"RED-HAIR" SHANKS'
   playerPieceDescriptionBody: all around
-  playerPieceHP: 10
+  playerPieceHP: 8
   playerPieceATK: -1
   playerPieceDEF: 0
   playerPieceEvade: 1

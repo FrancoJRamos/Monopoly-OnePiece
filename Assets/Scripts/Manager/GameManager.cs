@@ -2,22 +2,23 @@ using UnityEngine;
 
 public class GameManager : MonoBehaviour
 {
-    public static GameManager instance;
+    public static GameManager Instance;
     public soReference so_ref;
 
     private void Awake()
     {
-        instance = this;
+        Instance = this;
     }
 
     private void Start()
     {
         Debug.Log("Starting Game...");
 
-        //set volume to 1
+        //set volumes array for each mixer to 1
+        AudioManager.Instance.volume[(int)eMixers.music] = 1f;
         //create your players
-        PlayerManager.instance.CreatePlayers();
+        PlayerManager.Instance.CreatePlayers();
         //load front end1
-        CanvasManager.instance.ShowCanvasFrontEnd();
+        CanvasManager.Instance.ShowCanvasFrontEnd();
     }
 }

@@ -22,7 +22,7 @@ public class wSetup : MonoBehaviour
     [SerializeField] private Image typeImage;
     [SerializeField] private TMP_Text typeText;
 
-    [SerializeField] private Player thisPlayer;
+    public Player thisPlayer;
 
     public void InitWidget (Player _player)
     {
@@ -36,21 +36,26 @@ public class wSetup : MonoBehaviour
 
     public void OnPieceClicked()
     {
-        Debug.Log("<color=yellow>Player Piece(wSetup) clicked");
-        //CanvasManager.instance.ShowCanvasCharacterSelect();
+        Debug.Log("<color=yellow>Player Piece(wSetup) clicked</color>");
+        CanvasManager.Instance.ShowCanvasCharacterSelect();
+        CharacterSelect.Instance.StoreIncomingWidget(this);
 
+        //code block from base monopoly to cyclet through player pieces
+        /*
         thisPlayer.IncrementPlayerPiece();
         ShowButton();
-        if (PlayerManager.instance.CheckForDupePieces(thisPlayer.playerIndex))
+        if (PlayerManager.Instance.CheckForDupePieces(thisPlayer.playerIndex))
         {
             OnPieceClicked();
         }
+        */
     }
 
-    public void OnPieceSelected()
+    public void OnPieceSelected(int _index)
     {
-        //coming from character select to update setup screen?
-
+        //coming from character select to update setup screen
+        thisPlayer.SetPlayerPiece(_index);
+        ShowButton();
     }
 
     public void OnTypeClicked()
@@ -58,7 +63,7 @@ public class wSetup : MonoBehaviour
         thisPlayer.IncrementPlayerType();
         ShowButton();
         GetComponentInParent<Setup>().CheckForPlayButton();
-        if (PlayerManager.instance.CheckForDupePieces(thisPlayer.playerIndex))
+        if (PlayerManager.Instance.CheckForDupePieces(thisPlayer.playerIndex))
         {
             OnPieceClicked();
         }

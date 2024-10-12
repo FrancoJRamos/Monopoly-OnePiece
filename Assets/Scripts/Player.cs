@@ -15,7 +15,7 @@ public class Player : MonoBehaviour
     [Header("Front End")]
     public int playerIndex;
     public string playerName;
-    public soPlayerType so_PlayerType = GameManager.instance.so_ref.playerTypes[(int)ePlayerType.none]; //set none as default value
+    public soPlayerType so_PlayerType = GameManager.Instance.so_ref.playerTypes[(int)ePlayerType.none]; //set none as default value
     public soPlayerPiece so_PlayerPiece;
     public Color playerColor;
 
@@ -27,7 +27,7 @@ public class Player : MonoBehaviour
         {
             piece = 0;
         }
-        so_PlayerPiece = GameManager.instance.so_ref.playerPieces[(int)piece];
+        so_PlayerPiece = GameManager.Instance.so_ref.playerPieces[(int)piece];  //store the type of player piece into so_PlayerPiece
     }
 
     public void IncrementPlayerType()
@@ -38,6 +38,11 @@ public class Player : MonoBehaviour
         {
             type = 0;
         }
-        so_PlayerType = GameManager.instance.so_ref.playerTypes[(int)type];
+        so_PlayerType = GameManager.Instance.so_ref.playerTypes[(int)type];
+    }
+
+    public void SetPlayerPiece(int _index)
+    {
+        so_PlayerPiece = GameManager.Instance.so_ref.playerPieces[_index];
     }
 }

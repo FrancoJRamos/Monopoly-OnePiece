@@ -2,11 +2,11 @@ using UnityEngine;
 
 public class CanvasManager : MonoBehaviour
 {
-    public static CanvasManager instance;
+    public static CanvasManager Instance;
 
     private void Awake()
     {
-        instance = this;
+        Instance = this;
     }
 
     public void ShowCanvasFrontEnd()
@@ -22,6 +22,12 @@ public class CanvasManager : MonoBehaviour
 
     public void ShowCanvasCharacterSelect()
     {
-        Instantiate(Resources.Load("Canvas/" + "Canvas_CharacterSelect") as GameObject);
+        CharacterSelect _characterSelect = Instantiate(Resources.Load("Canvas/" + "Canvas_CharacterSelect") as GameObject).GetComponent<CharacterSelect>();
+        _characterSelect.InitCanvas();
+    }
+
+    public void ShowCanvasOptions()
+    {
+        Instantiate(Resources.Load("Canvas/" + "Canvas_Options") as GameObject);
     }
 }

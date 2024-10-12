@@ -20,9 +20,9 @@ MonoBehaviour:
   playerPieceFlag: {fileID: -370519759, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
   playerPiecePortrait: {fileID: 599673680, guid: 64268db5ce146c84ba52484a611826e6, type: 3}
   playerPieceDescriptionHeader: '"PIRATE KING" GOL D. ROGER'
-  playerPieceDescriptionBody: all around
-  playerPieceHP: 10
-  playerPieceATK: 1
+  playerPieceDescriptionBody: attack specialist
+  playerPieceHP: 7
+  playerPieceATK: 3
   playerPieceDEF: -1
-  playerPieceEvade: 0
+  playerPieceEvade: -1
   playerPieceModel: {fileID: 0}

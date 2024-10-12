@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a1122d42a43cfe141929cf1d5f502e90, type: 3}
   m_Name: Kaido
   m_EditorClassIdentifier: 
-  playerPiece: 6
+  playerPiece: 5
   playerPieceName: KAIDO
   playerPieceNameFontSize: 40
   playerPieceArtActive: {fileID: -63472832, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
@@ -20,9 +20,9 @@ MonoBehaviour:
   playerPieceFlag: {fileID: 2032479495, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
   playerPiecePortrait: {fileID: 186354605, guid: 64268db5ce146c84ba52484a611826e6, type: 3}
   playerPieceDescriptionHeader: KAIDO "KING OF THE BEASTS"
-  playerPieceDescriptionBody: offense specialist
-  playerPieceHP: 7
-  playerPieceATK: 2
+  playerPieceDescriptionBody: health tank
+  playerPieceHP: 10
+  playerPieceATK: 1
   playerPieceDEF: -1
-  playerPieceEvade: -1
+  playerPieceEvade: -2
   playerPieceModel: {fileID: 0}

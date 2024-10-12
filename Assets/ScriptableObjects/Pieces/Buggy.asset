@@ -19,10 +19,10 @@ MonoBehaviour:
   playerPieceArtDeActive: {fileID: -1062149399, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
   playerPieceFlag: {fileID: -1288662460, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
   playerPiecePortrait: {fileID: 375573899, guid: 64268db5ce146c84ba52484a611826e6, type: 3}
-  playerPieceDescriptionHeader: '"BUGGY THE STAR CLOWN"'
+  playerPieceDescriptionHeader: BUGGY "THE STAR CLOWN"
   playerPieceDescriptionBody: dodge tank
   playerPieceHP: 7
   playerPieceATK: -1
   playerPieceDEF: -1
-  playerPieceEvade: 2
+  playerPieceEvade: 3
   playerPieceModel: {fileID: 0}

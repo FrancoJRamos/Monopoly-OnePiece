@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a1122d42a43cfe141929cf1d5f502e90, type: 3}
   m_Name: Charlotte
   m_EditorClassIdentifier: 
-  playerPiece: 5
+  playerPiece: 4
   playerPieceName: CHARLOTTE LINLIN
   playerPieceNameFontSize: 30
   playerPieceArtActive: {fileID: 1391153924, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
@@ -23,6 +23,6 @@ MonoBehaviour:
   playerPieceDescriptionBody: def tank
   playerPieceHP: 7
   playerPieceATK: -1
-  playerPieceDEF: 2
+  playerPieceDEF: 3
   playerPieceEvade: -1
   playerPieceModel: {fileID: 0}

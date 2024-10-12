@@ -3,19 +3,19 @@ using UnityEngine.UI;
 
 public class PlayerManager : MonoBehaviour
 {
-    public static PlayerManager instance;
+    public static PlayerManager Instance;
     public Player[] players;
     public const int maxPlayers = 4;
     //[SerializeField] private GameObject playButton;
 
     private void Awake()
     {
-        instance = this;
+        Instance = this;
     }
 
     public void CreatePlayers()
     {
-        GameManager gm = GameManager.instance;
+        GameManager gm = GameManager.Instance;
         players = new Player[maxPlayers];
 
         for (int i = 0; i < maxPlayers; i++)
@@ -37,15 +37,20 @@ public class PlayerManager : MonoBehaviour
     {
         for (int i = 0; i < players.Length; i++)    //step through all players
         {
-            if (i != _playerIndex && players[i].so_PlayerType.playerType != ePlayerType.none)  //not looking at self, and current type is selected by a player
+            if (i != _playerIndex && players[i].so_PlayerType.playerType != ePlayerType.none)  //not looking at self, and current type is selected by a human or ai
             {
-                if (players[_playerIndex].so_PlayerPiece.playerPiece == players[i].so_PlayerPiece.playerPiece)
+                if (players[_playerIndex].so_PlayerPiece.playerPiece == players[i].so_PlayerPiece.playerPiece)  //return true if current player index is the same as a player index assigned to an active player
                 {
                     return true;
                 }
             }
         }
         return false;
+    }
+
+    public PlayerManager WritePlayerManager()
+    {
+        return this;
     }
 
     //private void ToggleInteractiveState(bool state)

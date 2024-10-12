@@ -15,7 +15,7 @@ public class Setup : MonoBehaviour
         {
             GameObject obj = Instantiate(Resources.Load("Widgets/" + "wSetup") as GameObject, grp_PlayerButtons);
             wSetup script = obj.GetComponent<wSetup>();
-            script.InitWidget(PlayerManager.instance.players[i]);
+            script.InitWidget(PlayerManager.Instance.players[i]);
         }
     }
     //toggle play button interactability
@@ -29,7 +29,7 @@ public class Setup : MonoBehaviour
         int humanPlayers = 0;
         int numActivePlayers = 0;
 
-        foreach (Player p in PlayerManager.instance.players)
+        foreach (Player p in PlayerManager.Instance.players)
         {
             if (p.so_PlayerType.playerType == ePlayerType.human)
             {
@@ -47,7 +47,7 @@ public class Setup : MonoBehaviour
 
     public void OnCancelClicked()
     {
-        Debug.Log("<color=orange>Cancel Clicked");
+        Debug.Log("<color=yellow>Cancel Clicked");
         Destroy(this.gameObject);
     }
 

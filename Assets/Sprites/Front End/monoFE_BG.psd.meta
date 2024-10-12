@@ -93,6 +93,19 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
@@ -252,7 +265,7 @@ TextureImporter:
         width: 128
         height: 50
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -260,6 +273,69 @@ TextureImporter:
       bones: []
       spriteID: ac91c466d8f2448498d8f2d9097272e4
       internalID: -1209259374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FE_QuestionMark
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 1638
+        width: 125
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fec9b952aea0ee34bb2beb6786bd3b17
+      internalID: 1783131230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FE_Dropdown01
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 1859
+        width: 42
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ea6cb9215a3b7c4c9a06f66b0c462cd
+      internalID: 1804213862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FE_Dropdown02
+      rect:
+        serializedVersion: 2
+        x: 1760
+        y: 1778
+        width: 47
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46ea53bb699c2a24fa51389ce5ca4187
+      internalID: 809523823
       vertices: []
       indices: 
       edges: []
@@ -275,11 +351,14 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      FE_Dropdown01: 1804213862
+      FE_Dropdown02: 809523823
       FE_LocalNetworkPlay: 901422835
       FE_MainBG: -2002414238
       FE_MainBottomBar: -69559566
       FE_MainTopBar: 265657026
       FE_PlayNow: 1382499609
+      FE_QuestionMark: 1783131230
       FE_TabletopMode: 629059190
       FE_TeacherMode: -788505231
       monoFE_BG_10: -1332720157

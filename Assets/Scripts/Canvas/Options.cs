@@ -1,0 +1,33 @@
+using UnityEngine;
+using UnityEngine.UI;
+
+public class Options : MonoBehaviour
+{
+    public Slider sliderMusic;
+    public Slider sliderEffects;
+
+    private void Start()
+    {
+        sliderMusic.value = AudioManager.Instance.volume[(int)eMixers.music];   //update the value on the slider to reflect the current value in the volume array for that mixer
+        sliderEffects.value = AudioManager.Instance.volume[(int)eMixers.effects];
+    }
+
+    public void OnBackClicked()
+    {
+        Debug.Log("<color=yellow>Back Clicked");
+        Destroy(this.gameObject);
+    }
+
+    public void OnMusicVolumeChanged(float _value)
+    {
+        //Debug.Log("music volume changed");
+        AudioManager.Instance.SetMixerLevel(eMixers.music, _value);
+    }
+
+    public void OnEffectsVolumeChanged(float _value)
+    {
+        AudioManager.Instance.SetMixerLevel(eMixers.effects, _value);
+    }
+
+
+}

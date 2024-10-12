@@ -1,0 +1,28 @@
+using UnityEngine;
+using UnityEngine.Audio;
+
+public enum eMixers { music, effects}
+
+public class AudioManager : MonoBehaviour
+{
+    public static AudioManager Instance;
+
+    [NamedArray(typeof(eMixers))] public AudioMixerGroup[] mixers;
+    [NamedArray(typeof(eMixers))] public float[] volume = { 0f, 0f };  //0 on a mixer is not quiet, its an average
+    [NamedArray(typeof(eMixers))] private string[] strMixers = { "MusicVol", "EffectsVol" };    //Has to be the same value as how the mixers are exposed
+
+    [SerializeField] private AudioSource BGM;
+    [SerializeField] private AudioSource Effects;
+
+    private void Awake()
+    {
+        Instance = this;
+    }
+
+    public void SetMixerLevel(eMixers _mixer, float _soundLevel)
+    {
+        mixers[(int)_mixer].audioMixer.SetFloat(strMixers[(int)_mixer], Mathf.Log10(_soundLevel)*20f);      //take the incoming mixer store its value as an index, use set float (from audio mixer object[audiomixergroup value] and set the float using a log function. sets its value between -80 and 20
+        volume[(int)_mixer] = _soundLevel;  //updates the appropriate volume element in the array
+    }
+
+}
