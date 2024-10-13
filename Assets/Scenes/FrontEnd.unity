@@ -481,6 +481,9 @@ MonoBehaviour:
   mixers:
   - {fileID: 8823561095310513306, guid: a2fa94a4111b9c74eb2dc9200e401643, type: 2}
   - {fileID: -5918932576582737464, guid: a2fa94a4111b9c74eb2dc9200e401643, type: 2}
+  volume:
+  - 0
+  - 0
   BGM: {fileID: 276918179}
   Effects: {fileID: 0}
 --- !u!1 &1532027299
@@ -563,6 +566,7 @@ GameObject:
   - component: {fileID: 2115930129}
   - component: {fileID: 2115930128}
   - component: {fileID: 2115930131}
+  - component: {fileID: 2115930132}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -628,6 +632,18 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
+--- !u!114 &2115930132
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2115930127}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc54572b9c5fb164e9ac6898019d9e87, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
