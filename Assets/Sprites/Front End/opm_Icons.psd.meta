@@ -613,6 +613,27 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: Flags_All
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 1024
+        height: 512
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 338fd78ef2213c240955bf6c52d59614
+      internalID: -559676275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     physicsShape: []
     bones: []
@@ -632,6 +653,7 @@ TextureImporter:
       Flag_Roger: -370519759
       Flag_Shanks: 1842575097
       Flag_Teach: -192709018
+      Flags_All: -559676275
       Piece_Buggy: 1062043403
       Piece_Charlotte: 1391153924
       Piece_Edward: -1314451874

@@ -13,6 +13,10 @@ public class CanvasManager : MonoBehaviour
     {
         Instantiate(Resources.Load("Canvas/" + "Canvas_FrontEnd") as GameObject);
     }
+    public void ShowCanvasTitleScreen()
+    {
+        Instantiate(Resources.Load("Canvas/" + "Canvas_TitleScreen") as GameObject);
+    }
 
     public void ShowCanvasSetup()
     {

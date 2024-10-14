@@ -29,5 +29,8 @@ public class Options : MonoBehaviour
         AudioManager.Instance.SetMixerLevel(eMixers.effects, _value);
     }
 
-
+    public void OnDropDownDice(int _value)
+    {
+        Debug.Log("Value:" + _value);
+    }
 }

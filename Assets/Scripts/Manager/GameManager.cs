@@ -19,6 +19,6 @@ public class GameManager : MonoBehaviour
         //create your players
         PlayerManager.Instance.CreatePlayers();
         //load front end1
-        CanvasManager.Instance.ShowCanvasFrontEnd();
+        CanvasManager.Instance.ShowCanvasTitleScreen();
     }
 }
