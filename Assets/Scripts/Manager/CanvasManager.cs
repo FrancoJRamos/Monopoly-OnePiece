@@ -20,10 +20,10 @@ public class CanvasManager : MonoBehaviour
         _setup.InitCanvas();
     }
 
-    public void ShowCanvasCharacterSelect()
+    public void ShowCanvasCharacterSelect(int incomingPieceIndex)
     {
         CharacterSelect _characterSelect = Instantiate(Resources.Load("Canvas/" + "Canvas_CharacterSelect") as GameObject).GetComponent<CharacterSelect>();
-        _characterSelect.InitCanvas();
+        _characterSelect.InitCanvas(incomingPieceIndex);
     }
 
     public void ShowCanvasOptions()

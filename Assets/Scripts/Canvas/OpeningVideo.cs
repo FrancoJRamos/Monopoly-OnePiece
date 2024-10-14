@@ -1,12 +1,38 @@
 using UnityEngine;
+using UnityEngine.Video;
 
 public class OpeningVideo : MonoBehaviour
 {
     //When button is clicked, transition into Front End 
 
+    public VideoPlayer _player;
+    private bool videoHasStarted;
+
     public void OnSkipClicked()
     {
         Debug.Log("<color=yellow>Skip button clicked");
         SceneLoader.Instance.LoadFrontEnd();
+    }
+
+    public void OnVideoEnd()
+    {
+        Debug.Log("<color=yellow>Video Finished</color>");
+        SceneLoader.Instance.LoadFrontEnd();
+    }
+
+    private void Update()
+    {
+       
+
+        if (!videoHasStarted && _player.isPlaying) 
+        {
+            Debug.Log("Video has Started");
+            videoHasStarted = true;
+        }
+
+        if(videoHasStarted && !_player.isPlaying) 
+        {
+            OnVideoEnd();
+        }
     }
 }

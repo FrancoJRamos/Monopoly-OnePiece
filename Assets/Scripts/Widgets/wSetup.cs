@@ -23,6 +23,7 @@ public class wSetup : MonoBehaviour
     [SerializeField] private TMP_Text typeText;
 
     public Player thisPlayer;
+    public ePlayerPiece thisPlayerPiece;
 
     public void InitWidget (Player _player)
     {
@@ -37,9 +38,11 @@ public class wSetup : MonoBehaviour
     public void OnPieceClicked()
     {
         Debug.Log("<color=yellow>Player Piece(wSetup) clicked</color>");
-        CanvasManager.Instance.ShowCanvasCharacterSelect();
+        CanvasManager.Instance.ShowCanvasCharacterSelect((int)thisPlayer.so_PlayerPiece.playerPiece);
         CharacterSelect.Instance.StoreIncomingWidget(this);
-
+        //thisPlayerPiece = thisPlayer.so_PlayerPiece.playerPiece;
+        
+        
         //code block from base monopoly to cyclet through player pieces
         /*
         thisPlayer.IncrementPlayerPiece();

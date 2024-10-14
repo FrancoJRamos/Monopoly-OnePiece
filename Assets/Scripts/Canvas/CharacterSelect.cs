@@ -44,14 +44,17 @@ public class CharacterSelect : MonoBehaviour
 
     PlayerManager _PlayerManager;
 
+    ePlayerPiece incomingPlayerPiece;
+
     private void Awake()
     {
         Instance = this;
         Characters = new wCharacterSelect[GameManager.Instance.so_ref.playerPieces.Length];
     }
 
-    public void InitCanvas()
+    public void InitCanvas(int incomingPieceIndex)
     {
+
         _PlayerManager = PlayerManager.Instance.WritePlayerManager();
 
         button_Confirm.interactable = false;
@@ -72,7 +75,8 @@ public class CharacterSelect : MonoBehaviour
         }
 
         DeactivateSelectedCharacters();             //make a widget deactive if its already used by an active player
-        
+
+        UpdateCanvas(incomingPieceIndex);
     }
 
     public void DeactivateSelectedCharacters()
@@ -97,7 +101,7 @@ public class CharacterSelect : MonoBehaviour
     public void UpdateCanvas(int _index)
     {
         GameManager gm = GameManager.Instance;
-        Debug.Log("UpdateCanvas Called");
+        Debug.Log("<color=yellow>UpdateCanvas Called with ["+ gm.so_ref.playerPieces[_index].playerPiece + "]</color>");
         
         uiEpithet.text = gm.so_ref.playerPieces[_index].playerPieceDescriptionHeader;       //change ui description
         uiDescription.text = gm.so_ref.playerPieces[_index].playerPieceDescriptionBody;
@@ -131,5 +135,10 @@ public class CharacterSelect : MonoBehaviour
     {
         _wSetup = _Widget;
         //set the character with the matching player piece index to active
+    }
+
+    public void StoreIncomingPiece (ePlayerPiece _Piece)
+    {
+        incomingPlayerPiece = _Piece;
     }
 }
