@@ -56,4 +56,10 @@ public class Setup : MonoBehaviour
         Debug.Log("<color=yellow>Play (Setup) Clicked</color>");
         //load next scene
     }
+
+    public void OnEnvironmentsClicked()
+    {
+        Debug.Log("<color=yellow>Environments Clicked");
+        CanvasManager.Instance.ShowCanvasEnvironments();
+    }
 }

@@ -101,7 +101,7 @@ public class CharacterSelect : MonoBehaviour
     public void UpdateCanvas(int _index)
     {
         GameManager gm = GameManager.Instance;
-        Debug.Log("<color=yellow>UpdateCanvas Called with ["+ gm.so_ref.playerPieces[_index].playerPiece + "]</color>");
+        //Debug.Log("<color=yellow>UpdateCanvas Called with ["+ gm.so_ref.playerPieces[_index].playerPiece + "]</color>");
         
         uiEpithet.text = gm.so_ref.playerPieces[_index].playerPieceDescriptionHeader;       //change ui description
         uiDescription.text = gm.so_ref.playerPieces[_index].playerPieceDescriptionBody;

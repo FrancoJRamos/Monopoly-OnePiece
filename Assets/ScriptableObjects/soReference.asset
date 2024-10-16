@@ -30,3 +30,12 @@ MonoBehaviour:
   - {r: 0.19942775, g: 0.7529412, b: 0.1882353, a: 1}
   - {r: 0.24154504, g: 0.60260934, b: 0.8679245, a: 1}
   - {r: 0.9150943, g: 0.40143287, b: 0.77597785, a: 1}
+  environments:
+  - {fileID: 11400000, guid: 594bbd22a3cb9d04db13e869aed810d2, type: 2}
+  - {fileID: 11400000, guid: 4df0598bd94d06a43bc9a70d0c01d125, type: 2}
+  - {fileID: 11400000, guid: 6fd3347e622d4f547a0d7a25556ae49e, type: 2}
+  - {fileID: 11400000, guid: d517575d600263943913e72678ffdc7c, type: 2}
+  - {fileID: 11400000, guid: a2c2caa630b71c44cb31ff91f331a668, type: 2}
+  - {fileID: 11400000, guid: a94c6724377d5034cba6efd93ef9a8a2, type: 2}
+  - {fileID: 11400000, guid: 39110bd2ed72eb54693df440faea605e, type: 2}
+  - {fileID: 11400000, guid: f8c26c8b468cd6a4cbf02e6730f16eb8, type: 2}

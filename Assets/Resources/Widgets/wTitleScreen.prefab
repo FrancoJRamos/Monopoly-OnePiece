@@ -84,7 +84,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3603216032041735743}
-  - component: {fileID: 2738489043820206791}
   - component: {fileID: 159130863787267104}
   m_Layer: 5
   m_Name: wTitleScreen
@@ -115,19 +114,6 @@ RectTransform:
   m_AnchoredPosition: {x: -512, y: 0}
   m_SizeDelta: {x: 1024, y: 1536}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &2738489043820206791
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4017241364287150884}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5ab78dfe7de49b948adef5ee70fdbc68, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  speed: 15
 --- !u!225 &159130863787267104
 CanvasGroup:
   m_ObjectHideFlags: 0

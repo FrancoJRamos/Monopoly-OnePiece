@@ -34,4 +34,10 @@ public class CanvasManager : MonoBehaviour
     {
         Instantiate(Resources.Load("Canvas/" + "Canvas_Options") as GameObject);
     }
+
+    public void ShowCanvasEnvironments()
+    {
+        Environments _environments = Instantiate(Resources.Load("Canvas/" + "Canvas_Environments") as GameObject).GetComponent<Environments>();
+        _environments.InitCanvas();
+    }
 }

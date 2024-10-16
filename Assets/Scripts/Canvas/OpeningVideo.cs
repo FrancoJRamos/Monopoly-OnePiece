@@ -26,7 +26,7 @@ public class OpeningVideo : MonoBehaviour
 
         if (!videoHasStarted && _player.isPlaying) 
         {
-            Debug.Log("Video has Started");
+            Debug.Log("<color=blue>Video has Started</color>");
             videoHasStarted = true;
         }
 

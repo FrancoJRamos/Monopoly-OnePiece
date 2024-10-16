@@ -22,6 +22,13 @@ public class FrontEnd : MonoBehaviour
         CanvasManager.Instance.ShowCanvasOptions();
     }
 
+    public void OnGoBackClicked()
+    {
+        Debug.Log("<color=yellow>Go Back Clicked</color>");
+        CanvasManager.Instance.ShowCanvasTitleScreen();
+        Destroy(this.gameObject);
+    }
+
     //increase the idle timer while on the front end screen
     //stop increasing when a new screen is loaded
     //reset timer to zero when going back to the front end screen (address the bug where front end goes ontop of setup)
