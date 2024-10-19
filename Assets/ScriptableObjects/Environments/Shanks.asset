@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Shanks
   m_EditorClassIdentifier: 
   environment: 1
-  environmentName: Party's Bar at Windmill Village
+  environmentName: Party's Bar on Windmill Village
   environmentBG: {fileID: 78168743, guid: 595f9e862d6ce8a47874b8802dd9dce1, type: 3}
   environmentPreview: {fileID: 1618246913, guid: 595f9e862d6ce8a47874b8802dd9dce1, type: 3}

@@ -32,7 +32,8 @@ public class CanvasManager : MonoBehaviour
 
     public void ShowCanvasOptions()
     {
-        Instantiate(Resources.Load("Canvas/" + "Canvas_Options") as GameObject);
+        Options _options =  Instantiate(Resources.Load("Canvas/" + "Canvas_Options") as GameObject).GetComponent<Options>();
+        _options.UpdateFromDataManager();
     }
 
     public void ShowCanvasEnvironments()

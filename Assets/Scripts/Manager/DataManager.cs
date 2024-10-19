@@ -7,6 +7,7 @@ public class DataManager : MonoBehaviour
     public static DataManager Instance;
 
     public eEnvironment currentEnvironment = (eEnvironment)3;
+    public int currentDice = 3;
 
     private void Awake()
     {

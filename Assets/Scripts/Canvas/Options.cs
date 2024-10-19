@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -5,6 +6,8 @@ public class Options : MonoBehaviour
 {
     public Slider sliderMusic;
     public Slider sliderEffects;
+    //public Image imageDice;
+    public TMP_Dropdown dropdownDice;
 
     private void Start()
     {
@@ -32,5 +35,16 @@ public class Options : MonoBehaviour
     public void OnDropDownDice(int _value)
     {
         Debug.Log("Value:" + _value);
+        //imageDice.sprite = GameManager.Instance.so_ref.playerPieces[_value].playerPieceFlag;        //change Image Value to Correspond to Value using so_ref
+        DataManager.Instance.currentDice = _value;
+    }
+
+
+
+    public void UpdateFromDataManager()
+    {
+        dropdownDice.value = DataManager.Instance.currentDice;      //update current dice
+        OnDropDownDice(DataManager.Instance.currentDice);
+        //update current music
     }
 }
