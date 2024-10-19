@@ -7,4 +7,5 @@ public class soReference : ScriptableObject
     [NamedArray(typeof(ePlayerType))] public soPlayerType[] playerTypes;    //make an array of player types, to be initialized in unity
     public Color[] playerColors;                                          //update color from an so array or from the player piece
     [NamedArray(typeof(eEnvironment))] public soEnvironment[] environments;
+    [NamedArray(typeof(eGameMusic))] public soGameMusic[] gameMusic;
 }

@@ -22,6 +22,7 @@ public class CanvasManager : MonoBehaviour
     {
         Setup _setup = Instantiate(Resources.Load("Canvas/" + "Canvas_Setup") as GameObject).GetComponent<Setup>();
         _setup.InitCanvas();
+        _setup.LoadFromDataManager();
     }
 
     public void ShowCanvasCharacterSelect(int incomingPieceIndex)

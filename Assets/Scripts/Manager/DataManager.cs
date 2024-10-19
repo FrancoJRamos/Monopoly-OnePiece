@@ -8,6 +8,8 @@ public class DataManager : MonoBehaviour
 
     public eEnvironment currentEnvironment = (eEnvironment)3;
     public int currentDice = 3;
+    public int currentDifficulty = 2;
+    public int inGameMusicIndex = 0;
 
     private void Awake()
     {

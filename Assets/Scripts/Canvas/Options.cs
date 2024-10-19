@@ -8,6 +8,7 @@ public class Options : MonoBehaviour
     public Slider sliderEffects;
     //public Image imageDice;
     public TMP_Dropdown dropdownDice;
+    public TMP_Dropdown dropdownGameMusic;
 
     private void Start()
     {
@@ -39,12 +40,16 @@ public class Options : MonoBehaviour
         DataManager.Instance.currentDice = _value;
     }
 
-
+    public void OnDropdownGamemusic(int _value)
+    {
+        DataManager.Instance.inGameMusicIndex = _value;
+    }
 
     public void UpdateFromDataManager()
     {
         dropdownDice.value = DataManager.Instance.currentDice;      //update current dice
         OnDropDownDice(DataManager.Instance.currentDice);
-        //update current music
+        dropdownGameMusic.value = DataManager.Instance.inGameMusicIndex;        //update current music
+        OnDropdownGamemusic(DataManager.Instance.inGameMusicIndex);
     }
 }

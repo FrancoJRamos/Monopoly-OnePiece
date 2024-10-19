@@ -16,4 +16,5 @@ public class soPlayerPiece : ScriptableObject
     public int playerPieceHP, playerPieceATK, playerPieceDEF, playerPieceEvade; //values for piece stats(character select)
     //put player deck here
     public GameObject playerPieceModel;
+    public AudioClip playerPieceAdvantageTheme;
 }

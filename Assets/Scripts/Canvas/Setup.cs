@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -5,6 +6,7 @@ public class Setup : MonoBehaviour
 {
     public RectTransform grp_PlayerButtons;
     public Button buttonPlay;
+    public TMP_Dropdown dropdownDifficulty;
 
     //initiallize the canvas with widgets
     public void InitCanvas()
@@ -61,5 +63,16 @@ public class Setup : MonoBehaviour
     {
         Debug.Log("<color=yellow>Environments Clicked");
         CanvasManager.Instance.ShowCanvasEnvironments();
+    }
+
+    public void OnDifficultyChanged(int _value)
+    {
+        DataManager.Instance.currentDifficulty = _value;
+    }
+
+    public void LoadFromDataManager()
+    {
+        dropdownDifficulty.value = DataManager.Instance.currentDifficulty;
+        OnDifficultyChanged(DataManager.Instance.currentDifficulty);
     }
 }

@@ -672,6 +672,7 @@ MonoBehaviour:
   sliderMusic: {fileID: 8947275288549434884}
   sliderEffects: {fileID: 8978363328141344358}
   dropdownDice: {fileID: 8421499978554080340}
+  dropdownGameMusic: {fileID: 8987822794912400560}
 --- !u!1 &1047691996848416217
 GameObject:
   m_ObjectHideFlags: 0
@@ -1755,28 +1756,31 @@ MonoBehaviour:
   m_MultiSelect: 0
   m_Options:
     m_Options:
-    - m_Text: Blue
+    - m_Text: We're Allies!
+      m_Image: {fileID: 0}
+      m_Color: {r: 1, g: 1, b: 1, a: 1}
+    - m_Text: Buggy's Theme
       m_Image: {fileID: -1288662460, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
       m_Color: {r: 1, g: 1, b: 1, a: 1}
-    - m_Text: Red
+    - m_Text: Courage and Power
       m_Image: {fileID: 1842575097, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
       m_Color: {r: 1, g: 1, b: 1, a: 1}
-    - m_Text: Black
+    - m_Text: I've Got a Bad Feeling
       m_Image: {fileID: -192709018, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
       m_Color: {r: 1, g: 1, b: 1, a: 1}
-    - m_Text: Silver
+    - m_Text: Reunion
       m_Image: {fileID: -1296827221, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
       m_Color: {r: 1, g: 1, b: 1, a: 1}
-    - m_Text: Pink
+    - m_Text: The Tea Party from Hell
       m_Image: {fileID: -306946953, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
       m_Color: {r: 1, g: 1, b: 1, a: 1}
-    - m_Text: Purple
+    - m_Text: Onward to Wano!
       m_Image: {fileID: 2032479495, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
       m_Color: {r: 1, g: 1, b: 1, a: 1}
-    - m_Text: White
+    - m_Text: A Sorrowful Parting
       m_Image: {fileID: 1115437400, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
       m_Color: {r: 1, g: 1, b: 1, a: 1}
-    - m_Text: Gold
+    - m_Text: His Requiem
       m_Image: {fileID: -370519759, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
       m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_OnValueChanged:
@@ -1784,7 +1788,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 4454820527214646697}
         m_TargetAssemblyTypeName: Options, Assembly-CSharp
-        m_MethodName: OnDropDownDice
+        m_MethodName: OnDropdownGamemusic
         m_Mode: 0
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -3384,7 +3388,7 @@ RectTransform:
   m_AnchorMin: {x: 1, y: 0.5}
   m_AnchorMax: {x: 1, y: 0.5}
   m_AnchoredPosition: {x: 350, y: 0}
-  m_SizeDelta: {x: 350, y: 288}
+  m_SizeDelta: {x: 350, y: 400}
   m_Pivot: {x: 1, y: 0.5}
 --- !u!222 &4020531578580607288
 CanvasRenderer:
@@ -3685,11 +3689,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 166450009791444524}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -7.5, y: -0.5}
-  m_SizeDelta: {x: -35, y: -13}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_AnchorMin: {x: 1, y: 0.5}
+  m_AnchorMax: {x: 1, y: 0.5}
+  m_AnchoredPosition: {x: -75, y: 0}
+  m_SizeDelta: {x: 200, y: 63}
+  m_Pivot: {x: 1, y: 0.5}
 --- !u!222 &1891703802774550756
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -3718,7 +3722,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Blue
+  m_text: We're Allies!
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 7e98df0208e3a5f48ad405904db70fda, type: 2}
   m_sharedMaterial: {fileID: 5959305716979363896, guid: 7e98df0208e3a5f48ad405904db70fda, type: 2}
@@ -3763,7 +3767,7 @@ MonoBehaviour:
   m_charWidthMaxAdj: 0
   m_TextWrappingMode: 1
   m_wordWrappingRatios: 0.4
-  m_overflowMode: 0
+  m_overflowMode: 1
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
@@ -5132,7 +5136,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 16.28, y: 0}
+  m_AnchoredPosition: {x: 8, y: 0}
   m_SizeDelta: {x: 75, y: 75}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!222 &8850497153973103897
@@ -5515,7 +5519,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 16.28, y: 0}
+  m_AnchoredPosition: {x: 8, y: 0}
   m_SizeDelta: {x: 75, y: 75}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!222 &2309409302145921203
@@ -5533,7 +5537,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7194123607200714595}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
@@ -5546,7 +5550,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1288662460, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
+  m_Sprite: {fileID: 0}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -6050,8 +6054,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0.000026851892}
-  m_SizeDelta: {x: 0, y: 28}
+  m_AnchoredPosition: {x: 0, y: 0.000034183264}
+  m_SizeDelta: {x: 0, y: 36}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!1 &7938187790666119532
 GameObject:
@@ -6979,7 +6983,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 1, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -9}
+  m_AnchoredPosition: {x: 0, y: -5}
   m_SizeDelta: {x: 0, y: 36}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &5904378871244186832

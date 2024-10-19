@@ -1,15 +1,15 @@
 using UnityEngine;
 using UnityEngine.Audio;
 
-public enum eMixers { music, effects}
+public enum eMixers { music, effects, voice}
 
 public class AudioManager : MonoBehaviour
 {
     public static AudioManager Instance;
 
     [NamedArray(typeof(eMixers))] public AudioMixerGroup[] mixers;
-    [NamedArray(typeof(eMixers))] public float[] volume = { 0f, 0f };  //0 on a mixer is not quiet, its an average
-    [NamedArray(typeof(eMixers))] private string[] strMixers = { "MusicVol", "EffectsVol" };    //Has to be the same value as how the mixers are exposed
+    [NamedArray(typeof(eMixers))] public float[] volume = { 0f, 0f, 0f};  //0 on a mixer is not quiet, its an average
+    [NamedArray(typeof(eMixers))] private string[] strMixers = { "MusicVol", "EffectsVol", "VoiceVol" };    //Has to be the same value as how the mixers are exposed
 
     [SerializeField] private AudioSource BGM;
     [SerializeField] private AudioSource Effects;
