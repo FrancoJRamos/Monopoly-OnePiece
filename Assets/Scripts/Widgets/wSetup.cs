@@ -38,6 +38,8 @@ public class wSetup : MonoBehaviour
     public void OnPieceClicked()
     {
         Debug.Log("<color=yellow>Player Piece(wSetup) clicked</color>");
+
+        SFXManager.Instance.PlayConfirmSound();
         CanvasManager.Instance.ShowCanvasCharacterSelect((int)thisPlayer.so_PlayerPiece.playerPiece);
         CharacterSelect.Instance.StoreIncomingWidget(this);
         //thisPlayerPiece = thisPlayer.so_PlayerPiece.playerPiece;
@@ -65,6 +67,7 @@ public class wSetup : MonoBehaviour
     {
         thisPlayer.IncrementPlayerType();
         ShowButton();
+        SFXManager.Instance.PlayConfirmSound();
         GetComponentInParent<Setup>().CheckForPlayButton();
         if (PlayerManager.Instance.CheckForDupePieces(thisPlayer.playerIndex))
         {

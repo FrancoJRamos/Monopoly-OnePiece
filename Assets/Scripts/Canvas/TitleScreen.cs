@@ -5,6 +5,7 @@ public class TitleScreen : MonoBehaviour
     [SerializeField]private float idleTimer=20f;
     public void OnStartClicked()
     {
+        SFXManager.Instance.PlayConfirmSound();
         CanvasManager.Instance.ShowCanvasFrontEnd();
         Destroy(this.gameObject);
     }

@@ -50,23 +50,30 @@ public class Setup : MonoBehaviour
     public void OnCancelClicked()
     {
         Debug.Log("<color=yellow>Cancel Clicked");
+
+        SFXManager.Instance.PlayCancelSound();
         Destroy(this.gameObject);
     }
 
     public void OnPlayClicked()
     {
         Debug.Log("<color=yellow>Play (Setup) Clicked</color>");
+
+        SFXManager.Instance.PlayConfirmSound();
         //load next scene
     }
 
     public void OnEnvironmentsClicked()
     {
         Debug.Log("<color=yellow>Environments Clicked");
+
+        SFXManager.Instance.PlayConfirmSound();
         CanvasManager.Instance.ShowCanvasEnvironments();
     }
 
     public void OnDifficultyChanged(int _value)
     {
+        SFXManager.Instance.PlayConfirmSound();
         DataManager.Instance.currentDifficulty = _value;
     }
 

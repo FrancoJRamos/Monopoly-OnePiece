@@ -122,12 +122,14 @@ public class CharacterSelect : MonoBehaviour
         Debug.Log("<color=yellow>Confirm(Character Select) Clicked");
         //_wSetup.thisPlayer.SetPlayerPiece(selectedIndex);
         _wSetup.OnPieceSelected(selectedPieceIndex);
+        SFXManager.Instance.PlayConfirmSound();
         Destroy(this.gameObject);
     }
 
     public void OnCancelClicked()
     {
         Debug.Log("<color=yellow>Cancel Clicked");
+        SFXManager.Instance.PlayCancelSound();
         Destroy(this.gameObject);
     }
 

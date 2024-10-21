@@ -11,6 +11,8 @@ public class OpeningVideo : MonoBehaviour
     public void OnSkipClicked()
     {
         Debug.Log("<color=yellow>Skip button clicked");
+
+        SFXManager.Instance.PlayConfirmSound();
         SceneLoader.Instance.LoadFrontEnd();
     }
 

@@ -14,11 +14,10 @@ public class GameManager : MonoBehaviour
     {
         Debug.Log("Starting Game...");
 
-        //set volumes array for each mixer to 1
-        AudioManager.Instance.volume[(int)eMixers.music] = 1f;
-        //create your players
-        PlayerManager.Instance.CreatePlayers();
-        //load front end1
-        CanvasManager.Instance.ShowCanvasTitleScreen();
+        
+        AudioManager.Instance.volume[(int)eMixers.music] = 1f;      //set volumes array for each mixer to 1
+        AudioManager.Instance.volume[(int)eMixers.effects] = 1f;
+        PlayerManager.Instance.CreatePlayers();                     //create your players
+        CanvasManager.Instance.ShowCanvasTitleScreen();             //load front end1
     }
 }

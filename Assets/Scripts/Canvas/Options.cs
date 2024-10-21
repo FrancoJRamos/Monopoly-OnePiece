@@ -19,6 +19,8 @@ public class Options : MonoBehaviour
     public void OnBackClicked()
     {
         Debug.Log("<color=yellow>Back Clicked");
+
+        SFXManager.Instance.PlayCancelSound();
         Destroy(this.gameObject);
     }
 
@@ -37,11 +39,13 @@ public class Options : MonoBehaviour
     {
         Debug.Log("Value:" + _value);
         //imageDice.sprite = GameManager.Instance.so_ref.playerPieces[_value].playerPieceFlag;        //change Image Value to Correspond to Value using so_ref
+        SFXManager.Instance.PlayConfirmSound();
         DataManager.Instance.currentDice = _value;
     }
 
     public void OnDropdownGamemusic(int _value)
     {
+        SFXManager.Instance.PlayConfirmSound();
         DataManager.Instance.inGameMusicIndex = _value;
     }
 

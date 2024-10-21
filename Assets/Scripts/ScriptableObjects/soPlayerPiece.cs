@@ -17,4 +17,5 @@ public class soPlayerPiece : ScriptableObject
     //put player deck here
     public GameObject playerPieceModel;
     public AudioClip playerPieceAdvantageTheme;
+    public AudioClip playerPieceVoiceSelected;
 }
