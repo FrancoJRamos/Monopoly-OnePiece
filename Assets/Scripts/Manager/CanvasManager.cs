@@ -35,6 +35,7 @@ public class CanvasManager : MonoBehaviour
     {
         Options _options =  Instantiate(Resources.Load("Canvas/" + "Canvas_Options") as GameObject).GetComponent<Options>();
         _options.UpdateFromDataManager();
+        AudioManager.Instance.ChangeBGMTrack(_options.optionsMusicTrack);
     }
 
     public void ShowCanvasEnvironments()

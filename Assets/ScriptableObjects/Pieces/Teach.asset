@@ -28,4 +28,4 @@ MonoBehaviour:
   playerPieceModel: {fileID: 0}
   playerPieceAdvantageTheme: {fileID: 0}
   playerPieceVoiceSelected: {fileID: 0}
-  playerPieceColor: {r: 0.2, g: 0.7529412, b: 0.1882353, a: 1}
+  playerPieceColor: {r: 0.30980393, g: 0.3882353, b: 0.30588236, a: 1}

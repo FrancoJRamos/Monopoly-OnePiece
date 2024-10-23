@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: df3257d556a2a1941a984e0c6b151f22, type: 3}
   m_Name: Shanks
   m_EditorClassIdentifier: 
-  GameMusic: {fileID: 8300000, guid: 9ecd79cb5e1146944b3b133312b58c67, type: 3}
-  GameMusicName: Courage and Power
+  GameMusic: {fileID: 8300000, guid: 8843a779f2501d643a97bff8c01fbba6, type: 3}
+  GameMusicName: We're Allies!

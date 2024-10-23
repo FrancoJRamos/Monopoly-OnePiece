@@ -58,7 +58,7 @@ public class SceneLoader : MonoBehaviour
                 break;
             case eScene.frontEnd:
                 CanvasManager.Instance.ShowCanvasTitleScreen();                             //load first canvas
-                AudioManager.Instance.currentTrack = AudioManager.Instance.frontEndTrack;   //set front end music
+                AudioManager.Instance.currentTrack = GameManager.Instance.so_ref.gameMusic[(int)eGameMusic.title].GameMusic;   //set front end music
                 PlayerManager.Instance.CreatePlayers();                                     //create your players
                 break;
             case eScene.inGame:

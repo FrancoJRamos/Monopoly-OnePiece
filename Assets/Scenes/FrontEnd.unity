@@ -483,14 +483,15 @@ MonoBehaviour:
   mixers:
   - {fileID: 8823561095310513306, guid: a2fa94a4111b9c74eb2dc9200e401643, type: 2}
   - {fileID: -5918932576582737464, guid: a2fa94a4111b9c74eb2dc9200e401643, type: 2}
+  - {fileID: 9157337634496423395, guid: a2fa94a4111b9c74eb2dc9200e401643, type: 2}
   volume:
-  - 0
-  - 0
+  - 1
+  - 1
+  - 1
   BGM: {fileID: 276918179}
   Effects: {fileID: 1032548562}
   Voice: {fileID: 0}
   currentTrack: {fileID: 0}
-  frontEndTrack: {fileID: 8300000, guid: a72077e44b40b364ba2e5b205eadad21, type: 3}
 --- !u!1 &1032548559
 GameObject:
   m_ObjectHideFlags: 0

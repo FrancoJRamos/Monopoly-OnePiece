@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.Audio;
 
-public enum eGameMusic { nuetral, buggy, shanks, teach, luffy, charlotte, kaido, edward, roger, terminator}
+public enum eGameMusic { nuetral, buggy, shanks, teach, luffy, charlotte, kaido, edward, roger, title}
 [CreateAssetMenu(fileName = "New GameMusic", menuName = "Create GameMusic")]
 public class soGameMusic : ScriptableObject
 {

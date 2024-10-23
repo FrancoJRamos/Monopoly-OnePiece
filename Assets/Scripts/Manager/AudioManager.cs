@@ -8,7 +8,7 @@ public class AudioManager : MonoBehaviour
     public static AudioManager Instance;
 
     [NamedArray(typeof(eMixers))] public AudioMixerGroup[] mixers;
-    [NamedArray(typeof(eMixers))] public float[] volume = { 1f, 1f, 1f};  //0 on a mixer is not quiet, its an average
+    [NamedArray(typeof(eMixers))] public float[] volume = { 1f, 1f, 1f};  //stores the values that should be on the sliders in options
     [NamedArray(typeof(eMixers))] private string[] strMixers = { "MusicVol", "EffectsVol", "VoiceVol" };    //Has to be the same value as how the mixers are exposed
 
     public AudioSource BGM;
@@ -16,7 +16,6 @@ public class AudioManager : MonoBehaviour
     public AudioSource Voice;
     [Space]
     public AudioClip currentTrack;
-    public AudioClip frontEndTrack;
 
     private void Awake()
     {
@@ -29,4 +28,11 @@ public class AudioManager : MonoBehaviour
         volume[(int)_mixer] = _soundLevel;  //updates the appropriate volume element in the array
     }
 
+
+    public void ChangeBGMTrack(AudioClip _clip)
+    {
+        BGM.Stop();
+        BGM.clip = _clip;
+        BGM.Play();
+    }
 }

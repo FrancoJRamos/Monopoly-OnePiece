@@ -39,3 +39,14 @@ MonoBehaviour:
   - {fileID: 11400000, guid: a94c6724377d5034cba6efd93ef9a8a2, type: 2}
   - {fileID: 11400000, guid: 39110bd2ed72eb54693df440faea605e, type: 2}
   - {fileID: 11400000, guid: f8c26c8b468cd6a4cbf02e6730f16eb8, type: 2}
+  gameMusic:
+  - {fileID: 11400000, guid: 9f6a0f639a0f2c340b82be812c7b9d03, type: 2}
+  - {fileID: 11400000, guid: 7c9b795573b55254cb08ff0d624e7b73, type: 2}
+  - {fileID: 11400000, guid: f4c939cf32debdf42933f6b306b27ff4, type: 2}
+  - {fileID: 11400000, guid: af49b7fe46e538f43a1264fd38e910a8, type: 2}
+  - {fileID: 11400000, guid: ca3db0b36abbf8f44a119f1653ebbb6c, type: 2}
+  - {fileID: 11400000, guid: 6621c2778702f85478ecfc92d01356a3, type: 2}
+  - {fileID: 11400000, guid: 13c6009ad6cb08540ace189a572b3e27, type: 2}
+  - {fileID: 11400000, guid: 4e643be2aefad88488390ac432ac8a2f, type: 2}
+  - {fileID: 11400000, guid: 8ec9418a20b22ce4c8467fc433c130ce, type: 2}
+  - {fileID: 11400000, guid: f00859741afbcbc4c8cf9c22976753a9, type: 2}

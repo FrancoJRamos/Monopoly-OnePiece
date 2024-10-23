@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class Options : MonoBehaviour
@@ -10,11 +11,14 @@ public class Options : MonoBehaviour
     [Space]
     public TMP_Dropdown dropdownDice;
     public TMP_Dropdown dropdownGameMusic;
+    [Space]
+    public AudioClip optionsMusicTrack;
 
     private void Start()
     {
         sliderMusic.value = AudioManager.Instance.volume[(int)eMixers.music];   //update the value on the slider to reflect the current value in the volume array for that mixer
         sliderEffects.value = AudioManager.Instance.volume[(int)eMixers.effects];
+        sliderVoice.value = AudioManager.Instance.volume[(int)eMixers.voice];
     }
 
     public void OnBackClicked()
@@ -22,6 +26,7 @@ public class Options : MonoBehaviour
         Debug.Log("<color=yellow>Back Clicked");
 
         SFXManager.Instance.PlayCancelSound();
+        AudioManager.Instance.ChangeBGMTrack(AudioManager.Instance.currentTrack);
         Destroy(this.gameObject);
     }
 
@@ -53,19 +58,19 @@ public class Options : MonoBehaviour
     {
         SFXManager.Instance.PlayConfirmSound();
         DataManager.Instance.inGameMusicIndex = _value;
-        //if(_value != DataManager.Instance.inGameMusicIndex)
-        //{
-        //    Debug.Log("<color=blue>Change Music</color>");
-        //    AudioManager.Instance.BGM.Stop();
-        //    AudioManager.Instance.BGM.clip = GameManager.Instance.so_ref.gameMusic[_value].GameMusic;
-        //    AudioManager.Instance.BGM.Play();
+        //Debug.Log("<color=blue>Change Music</color>");
+        AudioManager.Instance.ChangeBGMTrack(GameManager.Instance.so_ref.gameMusic[_value].GameMusic);
 
-        //}
+        
+        if(SceneManager.GetActiveScene().buildIndex == (int)eScene.inGame)              //if in game, change current track
+        {
+            AudioManager.Instance.currentTrack = GameManager.Instance.so_ref.gameMusic[_value].GameMusic;
+        }
     }
 
     public void UpdateFromDataManager()
     {
-        dropdownDice.value = DataManager.Instance.currentDice;      //update current dice
+        dropdownDice.value = DataManager.Instance.currentDice;                  //update current dice
         OnDropDownDice(DataManager.Instance.currentDice);
         dropdownGameMusic.value = DataManager.Instance.inGameMusicIndex;        //update current music
         OnDropdownGamemusic(DataManager.Instance.inGameMusicIndex);
