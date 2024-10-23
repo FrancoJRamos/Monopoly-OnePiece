@@ -18,4 +18,5 @@ public class soPlayerPiece : ScriptableObject
     public GameObject playerPieceModel;
     public AudioClip playerPieceAdvantageTheme;
     public AudioClip playerPieceVoiceSelected;
+    public Color playerPieceColor;
 }

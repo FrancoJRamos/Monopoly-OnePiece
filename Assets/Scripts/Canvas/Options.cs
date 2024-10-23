@@ -6,7 +6,8 @@ public class Options : MonoBehaviour
 {
     public Slider sliderMusic;
     public Slider sliderEffects;
-    //public Image imageDice;
+    public Slider sliderVoice;
+    [Space]
     public TMP_Dropdown dropdownDice;
     public TMP_Dropdown dropdownGameMusic;
 
@@ -35,6 +36,11 @@ public class Options : MonoBehaviour
         AudioManager.Instance.SetMixerLevel(eMixers.effects, _value);
     }
 
+    public void OnVoiceVolumeChanged(float _value)
+    {
+        AudioManager.Instance.SetMixerLevel(eMixers.voice, _value);
+    }
+
     public void OnDropDownDice(int _value)
     {
         Debug.Log("Value:" + _value);
@@ -47,6 +53,14 @@ public class Options : MonoBehaviour
     {
         SFXManager.Instance.PlayConfirmSound();
         DataManager.Instance.inGameMusicIndex = _value;
+        //if(_value != DataManager.Instance.inGameMusicIndex)
+        //{
+        //    Debug.Log("<color=blue>Change Music</color>");
+        //    AudioManager.Instance.BGM.Stop();
+        //    AudioManager.Instance.BGM.clip = GameManager.Instance.so_ref.gameMusic[_value].GameMusic;
+        //    AudioManager.Instance.BGM.Play();
+
+        //}
     }
 
     public void UpdateFromDataManager()

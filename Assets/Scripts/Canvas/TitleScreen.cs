@@ -1,8 +1,17 @@
 using UnityEngine;
+using UnityEngine.Video;
 
 public class TitleScreen : MonoBehaviour
 {
     [SerializeField]private float idleTimer=20f;
+    [HideInInspector]public VideoPlayer thisVideo;
+
+    private void Start()
+    {
+        Invoke(nameof(GoToOpeningMovie), idleTimer);
+        
+    }
+
     public void OnStartClicked()
     {
         SFXManager.Instance.PlayConfirmSound();
@@ -10,14 +19,9 @@ public class TitleScreen : MonoBehaviour
         Destroy(this.gameObject);
     }
 
-    private void Start()
-    {
-        Invoke(nameof(GoToOpeningMovie), idleTimer);
-    }
-
     private void GoToOpeningMovie()
     {
         Debug.Log("<color=yellow>Load Opening Movie</color>");
-        SceneLoader.Instance.LoadOpeningVideo();
+        SceneLoader.Instance.LoadScene(eScene.openingVideo);
     }
 }

@@ -7,17 +7,24 @@ public class GameManager : MonoBehaviour
 
     private void Awake()
     {
-        Instance = this;
+        if(Instance != null && Instance != this)
+        {
+            Debug.Log("<color=yellow>Destroy New GameManager</color>");
+            Destroy(this.gameObject);
+        }
+        else
+        {
+            Instance = this;
+            DontDestroyOnLoad(this.gameObject);
+        }
     }
 
     private void Start()
     {
         Debug.Log("Starting Game...");
+        //TODO
+        //show loading screen ... get scripts ready, go to opening movie
 
-        
-        AudioManager.Instance.volume[(int)eMixers.music] = 1f;      //set volumes array for each mixer to 1
-        AudioManager.Instance.volume[(int)eMixers.effects] = 1f;
-        PlayerManager.Instance.CreatePlayers();                     //create your players
-        CanvasManager.Instance.ShowCanvasTitleScreen();             //load front end1
+
     }
 }

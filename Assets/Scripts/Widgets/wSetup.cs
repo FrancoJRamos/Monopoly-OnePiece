@@ -44,16 +44,7 @@ public class wSetup : MonoBehaviour
         CharacterSelect.Instance.StoreIncomingWidget(this);
         //thisPlayerPiece = thisPlayer.so_PlayerPiece.playerPiece;
         
-        
-        //code block from base monopoly to cyclet through player pieces
-        /*
-        thisPlayer.IncrementPlayerPiece();
-        ShowButton();
-        if (PlayerManager.Instance.CheckForDupePieces(thisPlayer.playerIndex))
-        {
-            OnPieceClicked();
-        }
-        */
+     
     }
 
     public void OnPieceSelected(int _index)
@@ -79,7 +70,7 @@ public class wSetup : MonoBehaviour
     {
         foreach (Image i in buttons)
         {
-            i.color = thisPlayer.playerColor;
+            i.color = thisPlayer.so_PlayerPiece.playerPieceColor;
         }
     }
     public void ShowButton()

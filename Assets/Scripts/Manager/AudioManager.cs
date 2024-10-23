@@ -8,11 +8,15 @@ public class AudioManager : MonoBehaviour
     public static AudioManager Instance;
 
     [NamedArray(typeof(eMixers))] public AudioMixerGroup[] mixers;
-    [NamedArray(typeof(eMixers))] public float[] volume = { 0f, 0f, 0f};  //0 on a mixer is not quiet, its an average
+    [NamedArray(typeof(eMixers))] public float[] volume = { 1f, 1f, 1f};  //0 on a mixer is not quiet, its an average
     [NamedArray(typeof(eMixers))] private string[] strMixers = { "MusicVol", "EffectsVol", "VoiceVol" };    //Has to be the same value as how the mixers are exposed
 
-    [SerializeField] private AudioSource BGM;
-    [SerializeField] private AudioSource Effects;
+    public AudioSource BGM;
+    public AudioSource Effects;
+    public AudioSource Voice;
+    [Space]
+    public AudioClip currentTrack;
+    public AudioClip frontEndTrack;
 
     private void Awake()
     {

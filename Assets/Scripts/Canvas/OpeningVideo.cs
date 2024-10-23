@@ -13,13 +13,13 @@ public class OpeningVideo : MonoBehaviour
         Debug.Log("<color=yellow>Skip button clicked");
 
         SFXManager.Instance.PlayConfirmSound();
-        SceneLoader.Instance.LoadFrontEnd();
+        SceneLoader.Instance.LoadScene(eScene.frontEnd);
     }
 
     public void OnVideoEnd()
     {
         Debug.Log("<color=yellow>Video Finished</color>");
-        SceneLoader.Instance.LoadFrontEnd();
+        SceneLoader.Instance.LoadScene(eScene.frontEnd);
     }
 
     private void Update()
