@@ -53,4 +53,10 @@ public class CanvasManager : MonoBehaviour
     {
         Instantiate(Resources.Load("Canvas/" + "Canvas_Help") as GameObject);
     }
+
+    public void ShowCanvasHUD()
+    {
+        HUD _hud = Instantiate(Resources.Load("Canvas/"+"Canvas_HUD") as GameObject).GetComponent<HUD>();
+        _hud.InitCanvas();
+    }
 }

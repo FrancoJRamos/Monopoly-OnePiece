@@ -3863,7 +3863,7 @@ GameObject:
   - component: {fileID: 8890339064470477947}
   - component: {fileID: 960270809851361247}
   m_Layer: 5
-  m_Name: canvas_CharacterSelect
+  m_Name: Canvas_CharacterSelect
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-public enum eScene { frontEnd, inGame}
+public enum eScene { openingMovie, frontEnd, inGame}
 public class SceneLoader : MonoBehaviour
 {
     //Move in between scenes
@@ -34,14 +34,20 @@ public class SceneLoader : MonoBehaviour
 
         switch ((eScene)_scene.buildIndex)
         {
+            case eScene.openingMovie:
+                if (AudioManager.Instance != null)
+                {
+                    AudioManager.Instance.BGM.Stop();
+                }
+                break;
             case eScene.frontEnd:
-                CanvasManager.Instance.ShowCanvasOpeningMovie();                                                                //load first canvas
-                AudioManager.Instance.currentTrack = GameManager.Instance.so_ref.gameMusic[(int)eGameMusic.title].GameMusic;   //set front end music
-                PlayerManager.Instance.CreatePlayers();                                                                        //create your players
+                CanvasManager.Instance.ShowCanvasTitleScreen();         //load first canvas
+                AudioManager.Instance.LoadFrontEndTrack();              //set front end music
+                PlayerManager.Instance.CreatePlayers();                 //create your players
                 break;
             case eScene.inGame:
-                //Put In Game Commands Here
-                //Set Correct Sound Source for ingame music
+                AudioManager.Instance.LoadInGameTrack();    //Set Correct Sound Source for ingame music
+                CanvasManager.Instance.ShowCanvasHUD();
                 break;
             default:
                 break;

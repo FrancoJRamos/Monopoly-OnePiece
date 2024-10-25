@@ -93,11 +93,24 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: buttons_standard_0
+      name: buttons_IG_Roll
       rect:
         serializedVersion: 2
         x: 0
@@ -202,7 +215,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: buttons_standard_5
+      name: Buttons_IG_Manage
       rect:
         serializedVersion: 2
         x: 850
@@ -223,7 +236,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: buttons_standard_6
+      name: Buttons_IG_Trade
       rect:
         serializedVersion: 2
         x: 0
@@ -244,7 +257,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: buttons_standard_7
+      name: Buttons_IG_Pause
       rect:
         serializedVersion: 2
         x: 170
@@ -265,7 +278,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: buttons_standard_8
+      name: Buttons_IG_Log
       rect:
         serializedVersion: 2
         x: 340
@@ -663,7 +676,11 @@ TextureImporter:
       Buttons_FE_Options: 451900524
       Buttons_FE_Stats: 298013206
       Buttons_FE_TellAFriend: -1647715437
-      buttons_standard_0: -922798000
+      Buttons_IG_Log: 1180983554
+      Buttons_IG_Manage: -1033251975
+      Buttons_IG_Pause: 2077989142
+      Buttons_IG_Trade: -631845842
+      buttons_IG_Roll: -922798000
       buttons_standard_1: -400551456
       buttons_standard_10: -1597017488
       buttons_standard_11: -1799608987
@@ -680,10 +697,6 @@ TextureImporter:
       buttons_standard_29: -2039974427
       buttons_standard_30: -731917212
       buttons_standard_31: -450671775
-      buttons_standard_5: -1033251975
-      buttons_standard_6: -631845842
-      buttons_standard_7: 2077989142
-      buttons_standard_8: 1180983554
       buttons_standard_9: 1185802331
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0

@@ -26,7 +26,7 @@ public class TitleScreen : MonoBehaviour
     private void GoToOpeningMovie()
     {
         Debug.Log("<color=yellow>Load Opening Movie</color>");
-        CanvasManager.Instance.ShowCanvasOpeningMovie();
+        SceneLoader.Instance.LoadScene(eScene.openingMovie);
         AudioManager.Instance.BGM.Stop();
         Destroy(this.gameObject);
     }

@@ -6,7 +6,13 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/OpeningVideo.unity
+    guid: 0770043f2b1d41e4c976b785a2bcc050
+  - enabled: 1
     path: Assets/Scenes/FrontEnd.unity
     guid: e4da28d7128db754da83d8decf98e6ff
+  - enabled: 1
+    path: Assets/Scenes/InGame.unity
+    guid: dfb4757007c3c2d4c8844b5c950ef0b3
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0

@@ -20,7 +20,16 @@ public class AudioManager : MonoBehaviour
 
     private void Awake()
     {
-        Instance = this;
+        if (Instance != null && Instance != this)
+        {
+            Debug.Log("<color=yellow>Destroy New GameManager</color>");
+            Destroy(this.gameObject);
+        }
+        else
+        {
+            Instance = this;
+            DontDestroyOnLoad(this.gameObject);
+        }
     }
 
     public void SetMixerLevel(eMixers _mixer, float _soundLevel)
@@ -36,6 +45,18 @@ public class AudioManager : MonoBehaviour
         BGM.Stop();
         BGM.clip = _clip;
         BGM.Play();
+    }
+
+    public void LoadInGameTrack()
+    {
+        currentTrack = GameManager.Instance.so_ref.gameMusic[DataManager.Instance.inGameMusicIndex].GameMusic;
+        ChangeBGMTrack(currentTrack);
+    }
+
+    public void LoadFrontEndTrack()
+    {
+        currentTrack = GameManager.Instance.so_ref.gameMusic[(int)eGameMusic.title].GameMusic;
+        ChangeBGMTrack(currentTrack);
     }
 
     public void PlayEffect(eEffect _effect)

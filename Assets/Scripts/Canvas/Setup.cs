@@ -60,7 +60,7 @@ public class Setup : MonoBehaviour
         Debug.Log("<color=yellow>Play (Setup) Clicked</color>");
 
         AudioManager.Instance.PlayEffect(eEffect.confirm);
-        //load next scene
+        SceneLoader.Instance.LoadScene(eScene.inGame);        //load next scene
     }
 
     public void OnEnvironmentsClicked()
