@@ -1,5 +1,7 @@
 using UnityEngine;
 
+
+public enum eEffect { confirm, cancel, noGo}
 [CreateAssetMenu(fileName ="New Reference",menuName ="Create Reference")]
 public class soReference : ScriptableObject
 {
@@ -8,4 +10,5 @@ public class soReference : ScriptableObject
     public Color[] playerColors;                                          //update color from an so array or from the player piece
     [NamedArray(typeof(eEnvironment))] public soEnvironment[] environments;
     [NamedArray(typeof(eGameMusic))] public soGameMusic[] gameMusic;
+    [NamedArray(typeof(eEffect))] public AudioClip[] gameEffects;
 }

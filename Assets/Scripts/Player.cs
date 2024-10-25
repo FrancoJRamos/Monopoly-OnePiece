@@ -15,7 +15,7 @@ public class Player : MonoBehaviour
     [Header("Front End")]
     public int playerIndex;
     public string playerName;
-    public soPlayerType so_PlayerType = GameManager.Instance.so_ref.playerTypes[(int)ePlayerType.none]; //set none as default value
+    public soPlayerType so_PlayerType; //set none as default value
     public soPlayerPiece so_PlayerPiece;
     public Color playerColor;
 

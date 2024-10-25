@@ -63,7 +63,7 @@ public class Environments : MonoBehaviour
     {
         Debug.Log("On Back Clicked(Environments)");
 
-        SFXManager.Instance.PlayCancelSound();
+        AudioManager.Instance.PlayEffect(eEffect.cancel);
         Destroy(this.gameObject);
     }
 }

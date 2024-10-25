@@ -16,8 +16,8 @@ public class Options : MonoBehaviour
 
     private void Start()
     {
-        sliderMusic.value = AudioManager.Instance.volume[(int)eMixers.music];   //update the value on the slider to reflect the current value in the volume array for that mixer
-        sliderEffects.value = AudioManager.Instance.volume[(int)eMixers.effects];
+        sliderMusic.value = AudioManager.Instance.volume[(int)eMixers.music];       //update the value on the slider to reflect the current value in the volume array for that mixer
+        sliderEffects.value = AudioManager.Instance.volume[(int)eMixers.effects];   //is this where the value is changing?
         sliderVoice.value = AudioManager.Instance.volume[(int)eMixers.voice];
     }
 
@@ -25,7 +25,7 @@ public class Options : MonoBehaviour
     {
         Debug.Log("<color=yellow>Back Clicked");
 
-        SFXManager.Instance.PlayCancelSound();
+        AudioManager.Instance.PlayEffect(eEffect.cancel);
         AudioManager.Instance.ChangeBGMTrack(AudioManager.Instance.currentTrack);
         Destroy(this.gameObject);
     }
@@ -49,14 +49,13 @@ public class Options : MonoBehaviour
     public void OnDropDownDice(int _value)
     {
         Debug.Log("Value:" + _value);
-        //imageDice.sprite = GameManager.Instance.so_ref.playerPieces[_value].playerPieceFlag;        //change Image Value to Correspond to Value using so_ref
-        SFXManager.Instance.PlayConfirmSound();
+        AudioManager.Instance.PlayEffect(eEffect.confirm);
         DataManager.Instance.currentDice = _value;
     }
 
     public void OnDropdownGamemusic(int _value)
     {
-        SFXManager.Instance.PlayConfirmSound();
+        AudioManager.Instance.PlayEffect(eEffect.confirm);
         DataManager.Instance.inGameMusicIndex = _value;
         //Debug.Log("<color=blue>Change Music</color>");
         AudioManager.Instance.ChangeBGMTrack(GameManager.Instance.so_ref.gameMusic[_value].GameMusic);

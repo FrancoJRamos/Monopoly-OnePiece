@@ -46,7 +46,7 @@ public class wCharacterSelect : MonoBehaviour
             CharacterSelect.Instance.Characters[i].SetCharacterDeActive();
         }
 
-        SFXManager.Instance.PlayConfirmSound();
+        AudioManager.Instance.PlayEffect(eEffect.confirm);
         pieceImage.sprite = gm.so_ref.playerPieces[PieceIndex].playerPieceArtActive;    //set art to active using piece reference & widget index
         
         if (this.GetComponentInChildren<Outline>()) //set outline color using CharacterSelect reference

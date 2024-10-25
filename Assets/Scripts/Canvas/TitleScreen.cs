@@ -9,12 +9,16 @@ public class TitleScreen : MonoBehaviour
     private void Start()
     {
         Invoke(nameof(GoToOpeningMovie), idleTimer);
-        
+
+        if (!AudioManager.Instance.BGM.isPlaying)
+        {
+            AudioManager.Instance.BGM.Play();
+        }
     }
 
     public void OnStartClicked()
     {
-        SFXManager.Instance.PlayConfirmSound();
+        AudioManager.Instance.PlayEffect(eEffect.confirm);
         CanvasManager.Instance.ShowCanvasFrontEnd();
         Destroy(this.gameObject);
     }
@@ -22,6 +26,8 @@ public class TitleScreen : MonoBehaviour
     private void GoToOpeningMovie()
     {
         Debug.Log("<color=yellow>Load Opening Movie</color>");
-        SceneLoader.Instance.LoadScene(eScene.openingVideo);
+        CanvasManager.Instance.ShowCanvasOpeningMovie();
+        AudioManager.Instance.BGM.Stop();
+        Destroy(this.gameObject);
     }
 }

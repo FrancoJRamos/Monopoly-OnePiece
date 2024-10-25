@@ -22,7 +22,7 @@ public class wEnvironment : MonoBehaviour
         Environments.Instance.UpdateEnvironment(thisEnvironment);
         Environments.Instance.HideEnvironmentsSelected();
         ToggleSelected(true);
-        SFXManager.Instance.PlayConfirmSound();
+        AudioManager.Instance.PlayEffect(eEffect.confirm);
         DataManager.Instance.currentEnvironment = thisEnvironment;
     }
 

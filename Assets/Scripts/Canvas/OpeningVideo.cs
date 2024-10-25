@@ -12,14 +12,16 @@ public class OpeningVideo : MonoBehaviour
     {
         Debug.Log("<color=yellow>Skip button clicked");
 
-        SFXManager.Instance.PlayConfirmSound();
-        SceneLoader.Instance.LoadScene(eScene.frontEnd);
+        AudioManager.Instance.PlayEffect(eEffect.confirm);
+        CanvasManager.Instance.ShowCanvasTitleScreen();
+        Destroy(this.gameObject);
     }
 
     public void OnVideoEnd()
     {
         Debug.Log("<color=yellow>Video Finished</color>");
-        SceneLoader.Instance.LoadScene(eScene.frontEnd);
+        CanvasManager.Instance.ShowCanvasTitleScreen();
+        Destroy(this.gameObject);
     }
 
     private void Update()

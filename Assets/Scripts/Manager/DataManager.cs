@@ -11,6 +11,8 @@ public class DataManager : MonoBehaviour
     public int currentDifficulty = 2;
     public int inGameMusicIndex = 0;
 
+
+
     private void Awake()
     {
         Instance = this;

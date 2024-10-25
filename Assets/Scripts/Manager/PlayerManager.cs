@@ -27,6 +27,7 @@ public class PlayerManager : MonoBehaviour
             players[i].playerName = players[i].name;            //change the variable in player script
             players[i].so_PlayerPiece = gm.so_ref.playerPieces[i];//initialize so_playerpiece in player script with the so object found in ref using the index of i
             players[i].playerColor = gm.so_ref.playerColors[i];
+            players[i].so_PlayerType = gm.so_ref.playerTypes[(int)ePlayerType.none];
         }
 
         players[0].so_PlayerType = gm.so_ref.playerTypes[(int)ePlayerType.human];

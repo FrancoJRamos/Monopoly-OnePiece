@@ -51,7 +51,7 @@ public class Setup : MonoBehaviour
     {
         Debug.Log("<color=yellow>Cancel Clicked");
 
-        SFXManager.Instance.PlayCancelSound();
+        AudioManager.Instance.PlayEffect(eEffect.cancel);
         Destroy(this.gameObject);
     }
 
@@ -59,7 +59,7 @@ public class Setup : MonoBehaviour
     {
         Debug.Log("<color=yellow>Play (Setup) Clicked</color>");
 
-        SFXManager.Instance.PlayConfirmSound();
+        AudioManager.Instance.PlayEffect(eEffect.confirm);
         //load next scene
     }
 
@@ -67,13 +67,13 @@ public class Setup : MonoBehaviour
     {
         Debug.Log("<color=yellow>Environments Clicked");
 
-        SFXManager.Instance.PlayConfirmSound();
+        AudioManager.Instance.PlayEffect(eEffect.confirm);
         CanvasManager.Instance.ShowCanvasEnvironments();
     }
 
     public void OnDifficultyChanged(int _value)
     {
-        SFXManager.Instance.PlayConfirmSound();
+        AudioManager.Instance.PlayEffect(eEffect.confirm);
         DataManager.Instance.currentDifficulty = _value;
     }
 

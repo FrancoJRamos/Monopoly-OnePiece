@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.Audio;
 
 public enum eMixers { music, effects, voice}
+public enum eVoiceType { selected, positive, negative}
 
 public class AudioManager : MonoBehaviour
 {
@@ -25,7 +26,8 @@ public class AudioManager : MonoBehaviour
     public void SetMixerLevel(eMixers _mixer, float _soundLevel)
     {
         mixers[(int)_mixer].audioMixer.SetFloat(strMixers[(int)_mixer], Mathf.Log10(_soundLevel)*20f);      //take the incoming mixer store its value as an index, use set float (from audio mixer object[audiomixergroup value] and set the float using a log function. sets its value between -80 and 20
-        volume[(int)_mixer] = _soundLevel;  //updates the appropriate volume element in the array
+        volume[(int)_mixer] = _soundLevel;                                                                  //updates the appropriate volume element in the array
+
     }
 
 
@@ -34,5 +36,30 @@ public class AudioManager : MonoBehaviour
         BGM.Stop();
         BGM.clip = _clip;
         BGM.Play();
+    }
+
+    public void PlayEffect(eEffect _effect)
+    {
+        Effects.PlayOneShot(GameManager.Instance.so_ref.gameEffects[(int)_effect]);
+
+        Debug.Log("mixer [" + eMixers.effects + "] volume set as [" + volume[(int)eMixers.effects] +"]");
+    }
+
+    public void PlayVoice(ePlayerPiece _piece, eVoiceType _voiceType)
+    {
+        switch (_voiceType)
+        {
+            case eVoiceType.selected:
+                Voice.PlayOneShot(GameManager.Instance.so_ref.playerPieces[(int)_piece].playerPieceVoiceSelected);
+                break;
+            case eVoiceType.positive:
+                //play clip here
+                break;
+            case eVoiceType.negative:
+                //play clip here
+                break;
+            default:
+                break;
+        }
     }
 }
