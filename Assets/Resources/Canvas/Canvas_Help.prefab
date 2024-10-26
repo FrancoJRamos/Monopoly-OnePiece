@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 1778346987267910558}
   - component: {fileID: 4121864802074654838}
   - component: {fileID: 5309585907402185109}
+  - component: {fileID: 2694134219218345981}
   m_Layer: 5
   m_Name: Canvas_Help
   m_TagString: Untagged
@@ -117,6 +118,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6aa1fcc91c0f6d14eb5043f2473213b3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!95 &2694134219218345981
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 885287254822786965}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 573d71b1c9b9bbb49bc8df7eb8efcd3c, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &898935566204610926
 GameObject:
   m_ObjectHideFlags: 0
@@ -529,7 +552,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: TITLE
+  m_text: HELP & ABOUT
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 7e98df0208e3a5f48ad405904db70fda, type: 2}
   m_sharedMaterial: {fileID: 5959305716979363896, guid: 7e98df0208e3a5f48ad405904db70fda, type: 2}
@@ -1972,9 +1995,9 @@ RectTransform:
   - {fileID: 5743534481791401480}
   m_Father: {fileID: 2580922122776907560}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 125.00001, y: -50}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 150, y: 150}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3764409987945886684
