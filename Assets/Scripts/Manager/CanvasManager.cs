@@ -59,4 +59,16 @@ public class CanvasManager : MonoBehaviour
         HUD _hud = Instantiate(Resources.Load("Canvas/"+"Canvas_HUD") as GameObject).GetComponent<HUD>();
         _hud.InitCanvas();
     }
+
+    public void ShowCanvasPause(HUD _hud)
+    {
+        Pause _pause=Instantiate(Resources.Load("Canvas/" + "Canvas_Pause") as GameObject).GetComponent<Pause>();
+        _pause.hud = _hud;
+    }
+
+    public void ShowWidgetMessage(string _header,  string _message, RectTransform _parent)
+    {
+        wMessage _wMessage = Instantiate(Resources.Load("Widgets/" + "wMessage") as GameObject, _parent).GetComponent<wMessage>();
+        _wMessage.InitWidget(_header, _message);
+    }
 }

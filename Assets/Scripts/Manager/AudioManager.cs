@@ -22,7 +22,7 @@ public class AudioManager : MonoBehaviour
     {
         if (Instance != null && Instance != this)
         {
-            Debug.Log("<color=yellow>Destroy New GameManager</color>");
+            Debug.Log("<color=yellow>Destroy New AudioManager</color>");
             Destroy(this.gameObject);
         }
         else
@@ -50,6 +50,7 @@ public class AudioManager : MonoBehaviour
     public void LoadInGameTrack()
     {
         currentTrack = GameManager.Instance.so_ref.gameMusic[DataManager.Instance.inGameMusicIndex].GameMusic;
+        //Debug.Log("Play: " + GameManager.Instance.so_ref.gameMusic[DataManager.Instance.inGameMusicIndex].GameMusicName);
         ChangeBGMTrack(currentTrack);
     }
 
@@ -63,7 +64,7 @@ public class AudioManager : MonoBehaviour
     {
         Effects.PlayOneShot(GameManager.Instance.so_ref.gameEffects[(int)_effect]);
 
-        Debug.Log("mixer [" + eMixers.effects + "] volume set as [" + volume[(int)eMixers.effects] +"]");
+        //Debug.Log("mixer [" + eMixers.effects + "] volume set as [" + volume[(int)eMixers.effects] +"]");
     }
 
     public void PlayVoice(ePlayerPiece _piece, eVoiceType _voiceType)

@@ -14,6 +14,7 @@ public class Options : MonoBehaviour
     [Space]
     public AudioClip optionsMusicTrack;
 
+
     private void Start()
     {
         sliderMusic.value = AudioManager.Instance.volume[(int)eMixers.music];       //update the value on the slider to reflect the current value in the volume array for that mixer
@@ -24,9 +25,12 @@ public class Options : MonoBehaviour
     public void OnBackClicked()
     {
         Debug.Log("<color=yellow>Back Clicked");
-
         AudioManager.Instance.PlayEffect(eEffect.cancel);
-        AudioManager.Instance.ChangeBGMTrack(AudioManager.Instance.currentTrack);
+
+        if(SceneManager.GetActiveScene().buildIndex == (int)eScene.frontEnd || AudioManager.Instance.BGM.clip != AudioManager.Instance.currentTrack)
+        {
+            AudioManager.Instance.ChangeBGMTrack(AudioManager.Instance.currentTrack);
+        }
         Destroy(this.gameObject);
     }
 
@@ -48,7 +52,7 @@ public class Options : MonoBehaviour
 
     public void OnDropDownDice(int _value)
     {
-        Debug.Log("Value:" + _value);
+        //Debug.Log("Value:" + _value);
         AudioManager.Instance.PlayEffect(eEffect.confirm);
         DataManager.Instance.currentDice = _value;
     }
@@ -61,7 +65,7 @@ public class Options : MonoBehaviour
         AudioManager.Instance.ChangeBGMTrack(GameManager.Instance.so_ref.gameMusic[_value].GameMusic);
 
         
-        if(SceneManager.GetActiveScene().buildIndex == (int)eScene.inGame)              //if in game, change current track
+        if(SceneManager.GetActiveScene().buildIndex == (int)eScene.inGame)              //if in game , change current track
         {
             AudioManager.Instance.currentTrack = GameManager.Instance.so_ref.gameMusic[_value].GameMusic;
         }

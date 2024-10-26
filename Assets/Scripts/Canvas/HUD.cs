@@ -36,6 +36,7 @@ public class HUD : MonoBehaviour
 
     public void OnPauseClicked() 
     {
-        SceneLoader.Instance.LoadScene(eScene.frontEnd);
+        CanvasManager.Instance.ShowCanvasPause(this);
+        gameObject.SetActive(false);
     }
 }

@@ -22,9 +22,5 @@ public class GameManager : MonoBehaviour
     private void Start()
     {
         Debug.Log("Starting Game...");
-        //TODO
-        //show loading screen ... get scripts ready, go to opening movie
-
-
     }
 }
