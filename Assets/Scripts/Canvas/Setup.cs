@@ -58,6 +58,7 @@ public class Setup : MonoBehaviour
     public void OnPlayClicked()
     {
         Debug.Log("<color=yellow>Play (Setup) Clicked</color>");
+        //store all players inside player manager?
 
         AudioManager.Instance.PlayEffect(eEffect.confirm);
         SceneLoader.Instance.LoadScene(eScene.inGame);        //load next scene

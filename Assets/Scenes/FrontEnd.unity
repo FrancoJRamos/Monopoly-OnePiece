@@ -490,7 +490,7 @@ MonoBehaviour:
   - 1
   BGM: {fileID: 276918179}
   Effects: {fileID: 1032548562}
-  Voice: {fileID: 0}
+  Voice: {fileID: 1438486327}
   currentTrack: {fileID: 0}
 --- !u!1 &1032548559
 GameObject:

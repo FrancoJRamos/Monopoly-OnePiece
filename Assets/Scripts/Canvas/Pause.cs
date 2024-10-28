@@ -5,11 +5,6 @@ public class Pause : MonoBehaviour
     public HUD hud;
     Animator animator;
 
-    public void PlayCloseAnimation()
-    {
-
-    }
-
     public void OnOptionsClicked()
     {
         AudioManager.Instance.PlayEffect(eEffect.confirm);
@@ -41,6 +36,7 @@ public class Pause : MonoBehaviour
 
     public void OnResumeClicked()
     {
+        AudioManager.Instance.PlayEffect(eEffect.cancel);
         hud.gameObject.SetActive(true);
         Destroy(this.gameObject);
     }

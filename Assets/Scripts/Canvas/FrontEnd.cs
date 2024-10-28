@@ -47,6 +47,7 @@ public class FrontEnd : MonoBehaviour
 
     public void OnHelpAndAboutClicked()
     {
+        AudioManager.Instance.PlayEffect(eEffect.confirm);
         CanvasManager.Instance.ShowCanvasHelpAndAbout();
     }
 

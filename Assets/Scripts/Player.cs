@@ -18,6 +18,7 @@ public class Player : MonoBehaviour
     public soPlayerType so_PlayerType; //set none as default value
     public soPlayerPiece so_PlayerPiece;
     public Color playerColor;
+    private wPlayerInfo thisPlayerInfo; // use as shortcut to update HUD from Player Manager when in InGame Scene
 
     public void IncrementPlayerPiece()
     {
@@ -44,5 +45,10 @@ public class Player : MonoBehaviour
     public void SetPlayerPiece(int _index)
     {
         so_PlayerPiece = GameManager.Instance.so_ref.playerPieces[_index];
+    }
+
+    public void SetPlayerInfo(wPlayerInfo _Info)
+    {
+        thisPlayerInfo = _Info;
     }
 }

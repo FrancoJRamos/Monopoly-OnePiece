@@ -10,7 +10,16 @@ public class PlayerManager : MonoBehaviour
 
     private void Awake()
     {
-        Instance = this;
+        if (Instance != null && Instance != this)
+        {
+            Debug.Log("<color=yellow>Destroy New DataManager</color>");
+            Destroy(this.gameObject);
+        }
+        else
+        {
+            Instance = this;
+            DontDestroyOnLoad(this.gameObject);
+        }
     }
 
     public void CreatePlayers()

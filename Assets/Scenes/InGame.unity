@@ -883,7 +883,7 @@ MonoBehaviour:
   - 1
   BGM: {fileID: 282337439}
   Effects: {fileID: 433263363}
-  Voice: {fileID: 0}
+  Voice: {fileID: 2140482754}
   currentTrack: {fileID: 8300000, guid: a72077e44b40b364ba2e5b205eadad21, type: 3}
 --- !u!1 &1997581433
 GameObject:
@@ -922,6 +922,7 @@ MonoBehaviour:
   currentDice: 3
   currentDifficulty: 2
   inGameMusicIndex: 0
+  startingMoney: 1500
 --- !u!114 &1997581435
 MonoBehaviour:
   m_ObjectHideFlags: 0

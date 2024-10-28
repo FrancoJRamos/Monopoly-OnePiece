@@ -51,6 +51,6 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 8ec9418a20b22ce4c8467fc433c130ce, type: 2}
   - {fileID: 11400000, guid: f00859741afbcbc4c8cf9c22976753a9, type: 2}
   gameEffects:
-  - {fileID: 8300000, guid: 48da8d5a7c357c443864e39b602b4fcb, type: 3}
-  - {fileID: 8300000, guid: 27e0f6f253c2cd24287d1e0d167b8180, type: 3}
+  - {fileID: 8300000, guid: b23239e7bb451794187773e9a3e917dd, type: 3}
+  - {fileID: 8300000, guid: fb2f8e75932145d448abe3c5deaae701, type: 3}
   - {fileID: 8300000, guid: 71efcfd239832cd46bdbc128ff408e4f, type: 3}

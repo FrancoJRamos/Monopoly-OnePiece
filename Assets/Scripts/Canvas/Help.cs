@@ -29,6 +29,7 @@ public class Help : MonoBehaviour
 
     public void OnBackClicked()
     {
+        AudioManager.Instance.PlayEffect(eEffect.cancel);
         Destroy(this.gameObject);
     }
 }

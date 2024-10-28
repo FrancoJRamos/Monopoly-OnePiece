@@ -43,13 +43,20 @@ public class CharacterSelect : MonoBehaviour
     [HideInInspector] public int selectedPieceIndex;
 
     PlayerManager _PlayerManager;
-
     ePlayerPiece incomingPlayerPiece;
+
+    [Space]
+    [SerializeField] private Animator animator;
+    [SerializeField] private float confirmTimer = 0.5f;
+
+    [HideInInspector]public bool isPlaying;
 
     private void Awake()
     {
         Instance = this;
         Characters = new wCharacterSelect[GameManager.Instance.so_ref.playerPieces.Length];
+        isPlaying = true;
+        
     }
 
     public void InitCanvas(int incomingPieceIndex)
@@ -118,20 +125,36 @@ public class CharacterSelect : MonoBehaviour
 
     public void OnConfirmClicked()
     {
-        //update the player piece value for the selected player
-        Debug.Log("<color=yellow>Confirm(Character Select) Clicked");
-        //_wSetup.thisPlayer.SetPlayerPiece(selectedIndex);
-        _wSetup.OnPieceSelected(selectedPieceIndex);
-        _wSetup.SetColor();
-        AudioManager.Instance.PlayEffect(eEffect.confirm);
+        if (isPlaying) 
+        {
+            Debug.Log("<color=yellow>Confirm(Character Select) Clicked");
+            //_wSetup.thisPlayer.SetPlayerPiece(selectedIndex);
+            _wSetup.OnPieceSelected(selectedPieceIndex);                //update the player piece value for the selected player
+            _wSetup.SetColor();
+            AudioManager.Instance.PlayEffect(eEffect.confirm);
+            //play voice line
+            //invoke a destory after x seconds
+            AudioManager.Instance.PlayVoice((ePlayerPiece)selectedPieceIndex, eVoiceType.selected);
+            isPlaying = false;
+            animator.SetBool("CharacterSelected", true);
+            Invoke(nameof(DestroySelf), confirmTimer);
+        }
+        
+    }
+
+    private void DestroySelf()
+    {
         Destroy(this.gameObject);
     }
 
     public void OnCancelClicked()
     {
-        Debug.Log("<color=yellow>Cancel Clicked");
-        AudioManager.Instance.PlayEffect(eEffect.cancel);
-        Destroy(this.gameObject);
+        if (isPlaying)
+        {
+            Debug.Log("<color=yellow>Cancel Clicked");
+            AudioManager.Instance.PlayEffect(eEffect.cancel);
+            Destroy(this.gameObject);
+        }
     }
 
     public void StoreIncomingWidget(wSetup _Widget)
@@ -144,4 +167,6 @@ public class CharacterSelect : MonoBehaviour
     {
         incomingPlayerPiece = _Piece;
     }
+
+
 }

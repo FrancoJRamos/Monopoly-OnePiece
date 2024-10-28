@@ -20,6 +20,7 @@ public class wCharacterSelect : MonoBehaviour
     public TMP_Text pieceText;
     public int PieceIndex =0;
     GameManager gm = GameManager.Instance;
+
     public ePlayerPiece ePlayerPiece;
     //Initialize Widget when created
     public void InitWidget()
@@ -41,24 +42,28 @@ public class wCharacterSelect : MonoBehaviour
 
     public void SetCharacterActive()
     {
-        for (int i = 0; i < gm.so_ref.playerPieces.Length; i++) 
+        if (CharacterSelect.Instance.isPlaying) 
         {
-            CharacterSelect.Instance.Characters[i].SetCharacterDeActive();
-        }
+            for (int i = 0; i < gm.so_ref.playerPieces.Length; i++)
+            {
+                CharacterSelect.Instance.Characters[i].SetCharacterDeActive();
+            }
 
-        AudioManager.Instance.PlayEffect(eEffect.confirm);
-        pieceImage.sprite = gm.so_ref.playerPieces[PieceIndex].playerPieceArtActive;    //set art to active using piece reference & widget index
+            AudioManager.Instance.PlayEffect(eEffect.confirm);
+            pieceImage.sprite = gm.so_ref.playerPieces[PieceIndex].playerPieceArtActive;    //set art to active using piece reference & widget index
+
+            if (this.GetComponentInChildren<Outline>()) //set outline color using CharacterSelect reference
+            {
+                //Debug.Log("Outline fount 2");
+                this.GetComponentInChildren<Outline>().effectColor = CharacterSelect.Instance.activeOutline;
+            }
+
+            CharacterSelect.Instance.UpdateCanvas(PieceIndex);      //tell character select to update the values of UI Elements
+            CharacterSelect.Instance.selectedPieceIndex = PieceIndex;    //set the index to pass in character select to the player class
+
+            CharacterSelect.Instance.button_Confirm.interactable = true;
+        }
         
-        if (this.GetComponentInChildren<Outline>()) //set outline color using CharacterSelect reference
-        {
-            //Debug.Log("Outline fount 2");
-            this.GetComponentInChildren<Outline>().effectColor = CharacterSelect.Instance.activeOutline;
-        }
-
-        CharacterSelect.Instance.UpdateCanvas(PieceIndex);      //tell character select to update the values of UI Elements
-        CharacterSelect.Instance.selectedPieceIndex = PieceIndex;    //set the index to pass in character select to the player class
-
-        CharacterSelect.Instance.button_Confirm.interactable = true;
     }
 
     public void SetCharacterDeActive()
