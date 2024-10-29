@@ -153,6 +153,9 @@ MonoBehaviour:
   so_PlayerType: {fileID: 11400000, guid: d9b04cc3540f4f74e89788dc7e42c33e, type: 2}
   so_PlayerPiece: {fileID: 11400000, guid: 7f7436c36aaab5e44bfde7675686a085, type: 2}
   playerColor: {r: 0.9150943, g: 0.40143287, b: 0.77597785, a: 1}
+  playerMoney: 0
+  playerBounty: 0
+  isPlayerBountyActive: 0
 --- !u!4 &4878069
 Transform:
   m_ObjectHideFlags: 0
@@ -553,6 +556,9 @@ MonoBehaviour:
   so_PlayerType: {fileID: 11400000, guid: bc8a0d17c6002954fa5f501e0f7ae967, type: 2}
   so_PlayerPiece: {fileID: 11400000, guid: ea4916e2fad27c54485421a940b773a5, type: 2}
   playerColor: {r: 0.9528302, g: 0.26517445, b: 0.31292847, a: 1}
+  playerMoney: 0
+  playerBounty: 0
+  isPlayerBountyActive: 0
 --- !u!4 &754709084
 Transform:
   m_ObjectHideFlags: 0
@@ -694,6 +700,9 @@ MonoBehaviour:
   so_PlayerType: {fileID: 11400000, guid: d9b04cc3540f4f74e89788dc7e42c33e, type: 2}
   so_PlayerPiece: {fileID: 11400000, guid: f7ba2faeb60f3bb48b32e631e11dddd6, type: 2}
   playerColor: {r: 0.24154504, g: 0.60260934, b: 0.8679245, a: 1}
+  playerMoney: 0
+  playerBounty: 0
+  isPlayerBountyActive: 0
 --- !u!4 &1315248309
 Transform:
   m_ObjectHideFlags: 0
@@ -811,6 +820,9 @@ MonoBehaviour:
   so_PlayerType: {fileID: 11400000, guid: 54dc860dcc14b1f42a0078fc96a922a5, type: 2}
   so_PlayerPiece: {fileID: 11400000, guid: 274e6abddbba7ca40959ef95773cc1ad, type: 2}
   playerColor: {r: 0.19942775, g: 0.7529412, b: 0.1882353, a: 1}
+  playerMoney: 0
+  playerBounty: 0
+  isPlayerBountyActive: 0
 --- !u!4 &1593507482
 Transform:
   m_ObjectHideFlags: 0
@@ -952,6 +964,7 @@ MonoBehaviour:
   - {fileID: 1593507481}
   - {fileID: 1315248308}
   - {fileID: 4878068}
+  arePlayersCreated: 0
 --- !u!114 &1997581437
 MonoBehaviour:
   m_ObjectHideFlags: 0

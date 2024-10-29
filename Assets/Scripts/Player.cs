@@ -18,7 +18,11 @@ public class Player : MonoBehaviour
     public soPlayerType so_PlayerType; //set none as default value
     public soPlayerPiece so_PlayerPiece;
     public Color playerColor;
+    
     private wPlayerInfo thisPlayerInfo; // use as shortcut to update HUD from Player Manager when in InGame Scene
+    [HideInInspector] public int playerMoney;
+    [HideInInspector] public int playerBounty;
+    [HideInInspector] public bool isPlayerBountyActive = false;
 
     public void IncrementPlayerPiece()
     {

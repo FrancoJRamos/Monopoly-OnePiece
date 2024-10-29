@@ -43,7 +43,10 @@ public class SceneLoader : MonoBehaviour
             case eScene.frontEnd:
                 CanvasManager.Instance.ShowCanvasTitleScreen();         //load first canvas
                 AudioManager.Instance.LoadFrontEndTrack();              //set front end music
-                PlayerManager.Instance.CreatePlayers();                 //create your players
+                if(!PlayerManager.Instance.arePlayersCreated)
+                {
+                    PlayerManager.Instance.CreatePlayers();             //create your players
+                }
                 break;
             case eScene.inGame:
                 AudioManager.Instance.LoadInGameTrack();    //Set Correct Sound Source for ingame music

@@ -7,6 +7,7 @@ public class PlayerManager : MonoBehaviour
     public Player[] players;
     public const int maxPlayers = 4;
     //[SerializeField] private GameObject playButton;
+    public bool arePlayersCreated = false;
 
     private void Awake()
     {
@@ -41,6 +42,8 @@ public class PlayerManager : MonoBehaviour
 
         players[0].so_PlayerType = gm.so_ref.playerTypes[(int)ePlayerType.human];
         players[1].so_PlayerType = gm.so_ref.playerTypes[(int)ePlayerType.ai];
+
+        arePlayersCreated = true;
     }
 
     public bool CheckForDupePieces(int _playerIndex)
@@ -63,10 +66,8 @@ public class PlayerManager : MonoBehaviour
         return this;
     }
 
-    //private void ToggleInteractiveState(bool state)
-    //{
-    //    playButton.GetComponent<Button>().interactable = state;
-    //}
-
-    //check for duplicate pieces
+    public void SetCurrentPlayer(Player _player)
+    {
+        //make current player current player
+    }
 }
