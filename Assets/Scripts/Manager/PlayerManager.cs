@@ -5,9 +5,12 @@ public class PlayerManager : MonoBehaviour
 {
     public static PlayerManager Instance;
     public Player[] players;
+    
     public const int maxPlayers = 4;
-    //[SerializeField] private GameObject playButton;
+
     public bool arePlayersCreated = false;
+
+    public int curPlayer;
 
     private void Awake()
     {
@@ -21,6 +24,29 @@ public class PlayerManager : MonoBehaviour
             Instance = this;
             DontDestroyOnLoad(this.gameObject);
         }
+    }
+
+    private void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.G))
+        {
+            curPlayer++;
+            if(curPlayer > 2)   // for each, if not none, step into that player
+            {
+                curPlayer = 0;
+            }
+
+            ChangePlayer();
+        }
+    }
+
+    public void ChangePlayer()
+    {
+        for (int i = 0; i < maxPlayers; i++)
+        {
+            players[i].ChangeCurrent(false);
+        }
+        players[curPlayer].ChangeCurrent(true);
     }
 
     public void CreatePlayers()
@@ -46,6 +72,23 @@ public class PlayerManager : MonoBehaviour
         arePlayersCreated = true;
     }
 
+    public void UpdatePlayersForGame()
+    {
+        GameManager gm = GameManager.Instance;
+        DataManager dm = DataManager.Instance;
+
+        for (int i = 0; i < maxPlayers; i++)
+        {
+            players[i].playerMoney = dm.startingMoney;
+            players[i].playerMaxHP = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceHP;
+            players[i].playerCurrentHP = players[i].playerMaxHP;
+            players[i].playerATK = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceATK;
+            players[i].playerDEF = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceDEF;
+            players[i].playerEvade = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceEvade;
+        }
+
+    }
+
     public bool CheckForDupePieces(int _playerIndex)
     {
         for (int i = 0; i < players.Length; i++)    //step through all players
@@ -66,8 +109,51 @@ public class PlayerManager : MonoBehaviour
         return this;
     }
 
-    public void SetCurrentPlayer(Player _player)
+    public void LookForNextPlayer()     //Look for next player by referencing the player as a variable instead of the index? 10/29/24, could be useful in managing turns by knowing who current player is
     {
-        //make current player current player
+
+        //start for loop at current player's index - instead of starting a for loop @ 0
+        //increment from there, look for next available player
+        //once found play animation & set to current player
+        int index = 0;
+
+        Debug.Log("looking for next player");
+        for (int i = 0; i < players.Length; i++)
+        {
+            if (players[i].isPlayerCurrent)      //look for the current that is active
+            {
+                Debug.Log("set current player to inactive");
+                players[i].ChangeCurrent(false);
+                index = i;
+            }
+
+            bool nextPlayerFound = false;
+            do
+            {
+                index++;
+
+                if (index >= maxPlayers) index = 0;
+                Debug.Log("loop search entered with index: " + index);
+
+                if (players[index].so_PlayerType.playerType != ePlayerType.none)        //if next player is not none type, set the next player as active
+                {
+                    nextPlayerFound = true;
+                    players[index].ChangeCurrent(true);
+                }
+            }
+            while (!nextPlayerFound);
+        }
+    }
+
+    public void LookForFirstPlayer()
+    {
+        for (int i = 0; i < players.Length; i++)
+        {
+            if (players[i].so_PlayerType.playerType != ePlayerType.none)
+            {
+                players[i].ChangeCurrent(true);
+                return;
+            }
+        }
     }
 }

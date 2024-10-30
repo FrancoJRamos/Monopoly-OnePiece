@@ -19,10 +19,18 @@ public class Player : MonoBehaviour
     public soPlayerPiece so_PlayerPiece;
     public Color playerColor;
     
-    private wPlayerInfo thisPlayerInfo; // use as shortcut to update HUD from Player Manager when in InGame Scene
+    private wPlayerInfo thisPlayerInfo; // use as shortcut to update HUD from Player script when in InGame Scene?
+    [HideInInspector] public bool isPlayerBountyActive = false;
+    [HideInInspector] public bool isPlayerCurrent = false;
+
     [HideInInspector] public int playerMoney;
     [HideInInspector] public int playerBounty;
-    [HideInInspector] public bool isPlayerBountyActive = false;
+
+    [HideInInspector] public int playerCurrentHP;
+    [HideInInspector] public int playerMaxHP;
+    [HideInInspector] public int playerATK;
+    [HideInInspector] public int playerDEF;
+    [HideInInspector] public int playerEvade;
 
     public void IncrementPlayerPiece()
     {
@@ -53,6 +61,21 @@ public class Player : MonoBehaviour
 
     public void SetPlayerInfo(wPlayerInfo _Info)
     {
+        Debug.Log("<color=yellow>Player Info Widget Stored");
         thisPlayerInfo = _Info;
+    }
+
+    public void ChangeCurrent(bool _state)
+    {
+        isPlayerCurrent = _state;
+        if(thisPlayerInfo != null)
+        {
+            thisPlayerInfo.UIUpdateCurrentPlayer(isPlayerCurrent);
+        }
+        else
+        {
+            Debug.Log("player info not initialized");
+        }
+
     }
 }

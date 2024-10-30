@@ -1,5 +1,4 @@
 using TMPro;
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -39,6 +38,8 @@ public class wPlayerInfo : MonoBehaviour
     public TMP_Text textPlayerMoney;
     public TMP_Text textPlayerHealth;
     public RectTransform grp_PlayerDeck;
+    [Space]
+    public Animator animator;
 
     [HideInInspector] public bool isBountyActive;
     private Player thisPlayer;
@@ -48,8 +49,7 @@ public class wPlayerInfo : MonoBehaviour
     {
         thisPlayer = _player;
         ToggleWantedPoster(true);
-        textPlayerMoney.text = DataManager.Instance.startingMoney.ToString();
-        //store the number value into player?
+        textPlayerMoney.text = thisPlayer.playerMoney.ToString();
         textPlayerHealth.text = thisPlayer.so_PlayerPiece.playerPieceHP.ToString();
         //also store this ^ into player?
         imagePlayerPiece.sprite = thisPlayer.so_PlayerPiece.playerPieceArtActive;
@@ -66,5 +66,10 @@ public class wPlayerInfo : MonoBehaviour
     public void ToggleCurrentPlayer(bool _state)
     {
         imageCurrentPlayer.gameObject.SetActive(_state);
+    }
+
+    public void UIUpdateCurrentPlayer(bool _state)
+    {
+        animator.SetBool("isCurrentPlayer", _state);
     }
 }

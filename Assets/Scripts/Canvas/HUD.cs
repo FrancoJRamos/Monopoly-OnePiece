@@ -17,11 +17,14 @@ public class HUD : MonoBehaviour
                 _wInfo.InitWidget(PlayerManager.Instance.players[i]);
             }
         }
+
+
     }
 
     public void OnRollClicked()
     {
-        AudioManager.Instance.PlayEffect(eEffect.noGo);
+        AudioManager.Instance.PlayEffect(eEffect.confirm);
+        PlayerManager.Instance.LookForNextPlayer();
     }
 
     public void OnTradeClicked()
