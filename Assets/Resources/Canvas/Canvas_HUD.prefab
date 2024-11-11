@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 1778346987267910558}
   - component: {fileID: 4121864802074654838}
   - component: {fileID: 267873508481089008}
+  - component: {fileID: 2097984797909322713}
   m_Layer: 5
   m_Name: Canvas_HUD
   m_TagString: Untagged
@@ -117,6 +118,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   grp_PlayerInfo: {fileID: 1150328825390752339}
+  canvasGroup: {fileID: 2097984797909322713}
+--- !u!225 &2097984797909322713
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 885287254822786965}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &1051854493658457173
 GameObject:
   m_ObjectHideFlags: 0

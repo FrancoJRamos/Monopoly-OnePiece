@@ -4,6 +4,7 @@ using UnityEngine.UI;
 public class HUD : MonoBehaviour
 {
     [SerializeField] private RectTransform grp_PlayerInfo;
+    [SerializeField] private CanvasGroup canvasGroup;
     public void InitCanvas()
     {
         Debug.Log("<color=yellow>Spawn HUD Canvas</color>");
@@ -51,6 +52,11 @@ public class HUD : MonoBehaviour
     {
         AudioManager.Instance.PlayEffect(eEffect.confirm);
         CanvasManager.Instance.ShowCanvasPause(this);
-        gameObject.SetActive(false);
+        ChangeCanvasAlpha(0f);
+    }
+
+    public void ChangeCanvasAlpha(float _value)
+    {
+        canvasGroup.alpha = _value;
     }
 }

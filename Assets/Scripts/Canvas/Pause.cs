@@ -45,7 +45,7 @@ public class Pause : MonoBehaviour
     public void OnResumeClicked()
     {
         AudioManager.Instance.PlayEffect(eEffect.cancel);
-        hud.gameObject.SetActive(true);
+        hud.ChangeCanvasAlpha(1f);
         Destroy(this.gameObject);
     }
 
