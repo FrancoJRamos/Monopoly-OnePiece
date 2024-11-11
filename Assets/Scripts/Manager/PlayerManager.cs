@@ -12,6 +12,9 @@ public class PlayerManager : MonoBehaviour
 
     public int curPlayer;
 
+    private Vector2[] offsets = new Vector2[] { new Vector2 (-0.013f, 0.013f), new Vector2 (-0.013f, -0.013f),
+                                                new Vector2 (0.013f, 0.013f), new Vector2 (0.013f, -0.013f)};
+
     private void Awake()
     {
         if (Instance != null && Instance != this)
@@ -30,24 +33,37 @@ public class PlayerManager : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.G))
         {
-            curPlayer++;
-            if(curPlayer > 2)   // for each, if not none, step into that player
-            {
-                curPlayer = 0;
-            }
+            AdvanceCurPlayer();
 
-            ChangePlayer();
+            ChangeCurPlayerUI();
         }
     }
 
-    public void ChangePlayer()
+    public void AdvanceCurPlayer()
+    {
+        curPlayer++;
+
+        if (curPlayer >= maxPlayers)   // for each, if not none, step into that player
+        {
+            curPlayer = 0;
+        }
+        if (players[curPlayer].so_PlayerType.playerType == ePlayerType.none)
+        {
+            AdvanceCurPlayer();
+        }
+        
+    }
+
+    public void ChangeCurPlayerUI()
     {
         for (int i = 0; i < maxPlayers; i++)
         {
-            players[i].ChangeCurrent(false);
+            if (players[i].so_PlayerType.playerType != ePlayerType.none) players[i].ChangeCurrent(false);
         }
         players[curPlayer].ChangeCurrent(true);
     }
+
+
 
     public void CreatePlayers()
     {
@@ -104,55 +120,39 @@ public class PlayerManager : MonoBehaviour
         return false;
     }
 
-    public PlayerManager WritePlayerManager()
-    {
-        return this;
-    }
-
-    public void LookForNextPlayer()     //Look for next player by referencing the player as a variable instead of the index? 10/29/24, could be useful in managing turns by knowing who current player is
-    {
-
-        //start for loop at current player's index - instead of starting a for loop @ 0
-        //increment from there, look for next available player
-        //once found play animation & set to current player
-        int index = 0;
-
-        Debug.Log("looking for next player");
-        for (int i = 0; i < players.Length; i++)
-        {
-            if (players[i].isPlayerCurrent)      //look for the current that is active
-            {
-                Debug.Log("set current player to inactive");
-                players[i].ChangeCurrent(false);
-                index = i;
-            }
-
-            bool nextPlayerFound = false;
-            do
-            {
-                index++;
-
-                if (index >= maxPlayers) index = 0;
-                Debug.Log("loop search entered with index: " + index);
-
-                if (players[index].so_PlayerType.playerType != ePlayerType.none)        //if next player is not none type, set the next player as active
-                {
-                    nextPlayerFound = true;
-                    players[index].ChangeCurrent(true);
-                }
-            }
-            while (!nextPlayerFound);
-        }
-    }
-
     public void LookForFirstPlayer()
     {
         for (int i = 0; i < players.Length; i++)
         {
             if (players[i].so_PlayerType.playerType != ePlayerType.none)
             {
-                players[i].ChangeCurrent(true);
+                curPlayer = players[i].playerIndex;
+
+                Debug.Log("Player index starting @ "+curPlayer);
+
+                ChangeCurPlayerUI();
                 return;
+            }
+        }
+    }
+
+    public void CreatePieces()
+    {
+        GameManager gm = GameManager.Instance;
+        Transform transform = Board.Instance.spots[0].gameObject.transform;
+
+        for (int i = 0; i < maxPlayers; i++)
+        {
+            if (players[i].so_PlayerType.playerType != ePlayerType.none)
+            {
+                //instantiate player piece based on its soRef
+                //  instantiate it at the starting location
+                //  add an offset to each player
+
+                Vector3 newPosition = new Vector3(transform.position.x + offsets[i].x,
+                                                  transform.position.y,
+                                                  transform.position.z + offsets[i].y);
+                Instantiate(gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceModel, newPosition,transform.rotation);
             }
         }
     }

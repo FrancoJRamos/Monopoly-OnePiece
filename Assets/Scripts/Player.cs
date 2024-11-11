@@ -21,7 +21,6 @@ public class Player : MonoBehaviour
     
     private wPlayerInfo thisPlayerInfo; // use as shortcut to update HUD from Player script when in InGame Scene?
     [HideInInspector] public bool isPlayerBountyActive = false;
-    [HideInInspector] public bool isPlayerCurrent = false;
 
     [HideInInspector] public int playerMoney;
     [HideInInspector] public int playerBounty;
@@ -67,14 +66,13 @@ public class Player : MonoBehaviour
 
     public void ChangeCurrent(bool _state)
     {
-        isPlayerCurrent = _state;
         if(thisPlayerInfo != null)
         {
-            thisPlayerInfo.UIUpdateCurrentPlayer(isPlayerCurrent);
+            thisPlayerInfo.UIUpdateCurrentPlayer(_state);
         }
         else
         {
-            Debug.Log("player info not initialized");
+            Debug.Log("player info not initialized for "+ GameManager.Instance.so_ref.playerPieces[PlayerManager.Instance.curPlayer].playerPiece);
         }
 
     }

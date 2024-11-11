@@ -25,7 +25,7 @@ MonoBehaviour:
   playerPieceATK: 2
   playerPieceDEF: 1
   playerPieceEvade: 0
-  playerPieceModel: {fileID: 0}
+  playerPieceModel: {fileID: 4403325250779081114, guid: 6ae832fe2cfcc9848a6c51807eb0584c, type: 3}
   playerPieceAdvantageTheme: {fileID: 8300000, guid: 279e7de839bfb0547be8472d8273c6ff, type: 3}
   playerPieceVoiceSelected: {fileID: 8300000, guid: 561841cbc57b7db46a35d8578291e183, type: 3}
   playerPieceColor: {r: 1, g: 1, b: 1, a: 1}

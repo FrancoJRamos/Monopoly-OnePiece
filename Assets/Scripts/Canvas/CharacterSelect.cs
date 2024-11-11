@@ -62,7 +62,7 @@ public class CharacterSelect : MonoBehaviour
     public void InitCanvas(int incomingPieceIndex)
     {
 
-        _PlayerManager = PlayerManager.Instance.WritePlayerManager();
+        _PlayerManager = PlayerManager.Instance;
 
         button_Confirm.interactable = false;
 

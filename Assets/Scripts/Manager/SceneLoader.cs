@@ -52,6 +52,7 @@ public class SceneLoader : MonoBehaviour
                 AudioManager.Instance.LoadInGameTrack();    //Set Correct Sound Source for ingame music
                 CanvasManager.Instance.ShowCanvasHUD();
                 PlayerManager.Instance.LookForFirstPlayer();
+                PlayerManager.Instance.CreatePieces();
                 break;
             default:
                 break;
