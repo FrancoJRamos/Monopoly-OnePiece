@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 public class Player : MonoBehaviour
@@ -31,15 +32,15 @@ public class Player : MonoBehaviour
     [HideInInspector] public int playerDEF;
     [HideInInspector] public int playerEvade;
 
-    public void IncrementPlayerPiece()
+    [Header("InGame")]
+    public ePos pos;
+    public GameObject playerPiece;
+    public PropertyManager propertyManager;
+
+    public void CreatePropertyManager()
     {
-        ePlayerPiece piece = so_PlayerPiece.playerPiece;
-        piece++;
-        if(piece == ePlayerPiece.terminator)
-        {
-            piece = 0;
-        }
-        so_PlayerPiece = GameManager.Instance.so_ref.playerPieces[(int)piece];  //store the type of player piece into so_PlayerPiece
+        if (!propertyManager) gameObject.AddComponent<PropertyManager>();   //property manager resets itself when its loaded
+                                                                            //this could also have been done through the inspector, but is an example of how to do it programmatically
     }
 
     public void IncrementPlayerType()
@@ -74,6 +75,47 @@ public class Player : MonoBehaviour
         {
             Debug.Log("player info not initialized for "+ GameManager.Instance.so_ref.playerPieces[PlayerManager.Instance.curPlayer].playerPiece);
         }
+    }
+
+    //TODO: call moveplayer when roll dice button clicked
+    public void MovePlayer(int _diceRoll)      //call after a die value has been found
+    {
+        if (_diceRoll != 0) //0 defined as the value that sends to jail inside DiceManager
+        {
+            pos += _diceRoll;
+            /*
+            if ((int)pos > Enum.GetValues(typeof(ePos)).Length)
+            {
+                Debug.Log("Pass Go");
+                int remainder = _diceRoll - Enum.GetValues(typeof(ePos)).Length;
+                pos = 0;
+                pos += remainder;
+            }
+            */
+        }
+        else
+        {
+            //TODO: go to jail
+
+        }
+
+        MovePieceToSpot((int)pos);
+    }
+
+    public void MovePieceToSpot (int _pos)
+    {
+        GameManager gm = GameManager.Instance;
+        PlayerManager pm = PlayerManager.Instance;
+        Transform transform = Board.Instance.spots[_pos].gameObject.transform;
+
+        Vector3 newPos = new Vector3(
+            transform.position.x + pm.offsets[playerIndex].x,
+            transform.position.y,
+            transform.position.z + pm.offsets[playerIndex].y);
+        playerPiece.transform.SetPositionAndRotation(newPos, transform.rotation);
+
+        //TODO: check what space you are on.
+        //TODO: call message prompt for the spot you are on.
 
     }
 }

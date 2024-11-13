@@ -5,6 +5,9 @@ public class HUD : MonoBehaviour
 {
     [SerializeField] private RectTransform grp_PlayerInfo;
     [SerializeField] private CanvasGroup canvasGroup;
+    [SerializeField] private GameObject buttonRoll;
+    [SerializeField] private GameObject buttonEndTurn;
+
     public void InitCanvas()
     {
         Debug.Log("<color=yellow>Spawn HUD Canvas</color>");
@@ -18,15 +21,32 @@ public class HUD : MonoBehaviour
                 _wInfo.InitWidget(PlayerManager.Instance.players[i]);
             }
         }
+    }
 
-
+    public void SetRollButton(bool _state)
+    {
+        
+        buttonRoll.SetActive(_state);
+        buttonEndTurn.SetActive(!_state);
+        
     }
 
     public void OnRollClicked()
     {
+        PlayerManager pm = PlayerManager.Instance;
         AudioManager.Instance.PlayEffect(eEffect.confirm);
+        //get a dice value
+        //go from the player manager, access the current player, user their move method
+        pm.players[pm.curPlayer].MovePlayer(DiceManager.Instance.GetDieResult());
+
     }
 
+    public void OnEndTurnClicked()
+    {
+        AudioManager.Instance.PlayEffect(eEffect.confirm);
+        PlayerManager.Instance.AdvanceCurPlayer();
+        SetRollButton(true);
+    }
     public void OnTradeClicked()
     {
         AudioManager.Instance.PlayEffect(eEffect.noGo);

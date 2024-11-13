@@ -3,7 +3,7 @@ using UnityEngine;
 public class CanvasManager : MonoBehaviour
 {
     public static CanvasManager Instance;
-
+    public HUD hud;
     private void Awake()
     {
         Instance = this;
@@ -56,8 +56,8 @@ public class CanvasManager : MonoBehaviour
 
     public void ShowCanvasHUD()
     {
-        HUD _hud = Instantiate(Resources.Load("Canvas/"+"Canvas_HUD") as GameObject).GetComponent<HUD>();
-        _hud.InitCanvas();
+        hud = Instantiate(Resources.Load("Canvas/"+"Canvas_HUD") as GameObject).GetComponent<HUD>();
+        hud.InitCanvas();
     }
 
     public void ShowCanvasPause(HUD _hud)

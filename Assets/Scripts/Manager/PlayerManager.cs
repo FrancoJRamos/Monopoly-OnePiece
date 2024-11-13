@@ -12,7 +12,7 @@ public class PlayerManager : MonoBehaviour
 
     public int curPlayer;
 
-    private Vector2[] offsets = new Vector2[] { new Vector2 (-0.013f, 0.013f), new Vector2 (-0.013f, -0.013f),
+    public Vector2[] offsets = new Vector2[] { new Vector2 (-0.013f, 0.013f), new Vector2 (-0.013f, -0.013f),
                                                 new Vector2 (0.013f, 0.013f), new Vector2 (0.013f, -0.013f)};
 
     private void Awake()
@@ -35,7 +35,6 @@ public class PlayerManager : MonoBehaviour
         {
             AdvanceCurPlayer();
 
-            ChangeCurPlayerUI();
         }
     }
 
@@ -51,7 +50,8 @@ public class PlayerManager : MonoBehaviour
         {
             AdvanceCurPlayer();
         }
-        
+        ChangeCurPlayerUI();
+        DiceManager.Instance.ResetDice();
     }
 
     public void ChangeCurPlayerUI()
@@ -145,14 +145,12 @@ public class PlayerManager : MonoBehaviour
         {
             if (players[i].so_PlayerType.playerType != ePlayerType.none)
             {
-                //instantiate player piece based on its soRef
-                //  instantiate it at the starting location
-                //  add an offset to each player
-
-                Vector3 newPosition = new Vector3(transform.position.x + offsets[i].x,
-                                                  transform.position.y,
-                                                  transform.position.z + offsets[i].y);
-                Instantiate(gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceModel, newPosition,transform.rotation);
+                Vector3 newPos = new Vector3(   transform.position.x + offsets[i].x,
+                                                transform.position.y,
+                                                transform.position.z + offsets[i].y);
+                players[i].playerPiece = Instantiate(gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceModel, newPos,transform.rotation);
+                players[i].pos = Board.Instance.spots[0].so_Spot.spotType;
+                //TODO: Create property manager for each player 
             }
         }
     }
