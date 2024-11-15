@@ -12,9 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c185fa1615335e24794d3742ba87f3b5, type: 3}
   m_Name: 31_Zou
   m_EditorClassIdentifier: 
-  spotType: 31
+  pos: 31
+  posType: 0
+  propertyColor: 7
   spotName: Zou
-  spotCost: 3000
-  spotHousesBuilt: 0
-  spotRent: 0000000000000000000000000000000000000000
+  propertyCost: 0
+  housesBuilt: 0
+  propertyRents: 0000000000000000000000000000000000000000
   spotArt: {fileID: 0}

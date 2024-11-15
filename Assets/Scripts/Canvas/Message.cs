@@ -2,7 +2,7 @@ using UnityEngine;
 using TMPro;
 
 [System.Serializable]
-public class MessageInfo
+public class Popup
 {
     public GameObject sender;
     public string action;
@@ -11,7 +11,7 @@ public class MessageInfo
     public string confirm;
     public string cancel;
 
-    public MessageInfo(GameObject _sender, string _action,
+    public Popup(GameObject _sender, string _action,
         string _title, string _message, string _confirm, string _cancel)
     {
         sender = _sender;
@@ -25,7 +25,7 @@ public class MessageInfo
 
 public class Message : MonoBehaviour
 {
-    private MessageInfo messageInfo;
+    private Popup popup;
     [SerializeField] private TMP_Text title;
     [SerializeField] private TMP_Text message;
     [SerializeField] private TMP_Text confirm;
@@ -33,21 +33,21 @@ public class Message : MonoBehaviour
     [SerializeField] private GameObject confirmObj;
     [SerializeField] private GameObject cancelObj;
 
-    public void InitCanvas(MessageInfo _Info)
+    public void InitCanvas(Popup _Info)
     {
-        messageInfo = _Info;
-        title.text = messageInfo.title.ToUpper();
-        message.text = messageInfo.message;
-        confirm.text = messageInfo.confirm;
-        cancel.text = messageInfo.cancel;
-        confirmObj.SetActive(messageInfo.confirm != "");   //if null on the instantiate, do not show the object
-        cancelObj.SetActive(messageInfo.cancel!= "");
+        popup = _Info;
+        title.text = popup.title.ToUpper();
+        message.text = popup.message;
+        confirm.text = popup.confirm;
+        cancel.text = popup.cancel;
+        confirmObj.SetActive(popup.confirm != "");   //if null on the instantiate, do not show the object
+        cancelObj.SetActive(popup.cancel!= "");
     }
 
-    public void onConfirmClicked()
+    public void OnConfirmClicked()
     {
         AudioManager.Instance.PlayEffect(eEffect.confirm);
-        messageInfo.sender.SendMessage(messageInfo.action);
+        popup.sender.SendMessage(popup.action);
         Destroy(this.gameObject);
     }
 

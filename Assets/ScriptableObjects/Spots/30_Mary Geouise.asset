@@ -12,9 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c185fa1615335e24794d3742ba87f3b5, type: 3}
   m_Name: 30_Mary Geouise
   m_EditorClassIdentifier: 
-  spotType: 30
+  pos: 30
+  posType: 6
+  propertyColor: 0
   spotName: Mary Geouise
-  spotCost: 0
-  spotHousesBuilt: 0
-  spotRent: 0000000000000000000000000000000000000000
+  propertyCost: 0
+  housesBuilt: 0
+  propertyRents: 0000000000000000000000000000000000000000
   spotArt: {fileID: 0}

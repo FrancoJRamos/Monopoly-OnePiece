@@ -12,9 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c185fa1615335e24794d3742ba87f3b5, type: 3}
   m_Name: 01_Whiskey Peak
   m_EditorClassIdentifier: 
-  spotType: 1
+  pos: 1
+  posType: 0
+  propertyColor: 1
   spotName: Whiskey Peak
-  spotCost: 600
-  spotHousesBuilt: 0
-  spotRent: 0000000000000000000000000000000000000000
+  propertyCost: 600
+  housesBuilt: 0
+  propertyRents: 0000000000000000000000000000000000000000
   spotArt: {fileID: 0}

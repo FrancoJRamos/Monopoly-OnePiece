@@ -25,7 +25,7 @@ public class Pause : MonoBehaviour
     public void OnSaveAndExitClicked()
     {
         AudioManager.Instance.PlayEffect(eEffect.confirm);
-        MessageInfo info = new MessageInfo(this.gameObject, nameof(SaveAndQuit), 
+        Popup info = new Popup(this.gameObject, nameof(SaveAndQuit), 
             "Save and Exit?", 
             "Are you sure you want to save and exit the game?", 
             "Yes", "No");
@@ -35,7 +35,7 @@ public class Pause : MonoBehaviour
     public void OnAbandonClicked()
     {
         AudioManager.Instance.PlayEffect(eEffect.confirm);
-        MessageInfo info = new MessageInfo(this.gameObject, nameof(Abandon),
+        Popup info = new Popup(this.gameObject, nameof(Abandon),
             "Abandon?",
             "Are you sure you want to abandon the game? <br> Progress will not be saved.",
             "Yes", "No");

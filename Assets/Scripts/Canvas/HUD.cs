@@ -7,6 +7,8 @@ public class HUD : MonoBehaviour
     [SerializeField] private CanvasGroup canvasGroup;
     [SerializeField] private GameObject buttonRoll;
     [SerializeField] private GameObject buttonEndTurn;
+    public GameObject bottomPanel;
+    public RectTransform panelCenter;
 
     public void InitCanvas()
     {

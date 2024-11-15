@@ -12,9 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c185fa1615335e24794d3742ba87f3b5, type: 3}
   m_Name: 08_Alabasta
   m_EditorClassIdentifier: 
-  spotType: 8
+  pos: 8
+  posType: 0
+  propertyColor: 2
   spotName: Alabasta
-  spotCost: 1000
-  spotHousesBuilt: 0
-  spotRent: 0000000000000000000000000000000000000000
+  propertyCost: 0
+  housesBuilt: 0
+  propertyRents: 0000000000000000000000000000000000000000
   spotArt: {fileID: 0}

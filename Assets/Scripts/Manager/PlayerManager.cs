@@ -149,7 +149,7 @@ public class PlayerManager : MonoBehaviour
                                                 transform.position.y,
                                                 transform.position.z + offsets[i].y);
                 players[i].playerPiece = Instantiate(gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceModel, newPos,transform.rotation);
-                players[i].pos = Board.Instance.spots[0].so_Spot.spotType;
+                players[i].pos = Board.Instance.spots[0].so_Spot.pos;
                 //TODO: Create property manager for each player 
             }
         }

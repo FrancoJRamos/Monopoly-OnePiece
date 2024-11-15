@@ -31,4 +31,14 @@ public class PropertyManager : MonoBehaviour
     {
         listPropertiesOwned.Add(new PropertyOwnership(_soSpot, false, 0));  //currently doesn't support trading by always passing 0
     }
+
+    public void WhoOwnsSpot(soSpot _soSpot)
+    {
+
+        foreach (Player p in PlayerManager.Instance.players)
+        {
+            //look in each player's property manager,
+            // check if their list includes the sospot passed in.
+        }
+    }
 }

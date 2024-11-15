@@ -12,9 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c185fa1615335e24794d3742ba87f3b5, type: 3}
   m_Name: 04_Marine Bribe
   m_EditorClassIdentifier: 
-  spotType: 4
+  pos: 4
+  posType: 1
+  propertyColor: 0
   spotName: Marine Bribe
-  spotCost: 0
-  spotHousesBuilt: 0
-  spotRent: 0000000000000000000000000000000000000000
+  propertyCost: 0
+  housesBuilt: 0
+  propertyRents: 0000000000000000000000000000000000000000
   spotArt: {fileID: 0}

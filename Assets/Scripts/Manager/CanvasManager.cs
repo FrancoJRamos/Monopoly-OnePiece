@@ -66,13 +66,13 @@ public class CanvasManager : MonoBehaviour
         _pause.hud = _hud;
     }
 
-    //public void ShowWidgetMessage(string _header,  string _message, RectTransform _parent)
-    //{
-    //    wMessage _wMessage = Instantiate(Resources.Load("Widgets/" + "wMessage") as GameObject, _parent).GetComponent<wMessage>();
-    //    _wMessage.InitWidget(_header, _message);
-    //}
+    public void ShowWidgetPurchase(soSpot _soSpot)
+    {
+        WcenterPurchase scr =  Instantiate(Resources.Load("Widgets/" + "wPurchase") as GameObject, hud.panelCenter).GetComponent<WcenterPurchase>();
+        scr.InitWidget(_soSpot);
+    }
 
-    public static void ShowCanvasMessage(MessageInfo _info)
+    public static void ShowCanvasMessage(Popup _info)
     {
         Message _message = Instantiate(Resources.Load("Canvas/" + "Canvas_Message") as GameObject).GetComponent<Message>();
         _message.InitCanvas(_info);

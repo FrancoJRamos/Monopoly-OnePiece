@@ -96,6 +96,7 @@ public class Player : MonoBehaviour
         else
         {
             //TODO: go to jail
+            Debug.Log("<color=orange>GO TO JAIL >:(");
 
         }
 
@@ -114,8 +115,12 @@ public class Player : MonoBehaviour
             transform.position.z + pm.offsets[playerIndex].y);
         playerPiece.transform.SetPositionAndRotation(newPos, transform.rotation);
 
-        //TODO: check what space you are on.
+        //TODO: handle event based on what spot is passed in
         //TODO: call message prompt for the spot you are on.
+        Board b = Board.Instance;
 
+        CanvasManager.Instance.ShowWidgetPurchase(b.spots[_pos].so_Spot);
+        
     }
+
 }

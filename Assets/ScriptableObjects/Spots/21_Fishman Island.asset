@@ -12,9 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c185fa1615335e24794d3742ba87f3b5, type: 3}
   m_Name: 21_Fishman Island
   m_EditorClassIdentifier: 
-  spotType: 21
+  pos: 21
+  posType: 0
+  propertyColor: 5
   spotName: Fishman Island
-  spotCost: 2200
-  spotHousesBuilt: 0
-  spotRent: 0000000000000000000000000000000000000000
+  propertyCost: 0
+  housesBuilt: 0
+  propertyRents: 0000000000000000000000000000000000000000
   spotArt: {fileID: 0}
