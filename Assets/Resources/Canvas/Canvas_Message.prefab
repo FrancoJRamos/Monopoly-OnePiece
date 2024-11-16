@@ -1124,7 +1124,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 3713332239027401903}
         m_TargetAssemblyTypeName: Message, Assembly-CSharp
-        m_MethodName: onConfirmClicked
+        m_MethodName: OnConfirmClicked
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}

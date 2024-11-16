@@ -15,6 +15,7 @@ MonoBehaviour:
   pos: 2
   posType: 2
   propertyColor: 0
+  messageColor: {r: 0.7254902, g: 0.44705883, b: 0.09803922, a: 1}
   spotName: Community Chest
   propertyCost: 0
   housesBuilt: 0

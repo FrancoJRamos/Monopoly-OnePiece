@@ -15,6 +15,7 @@ MonoBehaviour:
   pos: 37
   posType: 0
   propertyColor: 8
+  messageColor: {r: 0.105882354, g: 0.21960784, b: 0.7254902, a: 1}
   spotName: Elbaph
   propertyCost: 0
   housesBuilt: 0

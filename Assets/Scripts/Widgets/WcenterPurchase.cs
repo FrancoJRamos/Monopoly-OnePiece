@@ -12,7 +12,10 @@ public class WcenterPurchase : Wcenter
     public void OnBuyPressed()
     {
         string message = "Are you sure you wish to buy " +
-            so_spot.spotName + "for $" + so_spot.propertyCost + "?";
+            so_spot.spotName + " for $" + so_spot.propertyCost + "?";
+
+        Debug.Log("<color=orange>buy info is passing</color>");
+
         Popup mInfo = new Popup(this.gameObject, nameof(OnBuyConfirmed),
             "BUY PROPERTY?", message, "Yes", "No");
         CanvasManager.ShowCanvasMessage(mInfo);

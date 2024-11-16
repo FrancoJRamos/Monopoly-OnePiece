@@ -4,16 +4,17 @@ public enum ePos { ReverseMountain, WhiskeyPeak, CommChest1, LittleGarden, Marin
                      ShipDockParadise, LongRingLongLand, Water7, EniesLobby, MechaIsland, CommChest2, LittleEastBlue, ThrillerBark, SabaodyArchipelago, FishmanIsland,
                      Chance2, GreenBit, Dressrosa, PunkHazard, BuggyDeliveries, Fullalead, ShipDockNewWorld, WholeCake, MaryGeouise, Zou, Wano, CommChest3, Onigashima,
                      Egghead, Chance3, Elbaph, CelstialBribe, Lodestar}
-public enum ePosType { property, bribe1, chest, chance, visiting, free, go2jail, go, bribe2 }
+public enum ePosType { property, bribe, chest, chance, free, toJail }
 
-public enum ePropertyColor { none, navy, babyBlue, pink, orange, red, yellow, green ,blue, worldGovernment, shipDock}
+public enum ePropertyGroup { none, navy, babyBlue, pink, orange, red, yellow, green ,blue, worldGovernment, shipDock}
 
 [CreateAssetMenu(fileName = "New Spot", menuName = "Create Spot")]
 public class soSpot : ScriptableObject
 {
     public ePos pos;
     public ePosType posType;
-    public ePropertyColor propertyColor;
+    public ePropertyGroup propertyGroup;
+    public Color messageColor = new Color(1,1,1,1);
     public string spotName;
     [Header ("Money")]
     public int propertyCost;

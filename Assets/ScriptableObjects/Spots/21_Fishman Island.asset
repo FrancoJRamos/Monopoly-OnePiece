@@ -15,6 +15,7 @@ MonoBehaviour:
   pos: 21
   posType: 0
   propertyColor: 5
+  messageColor: {r: 0.7254902, g: 0.15294118, b: 0.105882354, a: 1}
   spotName: Fishman Island
   propertyCost: 0
   housesBuilt: 0

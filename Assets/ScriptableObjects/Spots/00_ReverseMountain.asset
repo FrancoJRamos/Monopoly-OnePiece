@@ -13,8 +13,9 @@ MonoBehaviour:
   m_Name: 00_ReverseMountain
   m_EditorClassIdentifier: 
   pos: 0
-  posType: 7
-  propertyColor: 0
+  posType: 4
+  propertyGroup: 0
+  messageColor: {r: 0.7254902, g: 0.44705883, b: 0.09803922, a: 1}
   spotName: Reverse Mountain
   propertyCost: 0
   housesBuilt: 0

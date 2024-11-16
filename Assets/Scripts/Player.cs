@@ -39,8 +39,9 @@ public class Player : MonoBehaviour
 
     public void CreatePropertyManager()
     {
-        if (!propertyManager) gameObject.AddComponent<PropertyManager>();   //property manager resets itself when its loaded
-                                                                            //this could also have been done through the inspector, but is an example of how to do it programmatically
+        Debug.Log("<color=orange>create Property Manager</color>");
+        if (!propertyManager) propertyManager = gameObject.AddComponent<PropertyManager>();   //property manager resets itself when its loaded
+                                                                   //this could also have been done through the inspector, but is an example of how to do it programmatically
     }
 
     public void IncrementPlayerType()

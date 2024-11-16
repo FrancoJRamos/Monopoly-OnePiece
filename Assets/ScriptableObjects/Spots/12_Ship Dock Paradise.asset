@@ -14,7 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pos: 12
   posType: 0
-  propertyColor: 10
+  propertyGroup: 0
+  messageColor: {r: 0.4528302, g: 0.28952858, b: 0.12175151, a: 1}
   spotName: Ship Dock Paradise
   propertyCost: 0
   housesBuilt: 0

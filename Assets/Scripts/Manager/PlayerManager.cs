@@ -63,8 +63,6 @@ public class PlayerManager : MonoBehaviour
         players[curPlayer].ChangeCurrent(true);
     }
 
-
-
     public void CreatePlayers()
     {
         GameManager gm = GameManager.Instance;
@@ -80,6 +78,7 @@ public class PlayerManager : MonoBehaviour
             players[i].so_PlayerPiece = gm.so_ref.playerPieces[i];//initialize so_playerpiece in player script with the so object found in ref using the index of i
             players[i].playerColor = gm.so_ref.playerColors[i];
             players[i].so_PlayerType = gm.so_ref.playerTypes[(int)ePlayerType.none];
+            
         }
 
         players[0].so_PlayerType = gm.so_ref.playerTypes[(int)ePlayerType.human];
@@ -150,7 +149,7 @@ public class PlayerManager : MonoBehaviour
                                                 transform.position.z + offsets[i].y);
                 players[i].playerPiece = Instantiate(gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceModel, newPos,transform.rotation);
                 players[i].pos = Board.Instance.spots[0].so_Spot.pos;
-                //TODO: Create property manager for each player 
+                players[i].CreatePropertyManager();
             }
         }
     }

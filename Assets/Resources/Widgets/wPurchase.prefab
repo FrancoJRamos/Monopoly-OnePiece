@@ -863,7 +863,7 @@ GameObject:
   - component: {fileID: 7645997303041670909}
   - component: {fileID: 3417514755539071576}
   m_Layer: 5
-  m_Name: image_border_bottom
+  m_Name: image_footer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1076,7 +1076,7 @@ GameObject:
   - component: {fileID: 4851638875223093153}
   - component: {fileID: 1664518635527573677}
   m_Layer: 5
-  m_Name: image_border_top
+  m_Name: image_header
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

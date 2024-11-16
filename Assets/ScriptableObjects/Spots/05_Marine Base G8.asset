@@ -14,7 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pos: 5
   posType: 0
-  propertyColor: 9
+  propertyGroup: 0
+  messageColor: {r: 0.23584908, g: 0.23584908, b: 0.23584908, a: 1}
   spotName: Marine Base G-8
   propertyCost: 0
   housesBuilt: 0
