@@ -13,10 +13,11 @@ MonoBehaviour:
   m_Name: 30_Mary Geouise
   m_EditorClassIdentifier: 
   pos: 30
-  posType: 6
-  propertyColor: 0
+  posType: 5
+  propertyGroup: 0
+  messageColor: {r: 1, g: 1, b: 1, a: 1}
   spotName: Mary Geouise
   propertyCost: 0
   housesBuilt: 0
   propertyRents: 0000000000000000000000000000000000000000
-  spotArt: {fileID: 0}
+  propertyArtActive: {fileID: 0}

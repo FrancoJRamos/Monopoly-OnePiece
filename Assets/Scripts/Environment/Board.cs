@@ -6,6 +6,8 @@ public class Board : MonoBehaviour
 
     [NamedArray(typeof(ePos))]public Spot[] spots;
 
+    public Sprite defaultBoardSprite;
+
     private void Awake()
     {
         Instance = this;

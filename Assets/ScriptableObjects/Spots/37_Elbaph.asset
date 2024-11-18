@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pos: 37
   posType: 0
-  propertyColor: 8
+  propertyGroup: 8
   messageColor: {r: 0.105882354, g: 0.21960784, b: 0.7254902, a: 1}
   spotName: Elbaph
   propertyCost: 0
   housesBuilt: 0
   propertyRents: 0000000000000000000000000000000000000000
-  spotArt: {fileID: 0}
+  propertyArtActive: {fileID: -548520597, guid: 2caee0bcf12dc1c41b5f19b2dfdf27df, type: 3}

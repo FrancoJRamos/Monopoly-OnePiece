@@ -13,10 +13,11 @@ MonoBehaviour:
   m_Name: 20_Sabaody Archipelago
   m_EditorClassIdentifier: 
   pos: 20
-  posType: 5
-  propertyColor: 0
+  posType: 4
+  propertyGroup: 0
+  messageColor: {r: 1, g: 1, b: 1, a: 1}
   spotName: Sabaody Archipelago
   propertyCost: 0
   housesBuilt: 0
   propertyRents: 0000000000000000000000000000000000000000
-  spotArt: {fileID: 0}
+  propertyArtActive: {fileID: 0}

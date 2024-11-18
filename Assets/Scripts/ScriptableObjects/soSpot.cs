@@ -21,6 +21,6 @@ public class soSpot : ScriptableObject
     public int housesBuilt;
     public int[] propertyRents = new int[5];
     [Header("Misc")]
-    public Sprite spotArt;
+    public Sprite propertyArtActive;
 
 }

@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pos: 12
   posType: 0
-  propertyGroup: 0
+  propertyGroup: 10
   messageColor: {r: 0.4528302, g: 0.28952858, b: 0.12175151, a: 1}
   spotName: Ship Dock Paradise
   propertyCost: 0
   housesBuilt: 0
   propertyRents: 0000000000000000000000000000000000000000
-  spotArt: {fileID: 0}
+  propertyArtActive: {fileID: 1545012457, guid: 2caee0bcf12dc1c41b5f19b2dfdf27df, type: 3}

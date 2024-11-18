@@ -18,8 +18,17 @@ public class Wcenter : MonoBehaviour
         PlayerManager pm = PlayerManager.Instance;
         so_spot = _soSpot;
         player = pm.players[pm.curPlayer];
-        messageImage.sprite = _soSpot.spotArt;
+        
         CanvasManager.Instance.hud.bottomPanel.SetActive(false);
+        //TODO: handle cases when comming from chance or community
+        if(_soSpot.propertyArtActive)
+        {
+            messageImage.sprite = _soSpot.propertyArtActive;
+        }
+        else
+        {
+            messageImage.sprite = Board.Instance.defaultBoardSprite;
+        }
     }
 
     public virtual void OnManageClicked()

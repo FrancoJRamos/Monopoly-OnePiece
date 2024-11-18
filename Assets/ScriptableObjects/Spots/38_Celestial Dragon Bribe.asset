@@ -13,11 +13,11 @@ MonoBehaviour:
   m_Name: 38_Celestial Dragon Bribe
   m_EditorClassIdentifier: 
   pos: 38
-  posType: 8
-  propertyColor: 0
+  posType: 1
+  propertyGroup: 0
   messageColor: {r: 1, g: 1, b: 1, a: 1}
   spotName: Celestial Dragon Bribe
   propertyCost: 0
   housesBuilt: 0
   propertyRents: 0000000000000000000000000000000000000000
-  spotArt: {fileID: 0}
+  propertyArtActive: {fileID: 0}
