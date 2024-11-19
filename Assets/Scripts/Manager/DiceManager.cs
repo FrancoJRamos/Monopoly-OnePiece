@@ -35,8 +35,7 @@ public class DiceManager : MonoBehaviour
 
             if (doublesCount >= 3)
             {
-                Debug.Log("<color=orange>too many doubles</color>");
-                CanvasManager.Instance.hud.SetRollButton(false);
+                isDoubles = false;
                 return 0;
             }
         }

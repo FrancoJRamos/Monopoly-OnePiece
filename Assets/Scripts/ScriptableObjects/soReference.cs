@@ -1,7 +1,7 @@
 using UnityEngine;
 
 
-public enum eEffect { confirm, cancel, noGo}
+public enum eEffect { confirm, cancel, noGo, money}
 [CreateAssetMenu(fileName ="New Reference",menuName ="Create Reference")]
 public class soReference : ScriptableObject
 {

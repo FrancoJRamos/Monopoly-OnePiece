@@ -17,7 +17,7 @@ MonoBehaviour:
   propertyGroup: 5
   messageColor: {r: 0.7254902, g: 0.15294118, b: 0.105882354, a: 1}
   spotName: Dressrosa
-  propertyCost: 0
+  propertyCost: 2400
   housesBuilt: 0
-  propertyRents: 0000000000000000000000000000000000000000
+  propertyRents: c8000000e8030000b80b00004c1d000022240000f82a0000
   propertyArtActive: {fileID: -1129549032, guid: 2caee0bcf12dc1c41b5f19b2dfdf27df, type: 3}

@@ -3199,7 +3199,7 @@ MonoBehaviour:
   currentDice: 3
   currentDifficulty: 2
   inGameMusicIndex: 0
-  startingMoney: 1500
+  startingMoney: 15000
 --- !u!114 &1941408426
 MonoBehaviour:
   m_ObjectHideFlags: 0

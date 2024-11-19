@@ -17,7 +17,7 @@ MonoBehaviour:
   propertyGroup: 2
   messageColor: {r: 1, g: 1, b: 1, a: 1}
   spotName: Jaya
-  propertyCost: 0
+  propertyCost: 1200
   housesBuilt: 0
-  propertyRents: 0000000000000000000000000000000000000000
+  propertyRents: 5000000090010000e8030000b80b00009411000070170000
   propertyArtActive: {fileID: -1288756248, guid: 2caee0bcf12dc1c41b5f19b2dfdf27df, type: 3}

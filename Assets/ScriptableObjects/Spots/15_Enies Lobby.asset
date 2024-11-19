@@ -17,7 +17,7 @@ MonoBehaviour:
   propertyGroup: 9
   messageColor: {r: 1, g: 1, b: 1, a: 1}
   spotName: Enies Lobby
-  propertyCost: 0
+  propertyCost: 2000
   housesBuilt: 0
-  propertyRents: 0000000000000000000000000000000000000000
+  propertyRents: fa000000f4010000e8030000d00700000000000000000000
   propertyArtActive: {fileID: 1882166400, guid: 2caee0bcf12dc1c41b5f19b2dfdf27df, type: 3}

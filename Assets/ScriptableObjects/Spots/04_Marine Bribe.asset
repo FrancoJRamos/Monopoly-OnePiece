@@ -14,9 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pos: 4
   posType: 1
-  propertyColor: 0
+  propertyGroup: 0
+  messageColor: {r: 1, g: 1, b: 1, a: 1}
   spotName: Marine Bribe
   propertyCost: 0
   housesBuilt: 0
-  propertyRents: 0000000000000000000000000000000000000000
-  spotArt: {fileID: 0}
+  propertyRents: 000000000000000000000000000000000000000000000000
+  propertyArtActive: {fileID: 588170082, guid: 8017d4bbcb7c37245a811a04137ead4b, type: 3}

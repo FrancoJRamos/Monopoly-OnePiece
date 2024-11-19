@@ -14,9 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pos: 7
   posType: 3
-  propertyColor: 0
+  propertyGroup: 0
+  messageColor: {r: 1, g: 1, b: 1, a: 1}
   spotName: Chance
   propertyCost: 0
   housesBuilt: 0
-  propertyRents: 0000000000000000000000000000000000000000
-  spotArt: {fileID: 0}
+  propertyRents: 000000000000000000000000000000000000000000000000
+  propertyArtActive: {fileID: 0}

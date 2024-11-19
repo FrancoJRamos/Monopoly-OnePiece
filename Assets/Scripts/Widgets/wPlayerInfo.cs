@@ -72,4 +72,9 @@ public class wPlayerInfo : MonoBehaviour
     {
         animator.SetBool("isCurrentPlayer", _state);
     }
+
+    public void UpdateMoneyOnHand(int _newCash)
+    {
+        textPlayerMoney.text = _newCash.ToString();
+    }
 }

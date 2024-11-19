@@ -17,7 +17,7 @@ MonoBehaviour:
   propertyGroup: 3
   messageColor: {r: 1, g: 1, b: 1, a: 1}
   spotName: Water 7
-  propertyCost: 0
+  propertyCost: 1600
   housesBuilt: 0
-  propertyRents: 0000000000000000000000000000000000000000
+  propertyRents: 78000000580200000807000088130000581b000028230000
   propertyArtActive: {fileID: 18192048, guid: 2caee0bcf12dc1c41b5f19b2dfdf27df, type: 3}

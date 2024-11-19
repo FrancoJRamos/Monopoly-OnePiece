@@ -14,12 +14,11 @@ public class soSpot : ScriptableObject
     public ePos pos;
     public ePosType posType;
     public ePropertyGroup propertyGroup;
-    public Color messageColor = new Color(1,1,1,1);
     public string spotName;
     [Header ("Money")]
     public int propertyCost;
     public int housesBuilt;
-    public int[] propertyRents = new int[5];
+    public int[] propertyRents = new int[6];
     [Header("Misc")]
     public Sprite propertyArtActive;
 

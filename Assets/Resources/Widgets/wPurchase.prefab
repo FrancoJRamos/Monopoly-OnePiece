@@ -291,6 +291,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   messageImage: {fileID: 8701567747527218528}
   messageText: {fileID: 7123172636795673460}
+  headerImage: {fileID: 4851638875223093153}
+  headerText: {fileID: 114514052684774826}
 --- !u!1 &1587509773392459053
 GameObject:
   m_ObjectHideFlags: 0

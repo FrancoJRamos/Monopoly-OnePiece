@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d807ec8520887d42a868aef93a357a1, type: 3}
+  m_Name: 02-GetOutOfJailChance
+  m_EditorClassIdentifier: 
+  cardName: Get out of Jail
+  cardType: 1
+  cardEffect: 1
+  cardFront: {fileID: 0}
+  cardBack: {fileID: -1391372542, guid: 36e407c0c8872824280a42fafbe75768, type: 3}
+  charStatBoost: 00000000000000000000000000000000

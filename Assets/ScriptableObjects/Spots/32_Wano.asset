@@ -17,7 +17,7 @@ MonoBehaviour:
   propertyGroup: 7
   messageColor: {r: 1, g: 1, b: 1, a: 1}
   spotName: Wano Country
-  propertyCost: 0
+  propertyCost: 3000
   housesBuilt: 0
-  propertyRents: 0000000000000000000000000000000000000000
+  propertyRents: 04010000140500003c0f000028230000f82a0000ce310000
   propertyArtActive: {fileID: -1949078709, guid: 2caee0bcf12dc1c41b5f19b2dfdf27df, type: 3}

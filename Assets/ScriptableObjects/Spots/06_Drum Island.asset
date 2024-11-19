@@ -17,7 +17,7 @@ MonoBehaviour:
   propertyGroup: 2
   messageColor: {r: 1, g: 1, b: 1, a: 1}
   spotName: Drum Island
-  propertyCost: 0
+  propertyCost: 1000
   housesBuilt: 0
-  propertyRents: 0000000000000000000000000000000000000000
+  propertyRents: 3c0000002c010000840300008c0a0000a00f00007c150000
   propertyArtActive: {fileID: 981549299, guid: 2caee0bcf12dc1c41b5f19b2dfdf27df, type: 3}

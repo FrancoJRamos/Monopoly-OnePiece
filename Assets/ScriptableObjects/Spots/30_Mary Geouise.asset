@@ -19,5 +19,5 @@ MonoBehaviour:
   spotName: Mary Geouise
   propertyCost: 0
   housesBuilt: 0
-  propertyRents: 0000000000000000000000000000000000000000
-  propertyArtActive: {fileID: 0}
+  propertyRents: 000000000000000000000000000000000000000000000000
+  propertyArtActive: {fileID: -1230391474, guid: 8017d4bbcb7c37245a811a04137ead4b, type: 3}

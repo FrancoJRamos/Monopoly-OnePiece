@@ -150,6 +150,7 @@ public class PlayerManager : MonoBehaviour
                 players[i].playerPiece = Instantiate(gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceModel, newPos,transform.rotation);
                 players[i].pos = Board.Instance.spots[0].so_Spot.pos;
                 players[i].CreatePropertyManager();
+                players[i].playerMoney = DataManager.Instance.startingMoney;
             }
         }
     }

@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pos: 2
   posType: 2
-  propertyColor: 0
+  propertyGroup: 0
   messageColor: {r: 0.7254902, g: 0.44705883, b: 0.09803922, a: 1}
   spotName: Community Chest
   propertyCost: 0
   housesBuilt: 0
-  propertyRents: 0000000000000000000000000000000000000000
-  spotArt: {fileID: 0}
+  propertyRents: 000000000000000000000000000000000000000000000000
+  propertyArtActive: {fileID: 0}

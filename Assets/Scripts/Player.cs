@@ -1,4 +1,5 @@
 using System;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class Player : MonoBehaviour
@@ -23,7 +24,7 @@ public class Player : MonoBehaviour
     private wPlayerInfo thisPlayerInfo; // use as shortcut to update HUD from Player script when in InGame Scene?
     [HideInInspector] public bool isPlayerBountyActive = false;
 
-    [HideInInspector] public int playerMoney;
+     public int playerMoney;
     [HideInInspector] public int playerBounty;
 
     [HideInInspector] public int playerCurrentHP;
@@ -78,26 +79,23 @@ public class Player : MonoBehaviour
         }
     }
 
-    //TODO: call moveplayer when roll dice button clicked
+    
     public void MovePlayer(int _diceRoll)      //call after a die value has been found
     {
         if (_diceRoll != 0) //0 defined as the value that sends to jail inside DiceManager
         {
+
             pos += _diceRoll;
-            /*
-            if ((int)pos > Enum.GetValues(typeof(ePos)).Length)
-            {
-                Debug.Log("Pass Go");
-                int remainder = _diceRoll - Enum.GetValues(typeof(ePos)).Length;
-                pos = 0;
-                pos += remainder;
-            }
-            */
+
+            //TODO: pass go            
         }
         else
         {
             //TODO: go to jail
-            Debug.Log("<color=orange>GO TO JAIL >:(");
+            Debug.Log("<color=orange>too many doubles</color>");
+            Debug.Log("<color=orange>GO TO JAIL >:(</color>");
+            
+            
 
         }
 
@@ -124,4 +122,19 @@ public class Player : MonoBehaviour
         
     }
 
+    public void ChangeMoneyOnHand(int _amount)
+    {
+            playerMoney += _amount;
+            thisPlayerInfo.UpdateMoneyOnHand(playerMoney);
+    }
+
+    public bool CanPlayerAfford(int _amount)
+    {
+        if (playerMoney < Mathf.Abs(_amount))
+        {
+            return false;
+        }
+
+        return true;
+    }
 }

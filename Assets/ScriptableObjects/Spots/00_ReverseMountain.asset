@@ -17,7 +17,7 @@ MonoBehaviour:
   propertyGroup: 0
   messageColor: {r: 0.7254902, g: 0.44705883, b: 0.09803922, a: 1}
   spotName: Reverse Mountain
-  propertyCost: 0
+  propertyCost: 600
   housesBuilt: 0
-  propertyRents: 0000000000000000000000000000000000000000
-  spotArt: {fileID: 0}
+  propertyRents: 000000000000000000000000000000000000000000000000
+  propertyArtActive: {fileID: 1874301744, guid: 8017d4bbcb7c37245a811a04137ead4b, type: 3}

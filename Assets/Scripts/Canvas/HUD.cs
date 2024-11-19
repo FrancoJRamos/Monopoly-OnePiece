@@ -27,7 +27,7 @@ public class HUD : MonoBehaviour
 
     public void SetRollButton(bool _state)
     {
-        
+        Debug.Log("set roll button called");
         buttonRoll.SetActive(_state);
         buttonEndTurn.SetActive(!_state);
         

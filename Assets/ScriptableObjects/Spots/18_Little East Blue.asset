@@ -17,7 +17,7 @@ MonoBehaviour:
   propertyGroup: 4
   messageColor: {r: 1, g: 1, b: 1, a: 1}
   spotName: Little East Blue
-  propertyCost: 0
+  propertyCost: 1800
   housesBuilt: 0
-  propertyRents: 0000000000000000000000000000000000000000
+  propertyRents: 8c000000bc020000d00700007c1500004c1d00001c250000
   propertyArtActive: {fileID: 554793168, guid: 2caee0bcf12dc1c41b5f19b2dfdf27df, type: 3}
