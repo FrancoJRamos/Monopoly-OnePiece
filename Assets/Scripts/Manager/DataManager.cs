@@ -11,7 +11,8 @@ public class DataManager : MonoBehaviour
     public int currentDifficulty = 2;
     public int inGameMusicIndex = 0;
 
-    public int startingMoney = 1500;
+    public int startingMoney = 15000;
+    public int moneyOnGo = 2000;
 
     private void Awake()
     {

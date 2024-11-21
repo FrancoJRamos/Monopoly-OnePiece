@@ -52,6 +52,7 @@ public class Wcenter : MonoBehaviour
 
     public void OnPassClicked()
     {
+        AudioManager.Instance.PlayEffect(eEffect.cancel);
         DestroySelf();
     }
 
@@ -74,7 +75,7 @@ public class Wcenter : MonoBehaviour
                 headerImage.color = new Color(LerpColor2Float(77), LerpColor2Float(53), LerpColor2Float(32), 1);
                 headerText.color = Color.white;
                 break;
-            case ePropertyGroup.navy:
+            case ePropertyGroup.navyBlue:
                 headerImage.color = new Color(LerpColor2Float(49), LerpColor2Float(33), LerpColor2Float(122), 1);
                 headerText.color = Color.white;
                 break;

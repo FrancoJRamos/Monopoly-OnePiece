@@ -92,15 +92,15 @@ public class PlayerManager : MonoBehaviour
         GameManager gm = GameManager.Instance;
         DataManager dm = DataManager.Instance;
 
-        for (int i = 0; i < maxPlayers; i++)
-        {
-            players[i].playerMoney = dm.startingMoney;
-            players[i].playerMaxHP = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceHP;
-            players[i].playerCurrentHP = players[i].playerMaxHP;
-            players[i].playerATK = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceATK;
-            players[i].playerDEF = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceDEF;
-            players[i].playerEvade = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceEvade;
-        }
+        //for (int i = 0; i < maxPlayers; i++)
+        //{
+        //    players[i].playerMoney = dm.startingMoney;
+        //    players[i].playerMaxHP = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceHP;
+        //    players[i].playerCurrentHP = players[i].playerMaxHP;
+        //    players[i].playerATK = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceATK;
+        //    players[i].playerDEF = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceDEF;
+        //    players[i].playerEvade = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceEvade;
+        //}
 
     }
 
@@ -154,4 +154,33 @@ public class PlayerManager : MonoBehaviour
             }
         }
     }
+
+    public Player WhoOwnsSpot(soSpot _soSpot)
+    {
+        foreach (Player p in players)
+        {
+            //look in each player's property manager,
+            // check if their list includes the sospot passed in.
+            if (p.propertyManager)
+            {
+                foreach (PropertyOwnership o in p.propertyManager.listPropertiesOwned)
+                {
+                    if (o.so_Spot == _soSpot)
+                    {
+                        return p;
+                    }
+                }
+            }
+           
+        }
+
+        return null;
+    }
+
+    public void PayRent(Player _owner, int _money)
+    {
+        _owner.ChangeMoneyOnHand(_money);
+        players[curPlayer].ChangeMoneyOnHand(-1 * _money);
+    }
+
 }

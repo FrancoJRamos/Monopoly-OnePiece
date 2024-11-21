@@ -30,7 +30,7 @@ public class HUD : MonoBehaviour
         Debug.Log("set roll button called");
         buttonRoll.SetActive(_state);
         buttonEndTurn.SetActive(!_state);
-        
+        //TODO: turn bottom panel off here, after all spot types are taken care of
     }
 
     public void OnRollClicked()

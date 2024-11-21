@@ -362,6 +362,7 @@ MonoBehaviour:
   pos: 0
   playerPiece: {fileID: 0}
   propertyManager: {fileID: 0}
+  moveSpeed: 0.15
 --- !u!4 &176495280
 Transform:
   m_ObjectHideFlags: 0
@@ -1613,6 +1614,7 @@ MonoBehaviour:
   pos: 0
   playerPiece: {fileID: 0}
   propertyManager: {fileID: 0}
+  moveSpeed: 0.15
 --- !u!4 &963292325
 Transform:
   m_ObjectHideFlags: 0
@@ -3067,6 +3069,7 @@ MonoBehaviour:
   pos: 0
   playerPiece: {fileID: 0}
   propertyManager: {fileID: 0}
+  moveSpeed: 0.15
 --- !u!4 &1863517338
 Transform:
   m_ObjectHideFlags: 0
@@ -3200,6 +3203,7 @@ MonoBehaviour:
   currentDifficulty: 2
   inGameMusicIndex: 0
   startingMoney: 15000
+  moneyOnGo: 2000
 --- !u!114 &1941408426
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3327,6 +3331,7 @@ MonoBehaviour:
   pos: 0
   playerPiece: {fileID: 0}
   propertyManager: {fileID: 0}
+  moveSpeed: 0.15
 --- !u!4 &1984398318
 Transform:
   m_ObjectHideFlags: 0

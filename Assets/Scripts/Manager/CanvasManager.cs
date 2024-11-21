@@ -77,4 +77,10 @@ public class CanvasManager : MonoBehaviour
         Message _message = Instantiate(Resources.Load("Canvas/" + "Canvas_Message") as GameObject).GetComponent<Message>();
         _message.InitCanvas(_info);
     }
+
+    public void ShowWidgetRent(soSpot _soSpot)
+    {
+        WcenterRent scr = Instantiate(Resources.Load("Widgets/" + "wRent") as GameObject, hud.panelCenter).GetComponent<WcenterRent>();
+        scr.InitWidget(_soSpot);
+    }
 }

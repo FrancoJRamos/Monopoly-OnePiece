@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using Unity.VisualScripting;
 using UnityEngine;
 
@@ -37,12 +38,15 @@ public class Player : MonoBehaviour
     public ePos pos;
     public GameObject playerPiece;
     public PropertyManager propertyManager;
+    [SerializeField] private float moveSpeed = .5f;
+    private ePos startPos;
+
 
     public void CreatePropertyManager()
     {
         Debug.Log("<color=orange>create Property Manager</color>");
         if (!propertyManager) propertyManager = gameObject.AddComponent<PropertyManager>();   //property manager resets itself when its loaded
-                                                                   //this could also have been done through the inspector, but is an example of how to do it programmatically
+        //this could also have been done through the inspector, but is an example of how to do it programmatically
     }
 
     public void IncrementPlayerType()
@@ -82,25 +86,56 @@ public class Player : MonoBehaviour
     
     public void MovePlayer(int _diceRoll)      //call after a die value has been found
     {
-        if (_diceRoll != 0) //0 defined as the value that sends to jail inside DiceManager
-        {
+        bool isPassGo = false;
+        startPos = pos;
 
-            pos += _diceRoll;
-
-            //TODO: pass go            
-        }
+        if (_diceRoll != 0) pos += _diceRoll;
+        //0 defined as the value that sends to jail inside DiceManager
         else
         {
             //TODO: go to jail
             Debug.Log("<color=orange>too many doubles</color>");
             Debug.Log("<color=orange>GO TO JAIL >:(</color>");
-            
-            
-
+        }
+        if (pos >= ePos.terminator)
+        {
+            isPassGo = true;
+            pos -= ePos.terminator;
+            //ChangeMoneyOnHand(DataManager.Instance.moneyOnGo);
         }
 
-        MovePieceToSpot((int)pos);
+        StartCoroutine(MoveToSpot(isPassGo, _diceRoll));
+
+        //MovePieceToSpot((int)pos);
     }
+
+    IEnumerator MoveToSpot (bool _isPassGo, int _dieRoll)
+    {
+        int totalSteps = pos - startPos;
+        int curStep = 0;
+        int newPos = 0; //the actual spot we need to go to next
+
+        if (_isPassGo) totalSteps = _dieRoll;
+
+        yield return new WaitForSeconds(1.5f);    //added for the camera
+
+        while(curStep < totalSteps)
+        {
+            yield return new WaitForSeconds(moveSpeed);
+            curStep++;
+            newPos = ((int)startPos + curStep) % (int)ePos.terminator;  //gets remainder
+            if (newPos == (int)ePos.ReverseMountain)
+            {
+                ChangeMoneyOnHand(DataManager.Instance.moneyOnGo);
+                AudioManager.Instance.PlayEffect(eEffect.reverseMountain);
+                
+            }
+            MovePieceToSpot(newPos);
+        }
+        yield return new WaitForSeconds(1.5f);    //added for the camera
+        SetLandingSpot();
+    }
+
 
     public void MovePieceToSpot (int _pos)
     {
@@ -108,18 +143,54 @@ public class Player : MonoBehaviour
         PlayerManager pm = PlayerManager.Instance;
         Transform transform = Board.Instance.spots[_pos].gameObject.transform;
 
-        Vector3 newPos = new Vector3(
+         Vector3 newPos = new Vector3(
             transform.position.x + pm.offsets[playerIndex].x,
             transform.position.y,
-            transform.position.z + pm.offsets[playerIndex].y);
-        playerPiece.transform.SetPositionAndRotation(newPos, transform.rotation);
+            transform.position.z + pm.offsets[playerIndex].y); 
+        playerPiece.transform.SetPositionAndRotation(newPos, transform.rotation);   //blank into the next spot
+        //playerPiece.transform.Translate(playerPiece.transform.right * pm.offsets[playerIndex].y, Space.World);
+        
+    }
 
+    public void SetLandingSpot()
+    {
         //TODO: handle event based on what spot is passed in
         //TODO: call message prompt for the spot you are on.
-        Board b = Board.Instance;
 
-        CanvasManager.Instance.ShowWidgetPurchase(b.spots[_pos].so_Spot);
-        
+        soSpot so_Spot = Board.Instance.spots[(int)pos].so_Spot;
+        Player owner = PlayerManager.Instance.WhoOwnsSpot(so_Spot);
+        if (owner == null)  //not owned by player, show purchase
+        {
+            //TODO: handle the differnt spot types
+            switch (so_Spot.posType)
+            {
+                case ePosType.property:
+                    CanvasManager.Instance.ShowWidgetPurchase(so_Spot);
+                    break;
+                case ePosType.bribe:
+                    break;
+                case ePosType.chest:
+                    break;
+                case ePosType.chance:
+                    break;
+                case ePosType.free:
+                    break;
+                case ePosType.toJail:
+                    //TODO: go to jail
+                    break;
+                default:
+                    Debug.Log("case not handled for: " + so_Spot.posType);
+                    break;
+            }
+        }
+        else if (owner == this) //owned by player
+        {
+            Debug.Log("Owned by current player");
+        }
+        else    //owned by another player, pay rent
+        {
+            CanvasManager.Instance.ShowWidgetRent(so_Spot);
+        }
     }
 
     public void ChangeMoneyOnHand(int _amount)

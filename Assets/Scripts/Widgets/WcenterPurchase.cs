@@ -34,7 +34,7 @@ public class WcenterPurchase : Wcenter
     {
         player.propertyManager.BuyProperty(so_spot);
         player.ChangeMoneyOnHand(-1*so_spot.propertyCost);
-        AudioManager.Instance.PlayEffect(eEffect.money);
+        AudioManager.Instance.PlayEffect(eEffect.spendMoney);
         DestroySelf();
     }
 }

@@ -851,6 +851,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4fd43f7cce157a446bcf54e0e90a9a6e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  hud: {fileID: 0}
 --- !u!114 &2115930129
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -897,6 +898,13 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
+  arePlayersCreated: 0
+  curPlayer: 0
+  offsets:
+  - {x: -0.013, y: 0.013}
+  - {x: -0.013, y: -0.013}
+  - {x: 0.013, y: 0.013}
+  - {x: 0.013, y: -0.013}
 --- !u!114 &2115930132
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -925,6 +933,7 @@ MonoBehaviour:
   currentDice: 3
   currentDifficulty: 2
   inGameMusicIndex: 0
+  startingMoney: 1500
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
