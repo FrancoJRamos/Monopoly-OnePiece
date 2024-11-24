@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 2d807ec8520887d42a868aef93a357a1, type: 3}
-  m_Name: 03-GetOutOfJailChest
+  m_Name: 00-Charlotte-Boost
   m_EditorClassIdentifier: 
   cardName: Get out of Jail
   cardType: 2

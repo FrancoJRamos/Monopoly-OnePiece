@@ -170,11 +170,9 @@ public class Player : MonoBehaviour
                 case ePosType.bribe:
                     break;
                 case ePosType.chest:
-                    break;
                 case ePosType.chance:
                     break;
                 case ePosType.free:
-                    break;
                 case ePosType.toJail:
                     //TODO: go to jail
                     break;

@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 4121864802074654838}
   - component: {fileID: 4979962180655863774}
   m_Layer: 5
-  m_Name: Canvas_TitleScreen
+  m_Name: canvas_TitleScreen
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -119,6 +119,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   idleTimer: 12
+  thisVideo: {fileID: 0}
 --- !u!1 &1703169567491334037
 GameObject:
   m_ObjectHideFlags: 0

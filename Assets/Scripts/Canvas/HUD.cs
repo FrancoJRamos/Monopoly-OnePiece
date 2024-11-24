@@ -40,7 +40,7 @@ public class HUD : MonoBehaviour
         //get a dice value
         //go from the player manager, access the current player, user their move method
         pm.players[pm.curPlayer].MovePlayer(DiceManager.Instance.GetDieResult());
-
+        CanvasManager.Instance.hud.bottomPanel.SetActive(false);
     }
 
     public void OnEndTurnClicked()

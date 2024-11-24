@@ -19,7 +19,7 @@ public class Wcenter : MonoBehaviour
         PlayerManager pm = PlayerManager.Instance;
         so_spot = _soSpot;
         player = pm.players[pm.curPlayer];
-        CanvasManager.Instance.hud.bottomPanel.SetActive(false);
+
 
         FindHeaderColor(_soSpot);
 
