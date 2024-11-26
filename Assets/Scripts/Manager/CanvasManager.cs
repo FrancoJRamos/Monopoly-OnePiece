@@ -4,6 +4,7 @@ public class CanvasManager : MonoBehaviour
 {
     public static CanvasManager Instance;
     public HUD hud;
+    public Manage manage;
     private void Awake()
     {
         Instance = this;
@@ -82,5 +83,29 @@ public class CanvasManager : MonoBehaviour
     {
         WcenterRent scr = Instantiate(Resources.Load("Widgets/" + "wRent") as GameObject, hud.panelCenter).GetComponent<WcenterRent>();
         scr.InitWidget(_soSpot);
+    }
+
+    public void ShowWidgetGetCard(soSpot _soSpot)
+    {
+        WcenterGetCard scr = Instantiate(Resources.Load("Widgets/" + "wGetCard") as GameObject, hud.panelCenter).GetComponent<WcenterGetCard>();
+        scr.InitWidget(_soSpot);
+    }
+
+    public void ShowWidgetSpotEvent(soSpot _soSpot)
+    {
+        WcenterEvent scr = Instantiate(Resources.Load("Widgets/" + "wSpotEvent") as GameObject, hud.panelCenter).GetComponent<WcenterEvent>();
+        scr.InitWidget(_soSpot);
+    }
+
+    public void ShowCanvasManage()
+    {
+        manage = Instantiate(Resources.Load("Canvas/" + "Canvas_Manage") as GameObject).GetComponent<Manage>();
+        manage.InitCanvas();
+    }
+
+    public void ShowCanvasMoreInfo(PropertyOwnership _ownership=null)
+    {
+        MoreInfo scr = Instantiate(Resources.Load("Canvas/" + "Canvas_MoreInfo") as GameObject).GetComponent<MoreInfo>();
+        scr.InitCanvas(_ownership);
     }
 }

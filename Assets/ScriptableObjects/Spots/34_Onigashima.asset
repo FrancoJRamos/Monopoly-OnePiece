@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pos: 34
   posType: 0
-  propertyGroup: 7
-  messageColor: {r: 1, g: 1, b: 1, a: 1}
   spotName: Onigashima
+  propertyGroup: 7
   propertyCost: 3200
-  housesBuilt: 0
   propertyRents: 18010000dc0500009411000010270000e02e0000b0360000
   propertyArtActive: {fileID: -857624419, guid: 2caee0bcf12dc1c41b5f19b2dfdf27df, type: 3}
+  propertyArtMortgaged: {fileID: 0}
+  propertyIcon: {fileID: 1007185016, guid: b0ca63638f4c149409e9d8c4719df5c0, type: 3}

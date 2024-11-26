@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pos: 31
   posType: 0
-  propertyGroup: 7
-  messageColor: {r: 1, g: 1, b: 1, a: 1}
   spotName: Zou
+  propertyGroup: 7
   propertyCost: 3000
-  housesBuilt: 0
   propertyRents: 04010000140500003c0f000028230000f82a0000ce310000
   propertyArtActive: {fileID: -1725669658, guid: 2caee0bcf12dc1c41b5f19b2dfdf27df, type: 3}
+  propertyArtMortgaged: {fileID: 0}
+  propertyIcon: {fileID: 1612111913, guid: b0ca63638f4c149409e9d8c4719df5c0, type: 3}

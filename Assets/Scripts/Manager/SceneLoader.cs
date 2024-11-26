@@ -53,6 +53,7 @@ public class SceneLoader : MonoBehaviour
                 PlayerManager.Instance.CreatePieces();
                 CanvasManager.Instance.ShowCanvasHUD();
                 PlayerManager.Instance.LookForFirstPlayer();
+                CameraManager.Instance.SetCurrentCamera(eCameraPositions.main);
                 break;
             default:
                 break;

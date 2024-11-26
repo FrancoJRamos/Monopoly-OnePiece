@@ -35,12 +35,13 @@ public class HUD : MonoBehaviour
 
     public void OnRollClicked()
     {
-        PlayerManager pm = PlayerManager.Instance;
+        Player curPlayer = PlayerManager.Instance.players[PlayerManager.Instance.curPlayer];
         AudioManager.Instance.PlayEffect(eEffect.confirm);
-        //get a dice value
-        //go from the player manager, access the current player, user their move method
-        pm.players[pm.curPlayer].MovePlayer(DiceManager.Instance.GetDieResult());
+        int diceRoll = DiceManager.Instance.GetDieResult();
+        curPlayer.MovePlayer(diceRoll);
         CanvasManager.Instance.hud.bottomPanel.SetActive(false);
+        //maybe an invoke, waiting to change camera, for when dice animation plays
+        CameraManager.Instance.SetCurrentCamera(eCameraPositions.center, curPlayer.playerPiece.transform);
     }
 
     public void OnEndTurnClicked()
@@ -56,7 +57,9 @@ public class HUD : MonoBehaviour
 
     public void OnManageClicked()
     {
-        AudioManager.Instance.PlayEffect(eEffect.noGo);
+        AudioManager.Instance.PlayEffect(eEffect.confirm);
+        ChangeCanvasAlpha(0f);
+        CanvasManager.Instance.ShowCanvasManage();
     }
 
     public void OnPowerClicked()

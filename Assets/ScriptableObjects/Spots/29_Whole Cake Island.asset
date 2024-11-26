@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pos: 29
   posType: 0
-  propertyGroup: 6
-  messageColor: {r: 1, g: 1, b: 1, a: 1}
   spotName: Whole Cake Island
+  propertyGroup: 6
   propertyCost: 2800
-  housesBuilt: 0
   propertyRents: f0000000b0040000100e0000342100000a280000e02e0000
   propertyArtActive: {fileID: -1881422285, guid: 2caee0bcf12dc1c41b5f19b2dfdf27df, type: 3}
+  propertyArtMortgaged: {fileID: 0}
+  propertyIcon: {fileID: -1292027401, guid: b0ca63638f4c149409e9d8c4719df5c0, type: 3}

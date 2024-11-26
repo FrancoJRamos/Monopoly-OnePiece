@@ -52,6 +52,7 @@ public class PlayerManager : MonoBehaviour
         }
         ChangeCurPlayerUI();
         DiceManager.Instance.ResetDice();
+        //CameraManager.Instance.SetCurrentCamera(eCameraPositions.main);
     }
 
     public void ChangeCurPlayerUI()

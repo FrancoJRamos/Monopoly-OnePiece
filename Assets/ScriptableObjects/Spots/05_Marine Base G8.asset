@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pos: 5
   posType: 0
-  propertyGroup: 9
-  messageColor: {r: 0.23584908, g: 0.23584908, b: 0.23584908, a: 1}
   spotName: Marine Base G-8
+  propertyGroup: 9
   propertyCost: 2000
-  housesBuilt: 0
   propertyRents: fa000000f4010000e8030000d00700000000000000000000
   propertyArtActive: {fileID: 2069043842, guid: 2caee0bcf12dc1c41b5f19b2dfdf27df, type: 3}
+  propertyArtMortgaged: {fileID: 0}
+  propertyIcon: {fileID: -1712301001, guid: b0ca63638f4c149409e9d8c4719df5c0, type: 3}

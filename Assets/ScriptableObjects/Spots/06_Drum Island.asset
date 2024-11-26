@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pos: 6
   posType: 0
-  propertyGroup: 2
-  messageColor: {r: 1, g: 1, b: 1, a: 1}
   spotName: Drum Island
+  propertyGroup: 2
   propertyCost: 1000
-  housesBuilt: 0
   propertyRents: 3c0000002c010000840300008c0a0000a00f00007c150000
   propertyArtActive: {fileID: 981549299, guid: 2caee0bcf12dc1c41b5f19b2dfdf27df, type: 3}
+  propertyArtMortgaged: {fileID: 0}
+  propertyIcon: {fileID: -1350528864, guid: b0ca63638f4c149409e9d8c4719df5c0, type: 3}

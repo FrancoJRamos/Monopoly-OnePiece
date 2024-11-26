@@ -14,9 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pos: 35
   posType: 0
-  propertyGroup: 9
   spotName: Egghead Island
+  propertyGroup: 9
   propertyCost: 2000
-  housesBuilt: 0
   propertyRents: fa000000f4010000e8030000d00700000000000000000000
   propertyArtActive: {fileID: 1844957010, guid: 2caee0bcf12dc1c41b5f19b2dfdf27df, type: 3}
+  propertyArtMortgaged: {fileID: 0}
+  propertyIcon: {fileID: 1806883371, guid: b0ca63638f4c149409e9d8c4719df5c0, type: 3}

@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pos: 1
   posType: 0
-  propertyGroup: 1
-  messageColor: {r: 1, g: 1, b: 1, a: 1}
   spotName: Whiskey Peak
+  propertyGroup: 1
   propertyCost: 600
-  housesBuilt: 0
   propertyRents: 14000000640000002c0100008403000040060000c4090000
   propertyArtActive: {fileID: 51346752, guid: 2caee0bcf12dc1c41b5f19b2dfdf27df, type: 3}
+  propertyArtMortgaged: {fileID: 0}
+  propertyIcon: {fileID: 1593551664, guid: b0ca63638f4c149409e9d8c4719df5c0, type: 3}

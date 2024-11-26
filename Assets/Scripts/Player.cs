@@ -39,6 +39,8 @@ public class Player : MonoBehaviour
     public GameObject playerPiece;
     public PropertyManager propertyManager;
     [SerializeField] private float moveSpeed = .5f;
+    [SerializeField] private float moveDelay = 1.5f;
+    [SerializeField] private float cameraDelay = 1.5f;
     private ePos startPos;
 
 
@@ -117,8 +119,8 @@ public class Player : MonoBehaviour
 
         if (_isPassGo) totalSteps = _dieRoll;
 
-        yield return new WaitForSeconds(1.5f);    //added for the camera
 
+        yield return new WaitForSeconds(moveDelay);    //added for the camera
         while(curStep < totalSteps)
         {
             yield return new WaitForSeconds(moveSpeed);
@@ -132,7 +134,7 @@ public class Player : MonoBehaviour
             }
             MovePieceToSpot(newPos);
         }
-        yield return new WaitForSeconds(1.5f);    //added for the camera
+        yield return new WaitForSeconds(cameraDelay);    //added for the camera
         SetLandingSpot();
     }
 
@@ -154,30 +156,37 @@ public class Player : MonoBehaviour
 
     public void SetLandingSpot()
     {
-        //TODO: handle event based on what spot is passed in
-        //TODO: call message prompt for the spot you are on.
+        
+
+        CameraManager.Instance.SetCurrentCamera(eCameraPositions.overhead, this.playerPiece.transform);
 
         soSpot so_Spot = Board.Instance.spots[(int)pos].so_Spot;
         Player owner = PlayerManager.Instance.WhoOwnsSpot(so_Spot);
         if (owner == null)  //not owned by player, show purchase
         {
-            //TODO: handle the differnt spot types
+            //TODO: handle event based on what spot is passed in
+            //TODO: call message prompt for the spot you are on.
             switch (so_Spot.posType)
             {
                 case ePosType.property:
                     CanvasManager.Instance.ShowWidgetPurchase(so_Spot);
                     break;
-                case ePosType.bribe:
-                    break;
+                //case ePosType.bribe:
+                //    //TODO: make bribe widget
+                    
+                //    break;
                 case ePosType.chest:
                 case ePosType.chance:
+                    CanvasManager.Instance.ShowWidgetGetCard(so_Spot);
                     break;
                 case ePosType.free:
                 case ePosType.toJail:
+                    CanvasManager.Instance.ShowWidgetSpotEvent(so_Spot);
                     //TODO: go to jail
                     break;
                 default:
                     Debug.Log("case not handled for: " + so_Spot.posType);
+                    CanvasManager.Instance.ShowWidgetSpotEvent(so_Spot);
                     break;
             }
         }

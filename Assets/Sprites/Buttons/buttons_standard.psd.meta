@@ -299,7 +299,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: buttons_standard_9
+      name: buttons_money
       rect:
         serializedVersion: 2
         x: 510
@@ -655,6 +655,27 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: buttons_redmoney
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 117
+        width: 170
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 256137243ad6aef44944986e80aaa242
+      internalID: -1582352667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     physicsShape: []
     bones: []
@@ -681,6 +702,8 @@ TextureImporter:
       Buttons_IG_Pause: 2077989142
       Buttons_IG_Trade: -631845842
       buttons_IG_Roll: -922798000
+      buttons_money: 1185802331
+      buttons_redmoney: -1582352667
       buttons_standard_1: -400551456
       buttons_standard_10: -1597017488
       buttons_standard_11: -1799608987
@@ -697,7 +720,6 @@ TextureImporter:
       buttons_standard_29: -2039974427
       buttons_standard_30: -731917212
       buttons_standard_31: -450671775
-      buttons_standard_9: 1185802331
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

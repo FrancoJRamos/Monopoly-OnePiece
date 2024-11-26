@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pos: 39
   posType: 0
-  propertyGroup: 8
-  messageColor: {r: 0.105882354, g: 0.21960784, b: 0.7254902, a: 1}
   spotName: Lodestar Island
+  propertyGroup: 8
   propertyCost: 4000
-  housesBuilt: 0
   propertyRents: f4010000d007000070170000b036000068420000204e0000
   propertyArtActive: {fileID: -1645729469, guid: 2caee0bcf12dc1c41b5f19b2dfdf27df, type: 3}
+  propertyArtMortgaged: {fileID: 0}
+  propertyIcon: {fileID: -410304797, guid: b0ca63638f4c149409e9d8c4719df5c0, type: 3}

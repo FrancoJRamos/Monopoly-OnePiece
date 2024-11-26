@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pos: 26
   posType: 0
-  propertyGroup: 6
-  messageColor: {r: 1, g: 1, b: 1, a: 1}
   spotName: Buggy's Deliveries
+  propertyGroup: 6
   propertyCost: 2600
-  housesBuilt: 0
   propertyRents: dc0000004c040000e40c0000401f000016260000ec2c0000
   propertyArtActive: {fileID: -1928815774, guid: 2caee0bcf12dc1c41b5f19b2dfdf27df, type: 3}
+  propertyArtMortgaged: {fileID: 0}
+  propertyIcon: {fileID: -2112278731, guid: b0ca63638f4c149409e9d8c4719df5c0, type: 3}
