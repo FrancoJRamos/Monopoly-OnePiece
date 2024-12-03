@@ -108,4 +108,9 @@ public class CanvasManager : MonoBehaviour
         MoreInfo scr = Instantiate(Resources.Load("Canvas/" + "Canvas_MoreInfo") as GameObject).GetComponent<MoreInfo>();
         scr.InitCanvas(_ownership);
     }
+    public void ShowWidgetBribe(soSpot _soSpot)
+    {
+        WcenterBribe scr = Instantiate(Resources.Load("Widgets/" + "wBribe") as GameObject, hud.panelCenter).GetComponent<WcenterBribe>();
+        scr.InitWidget(_soSpot);
+    }
 }

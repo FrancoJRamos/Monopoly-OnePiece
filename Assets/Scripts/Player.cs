@@ -171,10 +171,9 @@ public class Player : MonoBehaviour
                 case ePosType.property:
                     CanvasManager.Instance.ShowWidgetPurchase(so_Spot);
                     break;
-                //case ePosType.bribe:
-                //    //TODO: make bribe widget
-                    
-                //    break;
+                case ePosType.bribe:
+                    CanvasManager.Instance.ShowWidgetBribe(so_Spot);
+                    break;
                 case ePosType.chest:
                 case ePosType.chance:
                     CanvasManager.Instance.ShowWidgetGetCard(so_Spot);

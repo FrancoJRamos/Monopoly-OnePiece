@@ -10,6 +10,7 @@ public class Wcenter : MonoBehaviour
     public TMP_Text headerText;
     //TODO: add variable to change header color
 
+    
     protected soSpot so_spot;
     protected Player player;
     
