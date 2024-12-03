@@ -41,6 +41,7 @@ public class DiceManager : MonoBehaviour
         }
         Debug.Log("Die results are: "+die1+" , "+die2);
         CanvasManager.Instance.hud.SetRollButton(isDoubles);
+        CanvasManager.Instance.ShowWidgetDice(die1, die2 );
         return die1 + die2;
     }
 

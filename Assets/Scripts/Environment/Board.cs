@@ -8,6 +8,9 @@ public class Board : MonoBehaviour
 
     public Sprite defaultBoardSprite;
 
+    public Transform[] transformJailVisiting;
+    public Transform transformInJail;
+
     private void Awake()
     {
         Instance = this;

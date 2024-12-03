@@ -593,7 +593,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: buttons_standard_23
+      name: buttons_scroll
       rect:
         serializedVersion: 2
         x: 850
@@ -659,8 +659,8 @@ TextureImporter:
       name: buttons_redmoney
       rect:
         serializedVersion: 2
-        x: 806
-        y: 117
+        x: 680
+        y: 174
         width: 170
         height: 170
       alignment: 0
@@ -672,6 +672,27 @@ TextureImporter:
       bones: []
       spriteID: 256137243ad6aef44944986e80aaa242
       internalID: -1582352667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: buttons_card
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 174
+        width: 170
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b37474140e9f0d4c9869537176eae93
+      internalID: -850474988
       vertices: []
       indices: 
       edges: []
@@ -702,8 +723,10 @@ TextureImporter:
       Buttons_IG_Pause: 2077989142
       Buttons_IG_Trade: -631845842
       buttons_IG_Roll: -922798000
+      buttons_card: -850474988
       buttons_money: 1185802331
       buttons_redmoney: -1582352667
+      buttons_scroll: -1573792775
       buttons_standard_1: -400551456
       buttons_standard_10: -1597017488
       buttons_standard_11: -1799608987
@@ -711,7 +734,6 @@ TextureImporter:
       buttons_standard_19: 1117670542
       buttons_standard_21: 1613679731
       buttons_standard_22: -1240195316
-      buttons_standard_23: -1573792775
       buttons_standard_24: -807950612
       buttons_standard_25: -894666597
       buttons_standard_26: 1513587640

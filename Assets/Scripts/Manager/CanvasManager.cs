@@ -113,4 +113,10 @@ public class CanvasManager : MonoBehaviour
         WcenterBribe scr = Instantiate(Resources.Load("Widgets/" + "wBribe") as GameObject, hud.panelCenter).GetComponent<WcenterBribe>();
         scr.InitWidget(_soSpot);
     }
+
+    public void ShowWidgetDice(int _result1,  int _result2)
+    {
+        Wdice scr = Instantiate(Resources.Load("Widgets/"+"wDice") as GameObject, hud.panelCenter).GetComponent<Wdice>();
+        scr.InitWidget(_result1, _result2);
+    }
 }
