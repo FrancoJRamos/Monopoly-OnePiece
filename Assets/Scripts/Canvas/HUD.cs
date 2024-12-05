@@ -7,6 +7,7 @@ public class HUD : MonoBehaviour
     [SerializeField] private CanvasGroup canvasGroup;
     [SerializeField] private GameObject buttonRoll;
     [SerializeField] private GameObject buttonEndTurn;
+    [SerializeField] private GameObject grpTurnButtons;
     public GameObject bottomPanel;
     public RectTransform panelCenter;
 
@@ -27,16 +28,21 @@ public class HUD : MonoBehaviour
 
     public void SetRollButton(bool _state)
     {
-        Debug.Log("set roll button called");
+        //Debug.Log("set roll button called");
         buttonRoll.SetActive(_state);
         buttonEndTurn.SetActive(!_state);
         //TODO: turn bottom panel off here, after all spot types are taken care of
     }
 
+    public void ActivateTurnButtons(bool _state) 
+    {
+        grpTurnButtons.SetActive(_state);
+    }
+
     public void OnRollClicked()
     {
-        Player curPlayer = PlayerManager.Instance.players[PlayerManager.Instance.curPlayer];
-        AudioManager.Instance.PlayEffect(eEffect.confirm);
+        Player curPlayer = PlayerManager.Instance.players[PlayerManager.Instance.curPlayerIndex];
+        //AudioManager.Instance.PlayEffect(eEffect.confirm);
         int diceRoll = DiceManager.Instance.GetDieResult();
         curPlayer.MovePlayer(diceRoll);
         CanvasManager.Instance.hud.bottomPanel.SetActive(false);

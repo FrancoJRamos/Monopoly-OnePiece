@@ -122,6 +122,7 @@ MonoBehaviour:
   canvasGroup: {fileID: 2097984797909322713}
   buttonRoll: {fileID: 8756903677549564945}
   buttonEndTurn: {fileID: 6723551598039955393}
+  grpTurnButtons: {fileID: 3976342047868187979}
   bottomPanel: {fileID: 7474967445102991214}
   panelCenter: {fileID: 9185240284562137386}
 --- !u!225 &2097984797909322713

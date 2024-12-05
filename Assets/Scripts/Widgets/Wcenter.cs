@@ -19,20 +19,32 @@ public class Wcenter : MonoBehaviour
     {
         PlayerManager pm = PlayerManager.Instance;
         so_spot = _soSpot;
-        player = pm.players[pm.curPlayer];
+        player = pm.players[pm.curPlayerIndex];
 
         headerImage.color = FindSoSpotColor.GetHeaderBGColor(_soSpot);
         headerText.color = FindSoSpotColor.GetHeaderTextColor(_soSpot);
 
         //TODO: handle art cases when comming from chance or community
-        if (_soSpot.propertyArtActive)
+
+        if (messageImage != null) 
         {
-            messageImage.sprite = _soSpot.propertyArtActive;
+            if (_soSpot.propertyArtActive)
+            {
+                messageImage.sprite = _soSpot.propertyArtActive;
+            }
+            else
+            {
+                messageImage.sprite = Board.Instance.defaultBoardSprite;
+            }
         }
-        else
-        {
-            messageImage.sprite = Board.Instance.defaultBoardSprite;
-        }
+        //if (_soSpot.propertyArtActive)
+        //{
+        //    messageImage.sprite = _soSpot.propertyArtActive;
+        //}
+        //else
+        //{
+        //    messageImage.sprite = Board.Instance.defaultBoardSprite;
+        //}
     }
 
     public virtual void OnManageClicked()
@@ -49,12 +61,14 @@ public class Wcenter : MonoBehaviour
 
     public virtual void DestroySelf()
     {
+        Debug.Log("<color=yellow>destroy slef clicked");
         EvaluateEndTurn();
         Destroy(this.gameObject);
     }
 
     public void OnPassClicked()
     {
+        
         AudioManager.Instance.PlayEffect(eEffect.cancel);
         DestroySelf();
     }

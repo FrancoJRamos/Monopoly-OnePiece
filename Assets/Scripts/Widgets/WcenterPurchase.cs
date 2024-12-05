@@ -12,7 +12,7 @@ public class WcenterPurchase : Wcenter
     public void OnBuyPressed()
     {
         PlayerManager pm = PlayerManager.Instance;
-        if (pm.players[pm.curPlayer].CanPlayerAfford(so_spot.propertyCost))
+        if (pm.players[pm.curPlayerIndex].CanPlayerAfford(so_spot.propertyCost))
         {
             string message = "Are you sure you wish to buy " +
             so_spot.spotName + " for $" + so_spot.propertyCost + "?";

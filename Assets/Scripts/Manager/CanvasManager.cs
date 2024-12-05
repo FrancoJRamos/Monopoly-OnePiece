@@ -119,4 +119,10 @@ public class CanvasManager : MonoBehaviour
         Wdice scr = Instantiate(Resources.Load("Widgets/"+"wDice") as GameObject, hud.panelCenter).GetComponent<Wdice>();
         scr.InitWidget(_result1, _result2);
     }
+
+    public void ShowJailWidget(Player _curPlayer)
+    {
+        Wjail scr =  Instantiate(Resources.Load("Widgets/" + "wJail") as GameObject, hud.panelCenter).GetComponent<Wjail>();
+        scr.InitWidget(Board.Instance.spots[(int)ePos.ImpelDown_Visiting].so_Spot);
+    }
 }

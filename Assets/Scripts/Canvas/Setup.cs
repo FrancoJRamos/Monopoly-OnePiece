@@ -61,7 +61,7 @@ public class Setup : MonoBehaviour
         //store all players inside player manager?
         
         AudioManager.Instance.PlayEffect(eEffect.confirm);
-        PlayerManager.Instance.UpdatePlayersForGame();
+        //PlayerManager.Instance.UpdatePlayersForGame();
         SceneLoader.Instance.LoadScene(eScene.inGame);        //load next scene
     }
 

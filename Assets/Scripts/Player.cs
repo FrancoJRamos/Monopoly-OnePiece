@@ -38,16 +38,16 @@ public class Player : MonoBehaviour
     public ePos pos;
     public GameObject playerPiece;
     public PropertyManager propertyManager;
-    [SerializeField] private float moveSpeed = .5f;
-    [SerializeField] private float moveDelay = 1.5f;
-    [SerializeField] private float cameraDelay = 1.5f;
+    //[SerializeField] private float moveSpeed = .5f;
+    //[SerializeField] private float moveDelay = 1.5f;
+    //[SerializeField] private float cameraDelay = 1.5f;
     private ePos startPos;
     public bool isInJail;
+    public int turnsInJail;
 
 
     public void CreatePropertyManager()
     {
-        Debug.Log("<color=orange>create Property Manager</color>");
         if (!propertyManager) propertyManager = gameObject.AddComponent<PropertyManager>();   //property manager resets itself when its loaded
         //this could also have been done through the inspector, but is an example of how to do it programmatically
     }
@@ -70,7 +70,6 @@ public class Player : MonoBehaviour
 
     public void SetPlayerInfo(wPlayerInfo _Info)
     {
-        Debug.Log("<color=yellow>Player Info Widget Stored");
         thisPlayerInfo = _Info;
     }
 
@@ -82,7 +81,7 @@ public class Player : MonoBehaviour
         }
         else
         {
-            Debug.Log("player info not initialized for "+ GameManager.Instance.so_ref.playerPieces[PlayerManager.Instance.curPlayer].playerPiece);
+            Debug.Log("player info not initialized for "+ GameManager.Instance.so_ref.playerPieces[PlayerManager.Instance.curPlayerIndex].playerPiece);
         }
     }
 
@@ -92,6 +91,8 @@ public class Player : MonoBehaviour
         bool isPassGo = false;
         startPos = pos;
 
+        CameraManager.Instance.SetCurrentCamera(eCameraPositions.center, playerPiece.transform);
+
         if (_diceRoll != 0) pos += _diceRoll;
         //0 defined as the value that sends to jail inside DiceManager
         else
@@ -100,16 +101,16 @@ public class Player : MonoBehaviour
             Debug.Log("<color=orange>too many doubles</color>");
             Debug.Log("<color=orange>GO TO JAIL >:(</color>");
         }
+
         if (pos >= ePos.terminator)
         {
             isPassGo = true;
             pos -= ePos.terminator;
-            //ChangeMoneyOnHand(DataManager.Instance.moneyOnGo);
+            //change money inside of coroutine
         }
 
         StartCoroutine(MoveToSpot(isPassGo, _diceRoll));
 
-        //MovePieceToSpot((int)pos);
     }
 
     IEnumerator MoveToSpot (bool _isPassGo, int _dieRoll)
@@ -121,10 +122,10 @@ public class Player : MonoBehaviour
         if (_isPassGo) totalSteps = _dieRoll;
 
 
-        yield return new WaitForSeconds(moveDelay);    //added for the camera
+        yield return new WaitForSeconds(CameraManager.Instance.moveDelay);    //transition time for character movement & dice
         while(curStep < totalSteps)
         {
-            yield return new WaitForSeconds(moveSpeed);
+            yield return new WaitForSeconds(CameraManager.Instance.moveSpeed); //transition time for each space movement
             curStep++;
             newPos = ((int)startPos + curStep) % (int)ePos.terminator;  //gets remainder
             if (newPos == (int)ePos.ReverseMountain)
@@ -135,7 +136,7 @@ public class Player : MonoBehaviour
             }
             MovePieceToSpot(newPos);
         }
-        yield return new WaitForSeconds(cameraDelay);    //added for the camera
+        yield return new WaitForSeconds(CameraManager.Instance.camDelay);    //transition time to next camera
         SetLandingSpot();
     }
 
@@ -207,8 +208,9 @@ public class Player : MonoBehaviour
 
     public void ChangeMoneyOnHand(int _amount)
     {
-            playerMoney += _amount;
-            thisPlayerInfo.UpdateMoneyOnHand(playerMoney);
+        playerMoney += _amount;
+        thisPlayerInfo.UpdateMoneyOnHand(playerMoney);
+        
     }
 
     public bool CanPlayerAfford(int _amount)
@@ -221,24 +223,49 @@ public class Player : MonoBehaviour
         return true;
     }
 
-    public void GoToJail()
+    public void SetJailInfo()
     {
-        Debug.Log("Go to jail called");
 
         pos = ePos.ImpelDown_Visiting;
+        //Transform newTransform = Board.Instance.transformInJail;
+        //PlayerManager pm = PlayerManager.Instance;
+
+        //TODO: go to camera for jail
+        //CameraManager.Instance.SetCurrentCamera(eCameraPositions.jail);
+
+        //Vector3 newPos = new Vector3(
+        //    newTransform.position.x + pm.offsets[playerIndex].x,
+        //    newTransform.position.y,
+        //    newTransform.position.z + pm.offsets[playerIndex].y);
+
+        //playerPiece.transform.SetPositionAndRotation(newPos, transform.rotation);   //blank into the next spot
+
+        isInJail = true;    //When a player in jail's turn starts, turn on the jail menu
+        StartCoroutine(MoveToJail());
+    }
+
+    IEnumerator MoveToJail()
+    {
+        Debug.Log("coroutine called");
         Transform newTransform = Board.Instance.transformInJail;
         PlayerManager pm = PlayerManager.Instance;
 
-        //TODO: go to camera for jail
-
+        CameraManager.Instance.SetCurrentCamera(eCameraPositions.jail);
+        yield return new WaitForSeconds(CameraManager.Instance.moveDelay);
         Vector3 newPos = new Vector3(
             newTransform.position.x + pm.offsets[playerIndex].x,
             newTransform.position.y,
             newTransform.position.z + pm.offsets[playerIndex].y);
 
+        //TODO: animation call here
         playerPiece.transform.SetPositionAndRotation(newPos, transform.rotation);   //blank into the next spot
+        
+        yield return new WaitForSeconds(CameraManager.Instance.camDelay);
+        PlayerManager.Instance.AdvanceCurPlayer();
 
-        isInJail = true;    //When a player in jail's turn starts, turn on the jail menu
-
+        //switch camera to jail view
+        //wait for buildup
+        //play character animation
+        //wait for release
     }
 }

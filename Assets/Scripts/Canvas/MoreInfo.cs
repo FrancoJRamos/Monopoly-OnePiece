@@ -25,7 +25,7 @@ public class MoreInfo : MonoBehaviour
             ToggleMortgage(_ownership.isMortgaged);
 
             PlayerManager pm = PlayerManager.Instance;
-            if (pm.WhoOwnsSpot(_ownership.so_Spot) == pm.players[pm.curPlayer])
+            if (pm.WhoOwnsSpot(_ownership.so_Spot) == pm.players[pm.curPlayerIndex])
             {
                 foreach (GameObject g in buttonsPropertyCurPlayer)
                 {

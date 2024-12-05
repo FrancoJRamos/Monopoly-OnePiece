@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public class DiceManager : MonoBehaviour
@@ -11,6 +12,7 @@ public class DiceManager : MonoBehaviour
     [SerializeField] bool areDiceLoaded;
     [SerializeField] int loadedDie1;
     [SerializeField] int loadedDie2;
+    [SerializeField] float diceTiming = 0.5f;
     private void Awake()
     {
         Instance = this;
@@ -41,10 +43,17 @@ public class DiceManager : MonoBehaviour
         }
         Debug.Log("Die results are: "+die1+" , "+die2);
         CanvasManager.Instance.hud.SetRollButton(isDoubles);
-        CanvasManager.Instance.ShowWidgetDice(die1, die2 );
+        //CanvasManager.Instance.ShowWidgetDice(die1, die2 );
+        StartCoroutine(RollDice(die1 , die2));
         return die1 + die2;
     }
 
+    IEnumerator RollDice(int _die1, int _die2)
+    {
+        AudioManager.Instance.PlayEffect(eEffect.dice);
+        yield return new WaitForSeconds(diceTiming);
+        CanvasManager.Instance.ShowWidgetDice(_die1, _die2);
+    }
     public void ResetDice()
     {
         isDoubles=false;

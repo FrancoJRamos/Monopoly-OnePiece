@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 
+
 public class PlayerManager : MonoBehaviour
 {
     public static PlayerManager Instance;
@@ -10,7 +11,7 @@ public class PlayerManager : MonoBehaviour
 
     public bool arePlayersCreated = false;
 
-    public int curPlayer;
+    public int curPlayerIndex;
 
     public Vector2[] offsets = new Vector2[] { new Vector2 (-0.013f, 0.013f), new Vector2 (-0.013f, -0.013f),
                                                 new Vector2 (0.013f, 0.013f), new Vector2 (0.013f, -0.013f)};
@@ -40,35 +41,53 @@ public class PlayerManager : MonoBehaviour
 
     public void AdvanceCurPlayer()
     {
-        curPlayer++;
+        Debug.Log("<color=yellow> call advance players</color>");
 
-        if (curPlayer >= maxPlayers)   // for each, if not none, step into that player
+        curPlayerIndex++;
+
+        if (curPlayerIndex >= maxPlayers)   // for each, if not none, step into that player
         {
-            curPlayer = 0;
+            curPlayerIndex = 0;
         }
-        if (players[curPlayer].so_PlayerType.playerType == ePlayerType.none)
+        if (players[curPlayerIndex].so_PlayerType.playerType == ePlayerType.none)   //if the player referenced is a none type, look for next player
         {
             AdvanceCurPlayer();
         }
-        ChangeCurPlayerUI();
-        DiceManager.Instance.ResetDice();
+        else
+        {
+            Debug.Log("player type verified");
+            ChangeCurPlayerUI();
+            DiceManager.Instance.ResetDice();
+        }
+
+        //ChangeCurPlayerUI();
+        //DiceManager.Instance.ResetDice();
         //CameraManager.Instance.SetCurrentCamera(eCameraPositions.main);
     }
 
     public void ChangeCurPlayerUI()
     {
+        //Debug.Log("<color=yellow> call change player UI</color>");
+
+        Player curPlayer = players[curPlayerIndex];
         for (int i = 0; i < maxPlayers; i++)
         {
             if (players[i].so_PlayerType.playerType != ePlayerType.none) players[i].ChangeCurrent(false);
         }
-        players[curPlayer].ChangeCurrent(true);
+        curPlayer.ChangeCurrent(true);
+        CanvasManager.Instance.hud.bottomPanel.SetActive(true);
 
-        if (players[curPlayer].isInJail)
+        if (curPlayer.isInJail)
         {
-            //hide bottom bar
-            //bring up jail widget
-
-            Debug.Log("<color=orange> Player in Jail</color>");
+            CanvasManager.Instance.hud.ActivateTurnButtons(false);
+            CanvasManager.Instance.ShowJailWidget(curPlayer);
+            CameraManager.Instance.SetCurrentCamera(eCameraPositions.jail);
+        }
+        else
+        {
+            CanvasManager.Instance.hud.ActivateTurnButtons(true);
+            CanvasManager.Instance.hud.SetRollButton(true);
+            CameraManager.Instance.SetCurrentCamera(eCameraPositions.main);
         }
     }
 
@@ -134,9 +153,9 @@ public class PlayerManager : MonoBehaviour
         {
             if (players[i].so_PlayerType.playerType != ePlayerType.none)
             {
-                curPlayer = players[i].playerIndex;
+                curPlayerIndex = players[i].playerIndex;
 
-                Debug.Log("Player index starting @ "+curPlayer);
+                Debug.Log("Player index starting @ "+curPlayerIndex);
 
                 ChangeCurPlayerUI();
                 return;
@@ -160,6 +179,7 @@ public class PlayerManager : MonoBehaviour
                 players[i].pos = Board.Instance.spots[0].so_Spot.pos;
                 players[i].CreatePropertyManager();
                 players[i].playerMoney = DataManager.Instance.startingMoney;
+                players[i].turnsInJail = 0;
             }
         }
     }
@@ -189,7 +209,7 @@ public class PlayerManager : MonoBehaviour
     public void PayRent(Player _owner, int _money)
     {
         _owner.ChangeMoneyOnHand(_money);
-        players[curPlayer].ChangeMoneyOnHand(-1 * _money);
+        players[curPlayerIndex].ChangeMoneyOnHand(-1 * _money);
     }
 
 }

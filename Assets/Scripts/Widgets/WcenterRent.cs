@@ -13,7 +13,7 @@ public class WcenterRent : Wcenter
     public void OnPayPressed()
     {
         PlayerManager pm = PlayerManager.Instance;
-        if (pm.players[pm.curPlayer].CanPlayerAfford(so_spot.propertyRents[0]))
+        if (pm.players[pm.curPlayerIndex].CanPlayerAfford(so_spot.propertyRents[0]))
         {
             string message = "Are you sure you wish to pay " +
             so_spot.spotName + " for $" + so_spot.propertyRents[0] + "?";

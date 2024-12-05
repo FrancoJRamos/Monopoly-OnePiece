@@ -37,26 +37,26 @@ public class WcenterEvent : Wcenter
 
     public void OnConfirmClicked()
     {
-        Debug.Log("position found: " + so_spot.pos);
-
         if (so_spot.pos != ePos.MaryGeoise)
         {
             AudioManager.Instance.PlayEffect(eEffect.confirm);
+            DestroySelf();
         }
         else
         {
-            Debug.Log("Confirm exception found");
             GoToJailConfirmed();
+            Destroy(this.gameObject); 
+            //destory widget, keep bottom panel in hud hidden during event
         }
 
         //AudioManager.Instance.PlayEffect(eEffect.confirm);
-        DestroySelf();
+        //DestroySelf();
     }
 
     public void GoToJailConfirmed()
     {
         //TODO: send player to jail and end turn
-        player.GoToJail();
+        player.SetJailInfo();
         //PlayerManager.Instance.AdvanceCurPlayer();
     }
 }

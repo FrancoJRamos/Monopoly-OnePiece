@@ -4,8 +4,6 @@ public static class FindSoSpotColor
 {
     public static Color GetHeaderBGColor(soSpot _soSpot)
     {
-        //TODO: write switch statment to assign a color to the heder image
-        //      this lets me remove the color variable from the soSPot
         Color newColor = Color.white;
         switch (_soSpot.propertyGroup)
         {
@@ -46,14 +44,17 @@ public static class FindSoSpotColor
                 newColor = new Color(LerpColor2Float(212), LerpColor2Float(49), LerpColor2Float(31), 1);
                 break;
         }
-
+        //Color for Jail
+        if(_soSpot.pos == ePos.ImpelDown_Visiting)
+        {
+            newColor = new Color(LerpColor2Float(134), LerpColor2Float(25), LerpColor2Float(92));
+        }
         return newColor;
     }
 
     public static Color GetHeaderTextColor(soSpot _soSpot)
     {
-        //TODO: write switch statment to assign a color to the heder image
-        //      this lets me remove the color variable from the soSPot
+
         Color newColor = Color.white;
         switch (_soSpot.propertyGroup)
         {
@@ -94,7 +95,10 @@ public static class FindSoSpotColor
                 newColor = Color.white;
                 break;
         }
-
+        if (_soSpot.pos == ePos.ImpelDown_Visiting)
+        {
+            newColor = Color.white;
+        }
         return newColor;
     }
 

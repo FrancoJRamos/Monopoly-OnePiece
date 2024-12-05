@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public enum eCameraPositions { main, center, overhead}
+public enum eCameraPositions { main, center, overhead, jail}
 
 public class CameraManager : MonoBehaviour
 {
@@ -10,7 +10,7 @@ public class CameraManager : MonoBehaviour
     [SerializeField] eCameraPositions curPosition;
     [SerializeField] Transform target;   //Piece that is moving
     [SerializeField] Transform cameraTransform;  //The camera in the scene
-
+    public float moveSpeed, camDelay, moveDelay;
 
     private void Awake()
     {
@@ -28,7 +28,7 @@ public class CameraManager : MonoBehaviour
         if(curPosition == eCameraPositions.overhead)
         {
             //exceptions for overhead, attach to player
-            Player player = PlayerManager.Instance.players[PlayerManager.Instance.curPlayer];
+            Player player = PlayerManager.Instance.players[PlayerManager.Instance.curPlayerIndex];
             Transform spot = Board.Instance.spots[(int)player.pos].transform;
 
             Transform newCamTransform = camPositions[(int)eCameraPositions.overhead];

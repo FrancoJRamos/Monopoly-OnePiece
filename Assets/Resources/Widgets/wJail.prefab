@@ -393,9 +393,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: WcenterBribe, Assembly-CSharp
-        m_MethodName: OnPay750
+      - m_Target: {fileID: 1870337218972567373}
+        m_TargetAssemblyTypeName: Wjail, Assembly-CSharp
+        m_MethodName: OnFightTheWardenClicked
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -728,9 +728,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: Wcenter, Assembly-CSharp
-        m_MethodName: OnManageClicked
+      - m_Target: {fileID: 1870337218972567373}
+        m_TargetAssemblyTypeName: Wjail, Assembly-CSharp
+        m_MethodName: OnPayClicked
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -997,9 +997,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: WcenterBribe, Assembly-CSharp
-        m_MethodName: OnPay2000Pressed
+      - m_Target: {fileID: 1870337218972567373}
+        m_TargetAssemblyTypeName: Wjail, Assembly-CSharp
+        m_MethodName: OnUseJailCardClicked
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1095,6 +1095,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3770340148594239623}
   - component: {fileID: 1792079190764659200}
+  - component: {fileID: 1870337218972567373}
   m_Layer: 5
   m_Name: wJail
   m_TagString: Untagged
@@ -1150,6 +1151,22 @@ MonoBehaviour:
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
   m_ReverseArrangement: 0
+--- !u!114 &1870337218972567373
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4392821240227162694}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89274b15e80da7147b9924dff5ab03bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  messageImage: {fileID: 0}
+  messageText: {fileID: 3400378231906287860}
+  headerImage: {fileID: 6282363903132313263}
+  headerText: {fileID: 1164321841697436667}
 --- !u!1 &4645826331305674106
 GameObject:
   m_ObjectHideFlags: 0
@@ -1482,9 +1499,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: Wcenter, Assembly-CSharp
-        m_MethodName: OnTradeClicked
+      - m_Target: {fileID: 1870337218972567373}
+        m_TargetAssemblyTypeName: Wjail, Assembly-CSharp
+        m_MethodName: OnTryForDoublesClicked
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
