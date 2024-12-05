@@ -852,6 +852,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hud: {fileID: 0}
+  manage: {fileID: 0}
 --- !u!114 &2115930129
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -933,7 +934,8 @@ MonoBehaviour:
   currentDice: 3
   currentDifficulty: 2
   inGameMusicIndex: 0
-  startingMoney: 1500
+  startingMoney: 15000
+  moneyOnGo: 2000
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

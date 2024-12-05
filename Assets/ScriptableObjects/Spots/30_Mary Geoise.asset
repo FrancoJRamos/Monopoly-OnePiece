@@ -10,11 +10,11 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c185fa1615335e24794d3742ba87f3b5, type: 3}
-  m_Name: 30_Mary Geouise
+  m_Name: 30_Mary Geoise
   m_EditorClassIdentifier: 
   pos: 30
   posType: 5
-  spotName: Mary Geouise
+  spotName: Mary Geoise
   propertyGroup: 0
   propertyCost: 0
   propertyRents: 000000000000000000000000000000000000000000000000

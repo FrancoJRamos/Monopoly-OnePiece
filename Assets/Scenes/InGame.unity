@@ -195,16 +195,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   isDoubles: 0
   doublesCount: 0
-  areDiceLoaded: 0
-  loadedDie1: 0
+  areDiceLoaded: 1
+  loadedDie1: 30
   loadedDie2: 0
-  diceSprites:
-  - {fileID: 237215712, guid: 406748fe7c8e7114da407cd6198df597, type: 3}
-  - {fileID: -55637286, guid: 406748fe7c8e7114da407cd6198df597, type: 3}
-  - {fileID: 1477055408, guid: 406748fe7c8e7114da407cd6198df597, type: 3}
-  - {fileID: 691357764, guid: 406748fe7c8e7114da407cd6198df597, type: 3}
-  - {fileID: -62794150, guid: 406748fe7c8e7114da407cd6198df597, type: 3}
-  - {fileID: -603061963, guid: 406748fe7c8e7114da407cd6198df597, type: 3}
 --- !u!4 &81439522
 Transform:
   m_ObjectHideFlags: 0
@@ -372,6 +365,7 @@ MonoBehaviour:
   moveSpeed: 0.15
   moveDelay: 1.5
   cameraDelay: 0.75
+  isInJail: 0
 --- !u!4 &176495280
 Transform:
   m_ObjectHideFlags: 0
@@ -1781,6 +1775,7 @@ MonoBehaviour:
   moveSpeed: 0.15
   moveDelay: 1.5
   cameraDelay: 0.75
+  isInJail: 0
 --- !u!4 &963292325
 Transform:
   m_ObjectHideFlags: 0
@@ -3366,6 +3361,7 @@ MonoBehaviour:
   moveSpeed: 0.15
   moveDelay: 1.5
   cameraDelay: 0.75
+  isInJail: 0
 --- !u!4 &1863517338
 Transform:
   m_ObjectHideFlags: 0
@@ -3631,6 +3627,7 @@ MonoBehaviour:
   moveSpeed: 0.15
   moveDelay: 1.5
   cameraDelay: 0.75
+  isInJail: 0
 --- !u!4 &1984398318
 Transform:
   m_ObjectHideFlags: 0

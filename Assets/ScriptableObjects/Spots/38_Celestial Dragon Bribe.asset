@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pos: 38
   posType: 1
-  propertyGroup: 0
-  messageColor: {r: 1, g: 1, b: 1, a: 1}
   spotName: Celestial Dragon Bribe
+  propertyGroup: 0
   propertyCost: 0
-  housesBuilt: 0
   propertyRents: 000000000000000000000000000000000000000000000000
-  propertyArtActive: {fileID: 0}
+  propertyArtActive: {fileID: 1245064704, guid: 8017d4bbcb7c37245a811a04137ead4b, type: 3}
+  propertyArtMortgaged: {fileID: 0}
+  propertyIcon: {fileID: 0}

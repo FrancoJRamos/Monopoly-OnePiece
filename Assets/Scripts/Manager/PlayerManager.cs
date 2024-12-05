@@ -62,6 +62,14 @@ public class PlayerManager : MonoBehaviour
             if (players[i].so_PlayerType.playerType != ePlayerType.none) players[i].ChangeCurrent(false);
         }
         players[curPlayer].ChangeCurrent(true);
+
+        if (players[curPlayer].isInJail)
+        {
+            //hide bottom bar
+            //bring up jail widget
+
+            Debug.Log("<color=orange> Player in Jail</color>");
+        }
     }
 
     public void CreatePlayers()

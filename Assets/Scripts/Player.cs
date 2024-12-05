@@ -42,6 +42,7 @@ public class Player : MonoBehaviour
     [SerializeField] private float moveDelay = 1.5f;
     [SerializeField] private float cameraDelay = 1.5f;
     private ePos startPos;
+    public bool isInJail;
 
 
     public void CreatePropertyManager()
@@ -144,20 +145,24 @@ public class Player : MonoBehaviour
         GameManager gm = GameManager.Instance;
         PlayerManager pm = PlayerManager.Instance;
         Transform transform = Board.Instance.spots[_pos].gameObject.transform;
-
-         Vector3 newPos = new Vector3(
+        Vector3 newPos;
+        if (_pos != (int)ePos.ImpelDown_Visiting)
+        {
+            newPos = new Vector3(
             transform.position.x + pm.offsets[playerIndex].x,
             transform.position.y,
-            transform.position.z + pm.offsets[playerIndex].y); 
+            transform.position.z + pm.offsets[playerIndex].y);
+        }
+        else
+        {
+            newPos = Board.Instance.transformJailVisiting[playerIndex].position;
+        }
         playerPiece.transform.SetPositionAndRotation(newPos, transform.rotation);   //blank into the next spot
-        //playerPiece.transform.Translate(playerPiece.transform.right * pm.offsets[playerIndex].y, Space.World);
         
     }
 
     public void SetLandingSpot()
     {
-        
-
         CameraManager.Instance.SetCurrentCamera(eCameraPositions.overhead, this.playerPiece.transform);
 
         soSpot so_Spot = Board.Instance.spots[(int)pos].so_Spot;
@@ -181,7 +186,7 @@ public class Player : MonoBehaviour
                 case ePosType.free:
                 case ePosType.toJail:
                     CanvasManager.Instance.ShowWidgetSpotEvent(so_Spot);
-                    //TODO: go to jail
+                    //TODO: go to jail from the widget
                     break;
                 default:
                     Debug.Log("case not handled for: " + so_Spot.posType);
@@ -192,6 +197,7 @@ public class Player : MonoBehaviour
         else if (owner == this) //owned by player
         {
             Debug.Log("Owned by current player");
+            CanvasManager.Instance.hud.bottomPanel.SetActive(true);
         }
         else    //owned by another player, pay rent
         {
@@ -213,5 +219,26 @@ public class Player : MonoBehaviour
         }
 
         return true;
+    }
+
+    public void GoToJail()
+    {
+        Debug.Log("Go to jail called");
+
+        pos = ePos.ImpelDown_Visiting;
+        Transform newTransform = Board.Instance.transformInJail;
+        PlayerManager pm = PlayerManager.Instance;
+
+        //TODO: go to camera for jail
+
+        Vector3 newPos = new Vector3(
+            newTransform.position.x + pm.offsets[playerIndex].x,
+            newTransform.position.y,
+            newTransform.position.z + pm.offsets[playerIndex].y);
+
+        playerPiece.transform.SetPositionAndRotation(newPos, transform.rotation);   //blank into the next spot
+
+        isInJail = true;    //When a player in jail's turn starts, turn on the jail menu
+
     }
 }
