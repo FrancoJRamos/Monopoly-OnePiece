@@ -4,6 +4,7 @@ public class GameManager : MonoBehaviour
 {
     public static GameManager Instance;
     public soReference so_ref;
+    [HideInInspector] public bool hasGameStarted;
 
     private void Awake()
     {

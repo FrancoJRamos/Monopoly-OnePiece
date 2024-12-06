@@ -866,6 +866,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   so_ref: {fileID: 11400000, guid: 56f547bda745be14faafbadd708ffac8, type: 2}
+  hasGameStarted: 0
 --- !u!4 &2115930130
 Transform:
   m_ObjectHideFlags: 0
@@ -900,7 +901,7 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   arePlayersCreated: 0
-  curPlayer: 0
+  curPlayerIndex: 0
   offsets:
   - {x: -0.013, y: 0.013}
   - {x: -0.013, y: -0.013}
@@ -935,7 +936,13 @@ MonoBehaviour:
   currentDifficulty: 2
   inGameMusicIndex: 0
   startingMoney: 15000
-  moneyOnGo: 2000
+  goMoney: 2000
+  bailMoney: 500
+  jailTurns: 3
+  startingMoneyHR: 1
+  goMoneyHR: 1
+  bailMoneyHR: 1
+  jailTurnsHR: 1
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

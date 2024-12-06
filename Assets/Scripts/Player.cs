@@ -93,23 +93,29 @@ public class Player : MonoBehaviour
 
         CameraManager.Instance.SetCurrentCamera(eCameraPositions.center, playerPiece.transform);
 
-        if (_diceRoll != 0) pos += _diceRoll;
+        if (_diceRoll != 0) 
+        {
+            pos += _diceRoll;
+
+            if (pos >= ePos.terminator)     //change money inside of coroutine
+            {
+                isPassGo = true;
+                pos -= ePos.terminator;
+
+            }
+            StartCoroutine(MoveToSpot(isPassGo, _diceRoll));
+        } 
         //0 defined as the value that sends to jail inside DiceManager
         else
         {
             //TODO: go to jail
             Debug.Log("<color=orange>too many doubles</color>");
             Debug.Log("<color=orange>GO TO JAIL >:(</color>");
+
+            SetJailInfo();
         }
 
-        if (pos >= ePos.terminator)
-        {
-            isPassGo = true;
-            pos -= ePos.terminator;
-            //change money inside of coroutine
-        }
-
-        StartCoroutine(MoveToSpot(isPassGo, _diceRoll));
+        
 
     }
 
@@ -130,7 +136,7 @@ public class Player : MonoBehaviour
             newPos = ((int)startPos + curStep) % (int)ePos.terminator;  //gets remainder
             if (newPos == (int)ePos.ReverseMountain)
             {
-                ChangeMoneyOnHand(DataManager.Instance.moneyOnGo);
+                ChangeMoneyOnHand(DataManager.Instance.goMoney);
                 AudioManager.Instance.PlayEffect(eEffect.reverseMountain);
                 
             }
@@ -170,8 +176,6 @@ public class Player : MonoBehaviour
         Player owner = PlayerManager.Instance.WhoOwnsSpot(so_Spot);
         if (owner == null)  //not owned by player, show purchase
         {
-            //TODO: handle event based on what spot is passed in
-            //TODO: call message prompt for the spot you are on.
             switch (so_Spot.posType)
             {
                 case ePosType.property:
@@ -187,7 +191,6 @@ public class Player : MonoBehaviour
                 case ePosType.free:
                 case ePosType.toJail:
                     CanvasManager.Instance.ShowWidgetSpotEvent(so_Spot);
-                    //TODO: go to jail from the widget
                     break;
                 default:
                     Debug.Log("case not handled for: " + so_Spot.posType);
@@ -197,7 +200,7 @@ public class Player : MonoBehaviour
         }
         else if (owner == this) //owned by player
         {
-            Debug.Log("Owned by current player");
+            //Debug.Log("Owned by current player");
             CanvasManager.Instance.hud.bottomPanel.SetActive(true);
         }
         else    //owned by another player, pay rent
@@ -227,21 +230,14 @@ public class Player : MonoBehaviour
     {
 
         pos = ePos.ImpelDown_Visiting;
-        //Transform newTransform = Board.Instance.transformInJail;
-        //PlayerManager pm = PlayerManager.Instance;
-
-        //TODO: go to camera for jail
-        //CameraManager.Instance.SetCurrentCamera(eCameraPositions.jail);
-
-        //Vector3 newPos = new Vector3(
-        //    newTransform.position.x + pm.offsets[playerIndex].x,
-        //    newTransform.position.y,
-        //    newTransform.position.z + pm.offsets[playerIndex].y);
-
-        //playerPiece.transform.SetPositionAndRotation(newPos, transform.rotation);   //blank into the next spot
-
+        turnsInJail = 0;
         isInJail = true;    //When a player in jail's turn starts, turn on the jail menu
         StartCoroutine(MoveToJail());
+    }
+    public void ResetJailInfo()
+    {
+        turnsInJail = 0;
+        isInJail = false;
     }
 
     IEnumerator MoveToJail()
@@ -252,6 +248,7 @@ public class Player : MonoBehaviour
 
         CameraManager.Instance.SetCurrentCamera(eCameraPositions.jail);
         yield return new WaitForSeconds(CameraManager.Instance.moveDelay);
+        Debug.Log("Delta Time: ");
         Vector3 newPos = new Vector3(
             newTransform.position.x + pm.offsets[playerIndex].x,
             newTransform.position.y,

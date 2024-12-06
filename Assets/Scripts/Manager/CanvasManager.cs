@@ -125,4 +125,9 @@ public class CanvasManager : MonoBehaviour
         Wjail scr =  Instantiate(Resources.Load("Widgets/" + "wJail") as GameObject, hud.panelCenter).GetComponent<Wjail>();
         scr.InitWidget(Board.Instance.spots[(int)ePos.ImpelDown_Visiting].so_Spot);
     }
+
+    public void ShowHouseRulesCanvas()
+    {
+        Instantiate(Resources.Load("Canvas/" + "canvas_HouseRules") as GameObject);
+    }
 }

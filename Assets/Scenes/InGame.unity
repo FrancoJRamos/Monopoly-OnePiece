@@ -196,8 +196,9 @@ MonoBehaviour:
   isDoubles: 0
   doublesCount: 0
   areDiceLoaded: 1
-  loadedDie1: 30
-  loadedDie2: 0
+  loadedDie1: 2
+  loadedDie2: 2
+  diceTiming: 1
 --- !u!4 &81439522
 Transform:
   m_ObjectHideFlags: 0
@@ -3526,6 +3527,7 @@ MonoBehaviour:
   inGameMusicIndex: 7
   startingMoney: 15000
   moneyOnGo: 2000
+  jailBail: 500
 --- !u!114 &1941408426
 MonoBehaviour:
   m_ObjectHideFlags: 0

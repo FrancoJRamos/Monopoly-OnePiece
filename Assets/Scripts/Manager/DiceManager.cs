@@ -38,12 +38,12 @@ public class DiceManager : MonoBehaviour
             if (doublesCount >= 3)
             {
                 isDoubles = false;
+                StartCoroutine(RollDice(die1, die2));
                 return 0;
             }
         }
         Debug.Log("Die results are: "+die1+" , "+die2);
         CanvasManager.Instance.hud.SetRollButton(isDoubles);
-        //CanvasManager.Instance.ShowWidgetDice(die1, die2 );
         StartCoroutine(RollDice(die1 , die2));
         return die1 + die2;
     }

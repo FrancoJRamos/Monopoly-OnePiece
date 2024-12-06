@@ -38,6 +38,7 @@ public class SceneLoader : MonoBehaviour
                 if (AudioManager.Instance != null)
                 {
                     AudioManager.Instance.BGM.Stop();
+                    
                 }
                 break;
             case eScene.frontEnd:
@@ -47,6 +48,10 @@ public class SceneLoader : MonoBehaviour
                 {
                     PlayerManager.Instance.CreatePlayers();             //create your players
                 }
+                //if (!GameManager.Instance.hasGameStarted)
+                //{
+                //    DataManager.Instance.ResetHouseRules();
+                //}
                 break;
             case eScene.inGame:
                 AudioManager.Instance.LoadInGameTrack();    //Set Correct Sound Source for ingame music

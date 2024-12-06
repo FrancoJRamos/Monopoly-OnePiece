@@ -84,4 +84,10 @@ public class Setup : MonoBehaviour
         dropdownDifficulty.value = DataManager.Instance.currentDifficulty;
         OnDifficultyChanged(DataManager.Instance.currentDifficulty);
     }
+
+    public void OnHouseRulesClicked()
+    {
+        AudioManager.Instance.PlayEffect(eEffect.confirm);
+        CanvasManager.Instance.ShowHouseRulesCanvas();
+    }
 }

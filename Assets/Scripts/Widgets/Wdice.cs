@@ -4,6 +4,7 @@ public class Wdice : MonoBehaviour
 {
     [SerializeField]private Image imageDie1, imageDie2;
     [SerializeField] Sprite[] dieSprites;
+
     public void InitWidget(int _die1, int _die2)
     {
         GetImage(_die1, imageDie1);

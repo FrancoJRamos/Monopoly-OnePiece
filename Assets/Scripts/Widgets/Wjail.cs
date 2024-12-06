@@ -11,8 +11,9 @@ public class Wjail : Wcenter
     {
         base.InitWidget(_soSpot);
 
-        messageText.text = "Turn [" +player.turnsInJail+ "] in Jail".ToUpper();
         player.turnsInJail++;
+        messageText.text = "Turn [" +player.turnsInJail+ "] in Jail".ToUpper();
+        
     }
 
     public void OnPayClicked()
@@ -21,17 +22,31 @@ public class Wjail : Wcenter
         //activate turn buttons from hud
         Debug.Log("player is "+player.playerName);
 
-        if (player.CanPlayerAfford(-5000))
+        if (player.CanPlayerAfford(-1 * DataManager.Instance.bailMoney))
         {
-            player.ChangeMoneyOnHand(-5000);
-            AudioManager.Instance.PlayEffect(eEffect.spendMoney);
-            CanvasManager.Instance.hud.ActivateTurnButtons(true);
-            DiceManager.Instance.isDoubles = true;  //exceptance to get the roll button back from the hud
-            player.isInJail = false;
-            DestroySelf();
+            //player.ChangeMoneyOnHand(-5000);
+            //AudioManager.Instance.PlayEffect(eEffect.spendMoney);
+            //CanvasManager.Instance.hud.ActivateTurnButtons(true);
+            //DiceManager.Instance.isDoubles = true;  //exceptance to get the roll button back from the hud
+            //player.isInJail = false;
+            //DestroySelf();
+            Popup popup = new Popup(this.gameObject, nameof(OnPayConfirmed),
+                "Pay Bail?","Do you want to pay "+ DataManager.Instance.bailMoney+"?",
+                "Yes", "No");
+            AudioManager.Instance.PlayEffect(eEffect.confirm);
+            CanvasManager.ShowCanvasMessage(popup);
         }
         else AudioManager.Instance.PlayEffect(eEffect.noGo);
         
+    }
+    public void OnPayConfirmed()
+    {
+        player.ChangeMoneyOnHand(-1 * DataManager.Instance.bailMoney);
+        AudioManager.Instance.PlayEffect(eEffect.spendMoney);
+        CanvasManager.Instance.hud.ActivateTurnButtons(true);
+        DiceManager.Instance.isDoubles = true;  //exceptance to get the roll button back from the hud
+        player.isInJail = false;
+        DestroySelf();
     }
 
     public void OnTryForDoublesClicked()
@@ -57,21 +72,21 @@ public class Wjail : Wcenter
         int dieRoll = DiceManager.Instance.GetDieResult();
         yield return new WaitForSeconds(CameraManager.Instance.moveDelay);
         
-        if (DiceManager.Instance.isDoubles)
+        if (DiceManager.Instance.isDoubles || player.turnsInJail >= 3)
         {
             CanvasManager.Instance.hud.bottomPanel.gameObject.SetActive(false);
             player.MovePlayer(dieRoll);
             CanvasManager.Instance.hud.ActivateTurnButtons(true);
             DiceManager.Instance.isDoubles=false;
-            player.isInJail = false;
+            player.ResetJailInfo();
             Destroy(this.gameObject);
         }
         else
         {
-            //TODO: exception when players # of turns in jail is @ 3
             AudioManager.Instance.PlayEffect(eEffect.noGo);
             PlayerManager.Instance.AdvanceCurPlayer();
             Destroy(this.gameObject);
+
         }
     }
 
