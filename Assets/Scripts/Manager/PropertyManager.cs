@@ -32,5 +32,8 @@ public class PropertyManager : MonoBehaviour
         listPropertiesOwned.Add(new PropertyOwnership(_soSpot, false, 0));  //currently doesn't support trading by always passing 0
     }
 
-    
+    public void ClearPropertyList()
+    {
+        listPropertiesOwned = new List<PropertyOwnership>();
+    }
 }

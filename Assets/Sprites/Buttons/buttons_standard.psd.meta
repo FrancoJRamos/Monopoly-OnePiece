@@ -685,7 +685,7 @@ TextureImporter:
         width: 170
         height: 170
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -693,6 +693,27 @@ TextureImporter:
       bones: []
       spriteID: 1b37474140e9f0d4c9869537176eae93
       internalID: -850474988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: button_concede
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 0
+        width: 170
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 818ff7707d6f66c45827cd00cb03157a
+      internalID: 1383522642
       vertices: []
       indices: 
       edges: []
@@ -722,6 +743,7 @@ TextureImporter:
       Buttons_IG_Manage: -1033251975
       Buttons_IG_Pause: 2077989142
       Buttons_IG_Trade: -631845842
+      button_concede: 1383522642
       buttons_IG_Roll: -922798000
       buttons_card: -850474988
       buttons_money: 1185802331

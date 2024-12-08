@@ -41,7 +41,8 @@ public class WcenterGetCard : Wcenter
                     break;
             }
         }
-       
+
+        PlayerManager.Instance.VerifyMoneyBalance();
         DestroySelf();
     }
 

@@ -34,70 +34,50 @@ public class WcenterBribe : Wcenter
         //update to have correct information
 
         bribeValue = Mathf.RoundToInt(player.playerMoney * 0.1f);
-        if (player.CanPlayerAfford(bribeValue))
-        {
-            string message = "Are you sure you wish to pay $ " + bribeValue + "?";
+        string message = "Are you sure you wish to pay $ " + bribeValue + "?";
 
-            //Debug.Log("<color=orange>buy info is passing</color>");
+        //Debug.Log("<color=orange>buy info is passing</color>");
 
-            //TODO: find a way to pass a value into onPay confrimed from nameof
-            Popup mInfo = new Popup(this.gameObject, nameof(OnPayConfirmed),
-                "PAY BRIBE?", message, "Yes", "No");
-            AudioManager.Instance.PlayEffect(eEffect.confirm);
-            CanvasManager.ShowCanvasMessage(mInfo);
-        }
-        else
-        {
-            AudioManager.Instance.PlayEffect(eEffect.noGo);
-        }
+        Popup mInfo = new Popup(this.gameObject, nameof(OnPayConfirmed),
+            "PAY BRIBE?", message, "Yes", "No");
+        AudioManager.Instance.PlayEffect(eEffect.confirm);
+        CanvasManager.ShowCanvasMessage(mInfo);
     }
 
     public void OnPay2000Pressed()
     {
         bribeValue = 2000;
-        if (player.CanPlayerAfford(bribeValue))
-        {
-            string message = "Are you sure you wish to pay $ " +bribeValue +"?";
+        string message = "Are you sure you wish to pay $ " + bribeValue + "?";
 
-            //Debug.Log("<color=orange>buy info is passing</color>");
+        //Debug.Log("<color=orange>buy info is passing</color>");
 
-            //TODO: find a way to pass a value into onPay confrimed from nameof
-            Popup mInfo = new Popup(this.gameObject, nameof(OnPayConfirmed),
-                "PAY BRIBE?", message, "Yes", "No");
-            AudioManager.Instance.PlayEffect(eEffect.confirm);
-            CanvasManager.ShowCanvasMessage(mInfo);
-        }
-        else
-        {
-            AudioManager.Instance.PlayEffect(eEffect.noGo);
-        }
+        //TODO: find a way to pass a value into onPay confrimed from nameof
+        Popup mInfo = new Popup(this.gameObject, nameof(OnPayConfirmed),
+            "PAY BRIBE?", message, "Yes", "No");
+        AudioManager.Instance.PlayEffect(eEffect.confirm);
+        CanvasManager.ShowCanvasMessage(mInfo);
+        
     }
 
     public void OnPay750()
     {
         bribeValue = 750;
-        if (player.CanPlayerAfford(bribeValue))
-        {
-            string message = "Are you sure you wish to pay $ " + bribeValue + "?";
+        string message = "Are you sure you wish to pay $ " + bribeValue + "?";
 
-            //Debug.Log("<color=orange>buy info is passing</color>");
+        //Debug.Log("<color=orange>buy info is passing</color>");
 
-            //TODO: find a way to pass a value into onPay confrimed from nameof
-            Popup mInfo = new Popup(this.gameObject, nameof(OnPayConfirmed),
-                "PAY TRIBUTE?", message, "Yes", "No");
-            AudioManager.Instance.PlayEffect(eEffect.confirm);
-            CanvasManager.ShowCanvasMessage(mInfo);
-        }
-        else
-        {
-            AudioManager.Instance.PlayEffect(eEffect.noGo);
-        }
+        //TODO: find a way to pass a value into onPay confrimed from nameof
+        Popup mInfo = new Popup(this.gameObject, nameof(OnPayConfirmed),
+            "PAY TRIBUTE?", message, "Yes", "No");
+        AudioManager.Instance.PlayEffect(eEffect.confirm);
+        CanvasManager.ShowCanvasMessage(mInfo);
     }
 
     public void OnPayConfirmed()
     {
         player.ChangeMoneyOnHand(-1 * bribeValue);
         AudioManager.Instance.PlayEffect(eEffect.spendMoney);
+        PlayerManager.Instance.VerifyMoneyBalance();
         DestroySelf();
     }
 }

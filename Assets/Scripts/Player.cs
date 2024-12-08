@@ -22,7 +22,7 @@ public class Player : MonoBehaviour
     public soPlayerPiece so_PlayerPiece;
     public Color playerColor;
     
-    private wPlayerInfo thisPlayerInfo; // use as shortcut to update HUD from Player script when in InGame Scene?
+    public wPlayerInfo thisPlayerInfo; // use as shortcut to update HUD from Player script when in InGame Scene?
     [HideInInspector] public bool isPlayerBountyActive = false;
 
      public int playerMoney;
@@ -43,6 +43,7 @@ public class Player : MonoBehaviour
     private ePos startPos;
     public bool isInJail;
     public int turnsInJail;
+    public bool isInPlay;
 
 
     public void CreatePropertyManager()

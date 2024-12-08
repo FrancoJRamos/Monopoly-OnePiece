@@ -40,4 +40,9 @@ public class CardManager : MonoBehaviour
         }
         
     }
+
+    public void ClearCardList()
+    {
+        listCardsOwned = new List<CardOwnership>();
+    }
 }

@@ -63,6 +63,11 @@ public class wPlayerInfo : MonoBehaviour
         grpPlayerBounty.gameObject.SetActive(_state);
     }
 
+    public void DeactivatePlayerUI()
+    {
+        imagePlayerPiece.sprite = thisPlayer.so_PlayerPiece.playerPieceArtDeActive;
+    }
+
     public void ToggleCurrentPlayer(bool _state)
     {
         imageCurrentPlayer.gameObject.SetActive(_state);

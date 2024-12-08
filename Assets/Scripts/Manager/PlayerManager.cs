@@ -49,7 +49,7 @@ public class PlayerManager : MonoBehaviour
         {
             curPlayerIndex = 0;
         }
-        if (players[curPlayerIndex].so_PlayerType.playerType == ePlayerType.none)   //if the player referenced is a none type, look for next player
+        if (players[curPlayerIndex].so_PlayerType.playerType == ePlayerType.none || !players[curPlayerIndex].isInPlay)   //if the player referenced is a none type, look for next player
         {
             AdvanceCurPlayer();
         }
@@ -63,6 +63,17 @@ public class PlayerManager : MonoBehaviour
         //ChangeCurPlayerUI();
         //DiceManager.Instance.ResetDice();
         //CameraManager.Instance.SetCurrentCamera(eCameraPositions.main);
+
+        int playersInPlay = 0;
+        foreach (Player p in players)
+        {
+            if (p.isInPlay) playersInPlay++;
+        }
+        if (playersInPlay < 2)
+        {
+            Debug.Log("<color=orange>Winning Player Found!</color>");
+            //send current player information into next scene
+        }
     }
 
     public void ChangeCurPlayerUI()
@@ -169,6 +180,7 @@ public class PlayerManager : MonoBehaviour
                 players[i].playerATK = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceATK;
                 players[i].playerDEF = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceDEF;
                 players[i].playerEvade = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceEvade;
+                players[i].isInPlay = true;
             }
         }
     }
@@ -202,4 +214,21 @@ public class PlayerManager : MonoBehaviour
         players[curPlayerIndex].ChangeMoneyOnHand(-1 * _money);
     }
 
+    public void VerifyMoneyBalance()
+    {
+        Player curPlayer = players[curPlayerIndex];
+        if(curPlayer.playerMoney < 0)
+        {
+            //enables concede button
+            //plays tension music
+            //AudioManager.Instance.ChangeBGMTrack(GameManager.Instance.so_ref.gameMusic[(int)eGameMusic.nuetral].GameMusic);
+            Debug.Log("concede called with true");
+            CanvasManager.Instance.hud.SetConcedeButton(true);
+        }
+        else
+        {
+  
+            CanvasManager.Instance.hud.SetConcedeButton(false);
+        }
+    }
 }

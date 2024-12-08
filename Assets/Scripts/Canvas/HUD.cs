@@ -1,3 +1,4 @@
+using UnityEditor.IMGUI.Controls;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -8,6 +9,7 @@ public class HUD : MonoBehaviour
     [SerializeField] private GameObject buttonRoll;
     [SerializeField] private GameObject buttonEndTurn;
     [SerializeField] private GameObject grpTurnButtons;
+    [SerializeField] private GameObject buttonConcede;
     public GameObject bottomPanel;
     public RectTransform panelCenter;
 
@@ -24,10 +26,12 @@ public class HUD : MonoBehaviour
                 _wInfo.InitWidget(PlayerManager.Instance.players[i]);
             }
         }
+        SetConcedeButton(false);
     }
 
     public void SetRollButton(bool _state)
     {
+        
         //Debug.Log("set roll button called");
         buttonRoll.SetActive(_state);
         buttonEndTurn.SetActive(!_state);
@@ -37,6 +41,13 @@ public class HUD : MonoBehaviour
     public void ActivateTurnButtons(bool _state) 
     {
         grpTurnButtons.SetActive(_state);
+    }
+
+    public void SetConcedeButton(bool _state)
+    {
+        Debug.Log("<color=orange>set concede called</color>");
+        buttonConcede.SetActive(_state);
+        grpTurnButtons.SetActive(!_state);
     }
 
     public void OnRollClicked()
@@ -56,6 +67,17 @@ public class HUD : MonoBehaviour
         PlayerManager.Instance.AdvanceCurPlayer();
         SetRollButton(true);
     }
+
+    public void OnConcedeClicked()
+    {
+        Player curPlayer = PlayerManager.Instance.players[PlayerManager.Instance.curPlayerIndex];
+        AudioManager.Instance.PlayEffect(eEffect.confirm);
+        curPlayer.isInPlay=false;
+        curPlayer.thisPlayerInfo.DeactivatePlayerUI();
+        PlayerManager.Instance.AdvanceCurPlayer();
+        SetConcedeButton(false);
+    }
+
     public void OnTradeClicked()
     {
         AudioManager.Instance.PlayEffect(eEffect.noGo);
