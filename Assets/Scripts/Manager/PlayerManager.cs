@@ -115,23 +115,6 @@ public class PlayerManager : MonoBehaviour
         arePlayersCreated = true;
     }
 
-    public void UpdatePlayersForGame()
-    {
-        GameManager gm = GameManager.Instance;
-        DataManager dm = DataManager.Instance;
-
-        //for (int i = 0; i < maxPlayers; i++)
-        //{
-        //    players[i].playerMoney = dm.startingMoney;
-        //    players[i].playerMaxHP = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceHP;
-        //    players[i].playerCurrentHP = players[i].playerMaxHP;
-        //    players[i].playerATK = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceATK;
-        //    players[i].playerDEF = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceDEF;
-        //    players[i].playerEvade = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceEvade;
-        //}
-
-    }
-
     public bool CheckForDupePieces(int _playerIndex)
     {
         for (int i = 0; i < players.Length; i++)    //step through all players
@@ -179,7 +162,13 @@ public class PlayerManager : MonoBehaviour
                 players[i].pos = Board.Instance.spots[0].so_Spot.pos;
                 players[i].CreatePropertyManager();
                 players[i].playerMoney = DataManager.Instance.startingMoney;
+                players[i].playerBounty = 0;
                 players[i].turnsInJail = 0;
+                players[i].playerMaxHP = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceHP;
+                players[i].playerCurrentHP = players[i].playerMaxHP;
+                players[i].playerATK = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceATK;
+                players[i].playerDEF = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceDEF;
+                players[i].playerEvade = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceEvade;
             }
         }
     }
@@ -205,6 +194,7 @@ public class PlayerManager : MonoBehaviour
 
         return null;
     }
+
 
     public void PayRent(Player _owner, int _money)
     {

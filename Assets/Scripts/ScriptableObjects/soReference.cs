@@ -2,6 +2,8 @@ using UnityEngine;
 
 
 public enum eEffect { confirm, cancel, noGo, spendMoney, reverseMountain, dice}
+public enum eChanceCards { jailFree}
+public enum eChestCards { jailFree}
 [CreateAssetMenu(fileName ="New Reference",menuName ="Create Reference")]
 public class soReference : ScriptableObject
 {
@@ -11,4 +13,7 @@ public class soReference : ScriptableObject
     [NamedArray(typeof(eEnvironment))] public soEnvironment[] environments;
     [NamedArray(typeof(eGameMusic))] public soGameMusic[] gameMusic;
     [NamedArray(typeof(eEffect))] public AudioClip[] gameEffects;
+    [NamedArray(typeof(eChanceCards))] public soPlayerCard[] ChanceCards;
+    [NamedArray(typeof(eChestCards))] public soPlayerCard[] ChestCards;
+
 }

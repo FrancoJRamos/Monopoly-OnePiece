@@ -28,19 +28,18 @@ public class Player : MonoBehaviour
      public int playerMoney;
     [HideInInspector] public int playerBounty;
 
-    [HideInInspector] public int playerCurrentHP;
-    [HideInInspector] public int playerMaxHP;
-    [HideInInspector] public int playerATK;
-    [HideInInspector] public int playerDEF;
-    [HideInInspector] public int playerEvade;
+    [Header("Stats")]
+    public int playerCurrentHP;
+    public int playerMaxHP;
+    public int playerATK;
+    public int playerDEF;
+    public int playerEvade;
 
     [Header("InGame")]
     public ePos pos;
     public GameObject playerPiece;
     public PropertyManager propertyManager;
-    //[SerializeField] private float moveSpeed = .5f;
-    //[SerializeField] private float moveDelay = 1.5f;
-    //[SerializeField] private float cameraDelay = 1.5f;
+    public CardManager cardManager;
     private ePos startPos;
     public bool isInJail;
     public int turnsInJail;
@@ -50,7 +49,10 @@ public class Player : MonoBehaviour
     {
         if (!propertyManager) propertyManager = gameObject.AddComponent<PropertyManager>();   //property manager resets itself when its loaded
         //this could also have been done through the inspector, but is an example of how to do it programmatically
+        if (!cardManager) cardManager = gameObject.AddComponent<CardManager>();
     }
+
+
 
     public void IncrementPlayerType()
     {
@@ -123,7 +125,7 @@ public class Player : MonoBehaviour
     {
         int totalSteps = pos - startPos;
         int curStep = 0;
-        int newPos = 0; //the actual spot we need to go to next
+        int newPos; //the actual spot we need to go to next
 
         if (_isPassGo) totalSteps = _dieRoll;
 
@@ -149,7 +151,7 @@ public class Player : MonoBehaviour
 
     public void MovePieceToSpot (int _pos)
     {
-        GameManager gm = GameManager.Instance;
+        //GameManager gm = GameManager.Instance;
         PlayerManager pm = PlayerManager.Instance;
         Transform transform = Board.Instance.spots[_pos].gameObject.transform;
         Vector3 newPos;
@@ -264,5 +266,14 @@ public class Player : MonoBehaviour
         //wait for buildup
         //play character animation
         //wait for release
+    }
+
+    public soPlayerCard HaveGetOutOfJailCard()
+    {
+        foreach (CardOwnership c in cardManager.listCardsOwned)
+        {
+            if (c.so_PlayerCard.cardEffect == eCardEffect.outOfJail) return c.so_PlayerCard;
+        }
+        return null;
     }
 }

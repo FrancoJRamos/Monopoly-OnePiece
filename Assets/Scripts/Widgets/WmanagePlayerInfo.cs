@@ -21,7 +21,7 @@ public class WmanagePlayerInfo : MonoBehaviour
     public void InitWidget(Player p)
     {
         
-        imagePlayerPiece.sprite = p.so_PlayerPiece.playerPieceArtActive;
+        imagePlayerPiece.sprite = p.so_PlayerPiece.playerPieceArtDeActive;
         imageManageBG.color = p.so_PlayerPiece.playerPieceColor;
         imageScrollProperties.color = p.so_PlayerPiece.playerPieceColor;
         textMoney.text = p.playerMoney.ToString();

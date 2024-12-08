@@ -57,3 +57,7 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 4159e329d47a7764288ca46fbd16beb8, type: 3}
   - {fileID: 8300000, guid: 59ae3e507cbb7c046a26930b77302b57, type: 3}
   - {fileID: 8300000, guid: c7a9d616b2b31a94dbeb126a1ec015d7, type: 3}
+  ChanceCards:
+  - {fileID: 11400000, guid: bb92bcb3c611e094a869bab7064e9950, type: 2}
+  ChestCards:
+  - {fileID: 11400000, guid: b6de38c8acc4a524abb9844f5428ffa5, type: 2}

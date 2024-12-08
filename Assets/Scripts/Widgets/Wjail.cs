@@ -6,14 +6,19 @@ public class Wjail : Wcenter
     //button confirm methods
     //init widget with turns in jail
 
-    //[SerializeField] private GameObject buttonCard, buttonFight;
+    [SerializeField] private GameObject buttonCard, buttonFight;
+    private soPlayerCard so_PlayerCard;
     public override void InitWidget(soSpot _soSpot)
     {
         base.InitWidget(_soSpot);
 
         player.turnsInJail++;
         messageText.text = "Turn [" +player.turnsInJail+ "] in Jail".ToUpper();
-        
+        if (player.HaveGetOutOfJailCard())
+        {
+            buttonCard.SetActive(true);
+            so_PlayerCard = player.HaveGetOutOfJailCard();
+        }
     }
 
     public void OnPayClicked()
@@ -56,7 +61,26 @@ public class Wjail : Wcenter
 
     public void OnUseJailCardClicked()
     {
-        AudioManager.Instance.PlayEffect(eEffect.noGo);
+        //AudioManager.Instance.PlayEffect(eEffect.confirm);
+        //CanvasManager.Instance.hud.ActivateTurnButtons(true);
+        //DiceManager.Instance.isDoubles = true;  //exceptance to get the roll button back from the hud
+        //player.isInJail = false;
+        //DestroySelf();
+        Popup popup = new Popup(this.gameObject, nameof(OnUseJailCardConfirmed),
+                "GET OUT OF JAIL?", "Use get out of Jail free card?<br>This will remove it from your inventory.",
+                "Yes", "No");
+        AudioManager.Instance.PlayEffect(eEffect.confirm);
+        CanvasManager.ShowCanvasMessage(popup);
+    }
+
+    public void OnUseJailCardConfirmed()
+    {
+        AudioManager.Instance.PlayEffect(eEffect.confirm);
+        CanvasManager.Instance.hud.ActivateTurnButtons(true);
+        DiceManager.Instance.isDoubles = true;  //exceptance to get the roll button back from the hud
+        player.isInJail = false;
+        player.cardManager.RemoveCardFromList(so_PlayerCard);
+        DestroySelf();
     }
 
     public void OnFightTheWardenClicked()

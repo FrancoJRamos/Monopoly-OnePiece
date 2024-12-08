@@ -50,8 +50,8 @@ public class wPlayerInfo : MonoBehaviour
         thisPlayer = _player;
         ToggleWantedPoster(true);
         textPlayerMoney.text = thisPlayer.playerMoney.ToString();
-        textPlayerHealth.text = thisPlayer.so_PlayerPiece.playerPieceHP.ToString();
-        //also store this ^ into player?
+        textPlayerBounty.text = thisPlayer.playerBounty.ToString();
+        textPlayerHealth.text = thisPlayer.playerCurrentHP.ToString();
         imagePlayerPiece.sprite = thisPlayer.so_PlayerPiece.playerPieceArtActive;
         imageCurrentPlayer.color = thisPlayer.so_PlayerPiece.playerPieceColor;
     }
@@ -77,5 +77,10 @@ public class wPlayerInfo : MonoBehaviour
     {
         
         textPlayerMoney.text = _newCash.ToString();
+    }
+
+    public void UpdateBounty(int _newBounty)
+    {
+        textPlayerBounty.text = _newBounty.ToString();
     }
 }

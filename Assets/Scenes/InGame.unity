@@ -196,8 +196,8 @@ MonoBehaviour:
   isDoubles: 0
   doublesCount: 0
   areDiceLoaded: 1
-  loadedDie1: 2
-  loadedDie2: 2
+  loadedDie1: 1
+  loadedDie2: 1
   diceTiming: 1
 --- !u!4 &81439522
 Transform:
@@ -363,6 +363,7 @@ MonoBehaviour:
   pos: 0
   playerPiece: {fileID: 0}
   propertyManager: {fileID: 0}
+  cardManager: {fileID: 0}
   isInJail: 0
   turnsInJail: 0
 --- !u!4 &176495280
@@ -1771,6 +1772,7 @@ MonoBehaviour:
   pos: 0
   playerPiece: {fileID: 0}
   propertyManager: {fileID: 0}
+  cardManager: {fileID: 0}
   isInJail: 0
   turnsInJail: 0
 --- !u!4 &963292325
@@ -3391,6 +3393,7 @@ MonoBehaviour:
   pos: 0
   playerPiece: {fileID: 0}
   propertyManager: {fileID: 0}
+  cardManager: {fileID: 0}
   isInJail: 0
   turnsInJail: 0
 --- !u!4 &1863517338
@@ -3526,8 +3529,10 @@ MonoBehaviour:
   currentDifficulty: 2
   inGameMusicIndex: 7
   startingMoney: 15000
-  moneyOnGo: 2000
-  jailBail: 500
+  goMoney: 2000
+  bailMoney: 500
+  jailTurns: 3
+  startingMoneyHR: 0
 --- !u!114 &1941408426
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3591,6 +3596,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   so_ref: {fileID: 11400000, guid: 56f547bda745be14faafbadd708ffac8, type: 2}
+  hasGameStarted: 0
 --- !u!4 &1941408430
 Transform:
   m_ObjectHideFlags: 0
@@ -3656,6 +3662,7 @@ MonoBehaviour:
   pos: 0
   playerPiece: {fileID: 0}
   propertyManager: {fileID: 0}
+  cardManager: {fileID: 0}
   isInJail: 0
   turnsInJail: 0
 --- !u!4 &1984398318

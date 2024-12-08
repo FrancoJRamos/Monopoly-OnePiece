@@ -894,7 +894,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &5232793390168464614
 RectTransform:
   m_ObjectHideFlags: 0
@@ -910,9 +910,9 @@ RectTransform:
   - {fileID: 7338192890402671468}
   m_Father: {fileID: 2019668325637788571}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 489.74, y: -50}
   m_SizeDelta: {x: 150, y: 150}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7957669876684507416
@@ -1167,6 +1167,8 @@ MonoBehaviour:
   messageText: {fileID: 3400378231906287860}
   headerImage: {fileID: 6282363903132313263}
   headerText: {fileID: 1164321841697436667}
+  buttonCard: {fileID: 3521638295171324817}
+  buttonFight: {fileID: 1231314303340752732}
 --- !u!1 &4645826331305674106
 GameObject:
   m_ObjectHideFlags: 0
