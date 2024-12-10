@@ -685,7 +685,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: propertyCards_28
+      name: propart_down_whiskeypeak
       rect:
         serializedVersion: 2
         x: 2048
@@ -706,7 +706,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: propertyCards_29
+      name: propart_down_LittleGarden
       rect:
         serializedVersion: 2
         x: 2560
@@ -727,7 +727,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: propertyCards_30
+      name: propart_down_DrumIsland
       rect:
         serializedVersion: 2
         x: 3072
@@ -748,7 +748,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: propertyCards_31
+      name: propart_down_Alabasta
       rect:
         serializedVersion: 2
         x: 3584
@@ -769,7 +769,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: propertyCards_32
+      name: propart_down_jaya
       rect:
         serializedVersion: 2
         x: 0
@@ -790,7 +790,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: propertyCards_33
+      name: propart_down_skypiea
       rect:
         serializedVersion: 2
         x: 512
@@ -811,7 +811,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: propertyCards_34
+      name: propart_down_longringlonghand
       rect:
         serializedVersion: 2
         x: 1024
@@ -832,7 +832,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: propertyCards_35
+      name: propart_down_water7
       rect:
         serializedVersion: 2
         x: 1536
@@ -853,7 +853,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: propertyCards_36
+      name: propart_down_mechaisland
       rect:
         serializedVersion: 2
         x: 2048
@@ -874,7 +874,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: propertyCards_37
+      name: propart_down_littleeastblue
       rect:
         serializedVersion: 2
         x: 2560
@@ -895,7 +895,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: propertyCards_38
+      name: propart_down_thrillerbark
       rect:
         serializedVersion: 2
         x: 3072
@@ -916,7 +916,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: propertyCards_39
+      name: propart_down_fishmanisland
       rect:
         serializedVersion: 2
         x: 3584
@@ -937,7 +937,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: propertyCards_40
+      name: propart_down_greenBit
       rect:
         serializedVersion: 2
         x: 0
@@ -958,7 +958,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: propertyCards_41
+      name: propart_down_dressrosa
       rect:
         serializedVersion: 2
         x: 512
@@ -979,7 +979,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: propertyCards_42
+      name: propart_down_buggysdeliveries
       rect:
         serializedVersion: 2
         x: 1024
@@ -1000,7 +1000,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: propertyCards_43
+      name: propart_down_fullaleadisland
       rect:
         serializedVersion: 2
         x: 1536
@@ -1021,7 +1021,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: propertyCards_44
+      name: propart_down_wholecakeisland
       rect:
         serializedVersion: 2
         x: 2048
@@ -1042,7 +1042,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: propertyCards_45
+      name: propart_down_zou
       rect:
         serializedVersion: 2
         x: 2560
@@ -1063,7 +1063,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: propertyCards_46
+      name: propart_down_wanocountry
       rect:
         serializedVersion: 2
         x: 3072
@@ -1084,7 +1084,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: propertyCards_47
+      name: propart_down_onigashima
       rect:
         serializedVersion: 2
         x: 3584
@@ -1105,7 +1105,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: propertyCards_48
+      name: propart_down_elbaph
       rect:
         serializedVersion: 2
         x: 0
@@ -1126,7 +1126,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: propertyCards_49
+      name: propart_down_lodestar
       rect:
         serializedVersion: 2
         x: 512
@@ -1147,7 +1147,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: propertyCards_50
+      name: propart_down_g8
       rect:
         serializedVersion: 2
         x: 1024
@@ -1168,7 +1168,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: propertyCards_51
+      name: propart_down_enies
       rect:
         serializedVersion: 2
         x: 1536
@@ -1189,7 +1189,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: propertyCards_52
+      name: propart_down_punk
       rect:
         serializedVersion: 2
         x: 2048
@@ -1210,7 +1210,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: propertyCards_53
+      name: propart_down_egghead
       rect:
         serializedVersion: 2
         x: 2560
@@ -1231,7 +1231,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: propertyCards_54
+      name: propart_down_paradise
       rect:
         serializedVersion: 2
         x: 3072
@@ -1252,7 +1252,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: propertyCards_55
+      name: propart_down_newworld
       rect:
         serializedVersion: 2
         x: 3584
@@ -1479,34 +1479,34 @@ TextureImporter:
       propArt_up_whiskey: 51346752
       propArt_up_wholeCake: -1881422285
       propArt_up_zou: -1725669658
-      propertyCards_28: -892134420
-      propertyCards_29: -1657240012
-      propertyCards_30: -2012539526
-      propertyCards_31: 873645738
-      propertyCards_32: -439668159
-      propertyCards_33: -440926463
-      propertyCards_34: -1854107135
-      propertyCards_35: 1142573094
-      propertyCards_36: 2052709071
-      propertyCards_37: -1700327752
-      propertyCards_38: 1219942570
-      propertyCards_39: 219525340
-      propertyCards_40: -400519062
-      propertyCards_41: -1165642518
-      propertyCards_42: 1159622272
-      propertyCards_43: -1852685998
-      propertyCards_44: 1422904532
-      propertyCards_45: -1600234069
-      propertyCards_46: 2123700393
-      propertyCards_47: 1921417543
-      propertyCards_48: 205377187
-      propertyCards_49: -559542319
-      propertyCards_50: -2027024609
-      propertyCards_51: -579953093
-      propertyCards_52: 1641777201
-      propertyCards_53: 909687291
-      propertyCards_54: -1440397571
-      propertyCards_55: 931085953
+      propart_down_Alabasta: 873645738
+      propart_down_DrumIsland: -2012539526
+      propart_down_LittleGarden: -1657240012
+      propart_down_buggysdeliveries: 1159622272
+      propart_down_dressrosa: -1165642518
+      propart_down_egghead: 909687291
+      propart_down_elbaph: 205377187
+      propart_down_enies: -579953093
+      propart_down_fishmanisland: 219525340
+      propart_down_fullaleadisland: -1852685998
+      propart_down_g8: -2027024609
+      propart_down_greenBit: -400519062
+      propart_down_jaya: -439668159
+      propart_down_littleeastblue: -1700327752
+      propart_down_lodestar: -559542319
+      propart_down_longringlonghand: -1854107135
+      propart_down_mechaisland: 2052709071
+      propart_down_newworld: 931085953
+      propart_down_onigashima: 1921417543
+      propart_down_paradise: -1440397571
+      propart_down_punk: 1641777201
+      propart_down_skypiea: -440926463
+      propart_down_thrillerbark: 1219942570
+      propart_down_wanocountry: 2123700393
+      propart_down_water7: 1142573094
+      propart_down_whiskeypeak: -892134420
+      propart_down_wholecakeisland: 1422904532
+      propart_down_zou: -1600234069
       propertyCards_56: 532288815
       propertyCards_57: -250836305
       propertyCards_58: -716607903

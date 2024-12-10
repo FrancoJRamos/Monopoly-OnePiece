@@ -17,7 +17,7 @@ MonoBehaviour:
   spotName: Ship Dock New World
   propertyGroup: 10
   propertyCost: 1500
-  propertyRents: 040000000a00000000000000000000000000000000000000
+  propertyRents: 280000006400000000000000000000000000000000000000
   propertyArtActive: {fileID: -1094856546, guid: 2caee0bcf12dc1c41b5f19b2dfdf27df, type: 3}
-  propertyArtMortgaged: {fileID: 0}
+  propertyArtMortgaged: {fileID: 931085953, guid: 2caee0bcf12dc1c41b5f19b2dfdf27df, type: 3}
   propertyIcon: {fileID: -200127389, guid: b0ca63638f4c149409e9d8c4719df5c0, type: 3}

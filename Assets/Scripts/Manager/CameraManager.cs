@@ -24,7 +24,7 @@ public class CameraManager : MonoBehaviour
         target = _target;
         cameraTransform.SetParent(camPositions[(int)curPosition]);
         cameraTransform.SetLocalPositionAndRotation(Vector3.zero, Quaternion.identity);
-
+        Debug.Log("<color=orange>Set Camera Called</color>");
         if(curPosition == eCameraPositions.overhead)
         {
             //exceptions for overhead, attach to player

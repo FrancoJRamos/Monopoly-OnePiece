@@ -130,7 +130,7 @@ public class Player : MonoBehaviour
 
         if (_isPassGo) totalSteps = _dieRoll;
 
-
+        Debug.Log("<color=yellow>move to spot begin</color>");
         yield return new WaitForSeconds(CameraManager.Instance.moveDelay);    //transition time for character movement & dice
         while(curStep < totalSteps)
         {
@@ -147,6 +147,7 @@ public class Player : MonoBehaviour
         }
         yield return new WaitForSeconds(CameraManager.Instance.camDelay);    //transition time to next camera
         SetLandingSpot();
+        Debug.Log("Move to Spot test");
     }
 
 
@@ -175,7 +176,9 @@ public class Player : MonoBehaviour
     {
         CameraManager.Instance.SetCurrentCamera(eCameraPositions.overhead, this.playerPiece.transform);
 
+        
         soSpot so_Spot = Board.Instance.spots[(int)pos].so_Spot;
+        FindAudioClip.FindSpotClip(so_Spot);
         Player owner = PlayerManager.Instance.WhoOwnsSpot(so_Spot);
         if (owner == null)  //not owned by player, show purchase
         {
@@ -188,6 +191,8 @@ public class Player : MonoBehaviour
                     CanvasManager.Instance.ShowWidgetBribe(so_Spot);
                     break;
                 case ePosType.chest:
+                    CanvasManager.Instance.ShowWidgetGetCard(so_Spot);
+                    break;
                 case ePosType.chance:
                     CanvasManager.Instance.ShowWidgetGetCard(so_Spot);
                     break;
@@ -235,6 +240,7 @@ public class Player : MonoBehaviour
         pos = ePos.ImpelDown_Visiting;
         turnsInJail = 0;
         isInJail = true;    //When a player in jail's turn starts, turn on the jail menu
+        StopAllCoroutines();
         StartCoroutine(MoveToJail());
     }
     public void ResetJailInfo()
@@ -245,11 +251,13 @@ public class Player : MonoBehaviour
 
     IEnumerator MoveToJail()
     {
-        Debug.Log("coroutine called");
+        Debug.Log("<color=yellow>jail coroutine called</color>");
         Transform newTransform = Board.Instance.transformInJail;
         PlayerManager pm = PlayerManager.Instance;
 
+        yield return new WaitForSeconds(CameraManager.Instance.moveDelay);
         CameraManager.Instance.SetCurrentCamera(eCameraPositions.jail);
+        Debug.Log("<color=yellow> camera position set</color>");
         yield return new WaitForSeconds(CameraManager.Instance.moveDelay);
         Debug.Log("Delta Time: ");
         Vector3 newPos = new Vector3(
@@ -262,7 +270,7 @@ public class Player : MonoBehaviour
         
         yield return new WaitForSeconds(CameraManager.Instance.camDelay);
         PlayerManager.Instance.AdvanceCurPlayer();
-
+        Debug.Log("<color=orange>Jail coroutine stops</color>");
         //switch camera to jail view
         //wait for buildup
         //play character animation

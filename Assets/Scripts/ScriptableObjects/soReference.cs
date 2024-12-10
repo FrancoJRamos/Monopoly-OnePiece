@@ -1,7 +1,8 @@
 using UnityEngine;
 
 
-public enum eEffect { confirm, cancel, noGo, spendMoney, reverseMountain, dice}
+public enum eEffect { confirm, cancel, noGo, spendMoney, reverseMountain, dice, worldGovernment, shipDock, inJail, navyTax, dragonTax, chestSpace, chanceSpace,goToJail, sabaodyArchipelago,
+                      visitingJail}
 public enum eChanceCards { jailFree}
 public enum eChestCards { jailFree}
 [CreateAssetMenu(fileName ="New Reference",menuName ="Create Reference")]

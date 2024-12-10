@@ -17,7 +17,7 @@ MonoBehaviour:
   spotName: Ship Dock Paradise
   propertyGroup: 10
   propertyCost: 1500
-  propertyRents: 040000000a00000000000000000000000000000000000000
+  propertyRents: 280000006400000000000000000000000000000000000000
   propertyArtActive: {fileID: 1545012457, guid: 2caee0bcf12dc1c41b5f19b2dfdf27df, type: 3}
-  propertyArtMortgaged: {fileID: 0}
+  propertyArtMortgaged: {fileID: -1440397571, guid: 2caee0bcf12dc1c41b5f19b2dfdf27df, type: 3}
   propertyIcon: {fileID: -341463811, guid: b0ca63638f4c149409e9d8c4719df5c0, type: 3}

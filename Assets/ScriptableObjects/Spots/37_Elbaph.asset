@@ -19,5 +19,5 @@ MonoBehaviour:
   propertyCost: 3500
   propertyRents: 5e010000d606000088130000f82a0000c8320000983a0000
   propertyArtActive: {fileID: -548520597, guid: 2caee0bcf12dc1c41b5f19b2dfdf27df, type: 3}
-  propertyArtMortgaged: {fileID: 0}
+  propertyArtMortgaged: {fileID: 205377187, guid: 2caee0bcf12dc1c41b5f19b2dfdf27df, type: 3}
   propertyIcon: {fileID: 8067241, guid: b0ca63638f4c149409e9d8c4719df5c0, type: 3}

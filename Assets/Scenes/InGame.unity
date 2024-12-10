@@ -195,9 +195,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   isDoubles: 0
   doublesCount: 0
-  areDiceLoaded: 0
-  loadedDie1: 1
-  loadedDie2: 1
+  areDiceLoaded: 1
+  loadedDie1: 30
+  loadedDie2: 0
   diceTiming: 1
 --- !u!4 &81439522
 Transform:
@@ -266,7 +266,7 @@ MonoBehaviour:
   - {fileID: -5918932576582737464, guid: a2fa94a4111b9c74eb2dc9200e401643, type: 2}
   - {fileID: 9157337634496423395, guid: a2fa94a4111b9c74eb2dc9200e401643, type: 2}
   volume:
-  - 1
+  - 0.09
   - 1
   - 1
   BGM: {fileID: 1335288133}

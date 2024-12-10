@@ -13,24 +13,40 @@ public class MoreInfo : MonoBehaviour
     private GameObject[] buttonsPropertyCurPlayer;
 
     private PropertyOwnership property_Ownership;
+    [NamedArray(typeof(ePropertyGroup))] public int[] upgradeLimitProperties;
     public void InitCanvas(PropertyOwnership _ownership = null)
     {
         buttonsCardCurPlayer = new[] {buttonUse};
-        buttonsPropertyCurPlayer = new[] { buttonBuy, buttonSell, grpMortgage };
+        buttonsPropertyCurPlayer = new[] { buttonBuy, buttonSell };
         
 
-        if (_ownership != null)
+        if (_ownership != null) //set buttons for a property
         {
             property_Ownership = _ownership;
             ToggleMortgage(_ownership.isMortgaged);
 
+            
             PlayerManager pm = PlayerManager.Instance;
-            if (pm.WhoOwnsSpot(_ownership.so_Spot) == pm.players[pm.curPlayerIndex])
+            Player owner = pm.WhoOwnsSpot(_ownership.so_Spot);
+            ePropertyGroup prop_Group = _ownership.so_Spot.propertyGroup;
+
+            if (owner == pm.players[pm.curPlayerIndex])
             {
-                foreach (GameObject g in buttonsPropertyCurPlayer)
+                //show the buttons if a player has all props in a group
+                if (owner.propertyManager.propGroupsOwned[(int)prop_Group] >= upgradeLimitProperties[(int)prop_Group])
                 {
-                    g.SetActive(true);
+                    Debug.Log("all color groups owned");
+                    foreach (GameObject g in buttonsPropertyCurPlayer)
+                    {
+                        g.SetActive(true);
+                    }
                 }
+
+                grpMortgage.SetActive(true);
+                //foreach (GameObject g in buttonsPropertyCurPlayer)
+                //{
+                //    g.SetActive(true);
+                //}
             }
 
             headerImage.color = FindSoSpotColor.GetHeaderBGColor(_ownership.so_Spot);

@@ -18,6 +18,7 @@ public class soSpot : ScriptableObject
     [Header ("Property")]
     public ePropertyGroup propertyGroup;
     public int propertyCost;
+    public int propertyMortgage;
     public int[] propertyRents = new int[6];
     public Sprite propertyArtActive;
     public Sprite propertyArtMortgaged;

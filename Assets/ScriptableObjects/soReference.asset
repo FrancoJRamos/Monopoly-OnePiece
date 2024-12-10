@@ -57,6 +57,16 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 4159e329d47a7764288ca46fbd16beb8, type: 3}
   - {fileID: 8300000, guid: 59ae3e507cbb7c046a26930b77302b57, type: 3}
   - {fileID: 8300000, guid: c7a9d616b2b31a94dbeb126a1ec015d7, type: 3}
+  - {fileID: 8300000, guid: 00d081defb08c834d831c44f94b0a809, type: 3}
+  - {fileID: 8300000, guid: bc73055889f39f54181b6fbda4098d3e, type: 3}
+  - {fileID: 8300000, guid: 0247da17e4342e541a0917e7cea4f193, type: 3}
+  - {fileID: 8300000, guid: 264fc71784ccf3a4090b7f91ac97f946, type: 3}
+  - {fileID: 8300000, guid: 02278fa3ec4c33f47916b73c3cc8efa7, type: 3}
+  - {fileID: 8300000, guid: 9f5d3f3c0ed9e9a4aa202848e35be6a0, type: 3}
+  - {fileID: 8300000, guid: a99f7c909bb859b448a35ab4765aa840, type: 3}
+  - {fileID: 8300000, guid: c459e01c76032a8479d20037de1e264d, type: 3}
+  - {fileID: 8300000, guid: cbbb4913d538e4a45bc11d146d584efc, type: 3}
+  - {fileID: 8300000, guid: 54e59e69e3b9f5b4bb402275e3b19881, type: 3}
   ChanceCards:
   - {fileID: 11400000, guid: bb92bcb3c611e094a869bab7064e9950, type: 2}
   ChestCards:
