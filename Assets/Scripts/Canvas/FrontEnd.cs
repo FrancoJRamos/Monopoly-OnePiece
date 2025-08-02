@@ -20,9 +20,9 @@ public class FrontEnd : MonoBehaviour
 
     public void OnOptionsClicked()
     {
-        Debug.Log("<color=yellow>Play Now (FrontEnd) Clicked!</color>");
+        Debug.Log("<color=yellow>Options (FrontEnd) Clicked!</color>");
 
-        AudioManager.Instance.PlayEffect(eEffect.confirm);
+        //AudioManager.Instance.PlayEffect(eEffect.confirm);
         CanvasManager.Instance.ShowCanvasOptions();
     }
 

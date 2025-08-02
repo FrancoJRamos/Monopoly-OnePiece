@@ -17,9 +17,9 @@ public class Options : MonoBehaviour
 
     private void Start()
     {
-        sliderMusic.value = AudioManager.Instance.volume[(int)eMixers.music];       //update the value on the slider to reflect the current value in the volume array for that mixer
-        sliderEffects.value = AudioManager.Instance.volume[(int)eMixers.effects];   //is this where the value is changing?
-        sliderVoice.value = AudioManager.Instance.volume[(int)eMixers.voice];
+        //sliderMusic.value = AudioManager.Instance.volume[(int)eMixers.music];       //update the value on the slider to reflect the current value in the volume array for that mixer
+        //sliderEffects.value = AudioManager.Instance.volume[(int)eMixers.effects];   //is this where the value is changing?
+        //sliderVoice.value = AudioManager.Instance.volume[(int)eMixers.voice];
         
         //TODO: update values in dropdowns?
     }
@@ -79,5 +79,9 @@ public class Options : MonoBehaviour
         OnDropDownDice(DataManager.Instance.currentDice);
         dropdownGameMusic.value = DataManager.Instance.inGameMusicIndex;        //update current music
         OnDropdownGamemusic(DataManager.Instance.inGameMusicIndex);
+
+        sliderMusic.value = AudioManager.Instance.volume[(int)eMixers.music];       //update the value on the slider to reflect the current value in the volume array for that mixer
+        sliderEffects.value = AudioManager.Instance.volume[(int)eMixers.effects];   //is this where the value is changing?
+        sliderVoice.value = AudioManager.Instance.volume[(int)eMixers.voice];
     }
 }

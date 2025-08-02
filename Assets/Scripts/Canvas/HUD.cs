@@ -1,6 +1,4 @@
-using UnityEditor.IMGUI.Controls;
 using UnityEngine;
-using UnityEngine.UI;
 
 public class HUD : MonoBehaviour
 {

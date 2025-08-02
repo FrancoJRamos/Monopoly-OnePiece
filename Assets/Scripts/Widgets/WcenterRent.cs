@@ -34,7 +34,7 @@ public class WcenterRent : Wcenter
 
             rentAmount = _soSpot.propertyRents[0];
         }
-        messageText.text = "Pay rent of " + _soSpot.spotName + "for $" + rentAmount + "?";
+        messageText.text = "Pay rent of " + _soSpot.spotName + " for $" + rentAmount + "?";
 
     }
 

@@ -5,7 +5,7 @@ public class WcenterPurchase : Wcenter
     public override void InitWidget(soSpot _soSpot)
     {
         base.InitWidget(_soSpot);
-        messageText.text = "Purchase " + _soSpot.spotName + "for $" + _soSpot.propertyCost + "?";
+        messageText.text = "Purchase " + _soSpot.spotName + " for $" + _soSpot.propertyCost + "?";
         
     }
 

@@ -195,7 +195,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   isDoubles: 0
   doublesCount: 0
-  areDiceLoaded: 1
+  areDiceLoaded: 0
   loadedDie1: 30
   loadedDie2: 0
   diceTiming: 1

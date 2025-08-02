@@ -132,12 +132,10 @@ public class CharacterSelect : MonoBehaviour
             _wSetup.OnPieceSelected(selectedPieceIndex);                //update the player piece value for the selected player
             _wSetup.SetColor();
             AudioManager.Instance.PlayEffect(eEffect.confirm);
-            //play voice line
-            //invoke a destory after x seconds
             AudioManager.Instance.PlayVoice((ePlayerPiece)selectedPieceIndex, eVoiceType.selected);
             isPlaying = false;
             animator.SetBool("CharacterSelected", true);
-            Invoke(nameof(DestroySelf), confirmTimer);
+            Invoke(nameof(DestroySelf), confirmTimer);                  //let the character voice play out before closing the menu
         }
         
     }
