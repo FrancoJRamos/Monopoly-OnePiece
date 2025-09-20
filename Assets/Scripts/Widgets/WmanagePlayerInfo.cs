@@ -26,10 +26,10 @@ public class WmanagePlayerInfo : MonoBehaviour
         imageScrollProperties.color = p.so_PlayerPiece.playerPieceColor;
         textMoney.text = p.playerMoney.ToString();
         textBounty.text = p.playerBounty.ToString();
-        textHP.text = p.playerCurrentHP.ToString();
-        textATK.text = p.playerATK.ToString();
-        textDEF.text = p.playerDEF.ToString();
-        textEVADE.text = p.playerEvade.ToString();
+        textHP.text = p.playerCurrentHp.ToString();
+        textATK.text = p.playerAtkAugment.ToString();
+        textDEF.text = p.playerDefAugment.ToString();
+        textEVADE.text = p.playerEvadeAugment.ToString();
 
         int propertiesCount=0;
         foreach (PropertyOwnership o in p.propertyManager.listPropertiesOwned)

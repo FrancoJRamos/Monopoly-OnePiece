@@ -51,7 +51,7 @@ public class wPlayerInfo : MonoBehaviour
         ToggleWantedPoster(true);
         textPlayerMoney.text = thisPlayer.playerMoney.ToString();
         textPlayerBounty.text = thisPlayer.playerBounty.ToString();
-        textPlayerHealth.text = thisPlayer.playerCurrentHP.ToString();
+        textPlayerHealth.text = thisPlayer.playerCurrentHp.ToString();
         imagePlayerPiece.sprite = thisPlayer.so_PlayerPiece.playerPieceArtActive;
         imageCurrentPlayer.color = thisPlayer.so_PlayerPiece.playerPieceColor;
     }

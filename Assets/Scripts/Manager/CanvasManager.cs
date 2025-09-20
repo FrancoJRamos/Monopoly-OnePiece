@@ -23,7 +23,6 @@ public class CanvasManager : MonoBehaviour
     {
         Setup _setup = Instantiate(Resources.Load("Canvas/" + "Canvas_Setup") as GameObject).GetComponent<Setup>();
         _setup.InitCanvas();
-        _setup.LoadFromDataManager();
     }
 
     public void ShowCanvasCharacterSelect(int incomingPieceIndex)
@@ -129,5 +128,10 @@ public class CanvasManager : MonoBehaviour
     public void ShowHouseRulesCanvas()
     {
         Instantiate(Resources.Load("Canvas/" + "canvas_HouseRules") as GameObject);
+    }
+
+    public void ShowCombatCanvas()
+    {
+        Instantiate(Resources.Load("Canvas/"+"Canvas_Combat") as GameObject);
     }
 }

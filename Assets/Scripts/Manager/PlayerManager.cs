@@ -175,11 +175,11 @@ public class PlayerManager : MonoBehaviour
                 players[i].playerMoney = DataManager.Instance.startingMoney;
                 players[i].playerBounty = 0;
                 players[i].turnsInJail = 0;
-                players[i].playerMaxHP = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceHP;
-                players[i].playerCurrentHP = players[i].playerMaxHP;
-                players[i].playerATK = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceATK;
-                players[i].playerDEF = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceDEF;
-                players[i].playerEvade = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceEvade;
+                players[i].playerMaxHp = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceHP;
+                players[i].playerCurrentHp = players[i].playerMaxHp;
+                players[i].playerAtkAugment = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceATK;
+                players[i].playerDefAugment = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceDEF;
+                players[i].playerEvadeAugment = gm.so_ref.playerPieces[(int)players[i].so_PlayerPiece.playerPiece].playerPieceEvade;
                 players[i].isInPlay = true;
             }
         }
@@ -231,4 +231,6 @@ public class PlayerManager : MonoBehaviour
             CanvasManager.Instance.hud.SetConcedeButton(false);
         }
     }
+
+    
 }

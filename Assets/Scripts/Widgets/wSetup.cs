@@ -40,7 +40,7 @@ public class wSetup : MonoBehaviour
         Debug.Log("<color=yellow>Player Piece(wSetup) clicked</color>");
 
         AudioManager.Instance.PlayEffect(eEffect.confirm);
-        CanvasManager.Instance.ShowCanvasCharacterSelect((int)thisPlayer.so_PlayerPiece.playerPiece);
+        CanvasManager.Instance.ShowCanvasCharacterSelect((int)thisPlayer.so_PlayerPiece.playerPiece);   //load character select menu sending in player data
         CharacterSelect.Instance.StoreIncomingWidget(this);
         //thisPlayerPiece = thisPlayer.so_PlayerPiece.playerPiece;
         
@@ -49,31 +49,31 @@ public class wSetup : MonoBehaviour
 
     public void OnPieceSelected(int _index)
     {
-        //coming from character select to update setup screen
+        //used coming from character select to update setup screen
         thisPlayer.SetPlayerPiece(_index);
         ShowButton();
     }
 
-    public void OnTypeClicked()
+    public void OnTypeClicked()     //increment the player type and update its visuals 
     {
         thisPlayer.IncrementPlayerType();
-        ShowButton();
+        ShowButton();                                       //update visuals
         AudioManager.Instance.PlayEffect(eEffect.confirm);
-        GetComponentInParent<Setup>().CheckForPlayButton();
-        if (PlayerManager.Instance.CheckForDupePieces(thisPlayer.playerIndex))
+        GetComponentInParent<Setup>().CheckForPlayButton(); //update the number of valid players after type is updated
+        if (PlayerManager.Instance.CheckForDupePieces(thisPlayer.playerIndex))  //if the player piece is used by a different player, increment to the next available piece
         {
             OnPieceClicked();
         }
     }
 
-    public void SetColor()
+    public void SetColor()  //read color value stored on the player piece
     {
         foreach (Image i in buttons)
         {
             i.color = thisPlayer.so_PlayerPiece.playerPieceColor;
         }
     }
-    public void ShowButton()
+    public void ShowButton()    //if player type is valid: show the player piece and player type. if not valid: show button to add a valid player
     {
         pieceImage.sprite = thisPlayer.so_PlayerPiece.playerPieceArtActive;
         pieceText.text = thisPlayer.so_PlayerPiece.playerPieceName;

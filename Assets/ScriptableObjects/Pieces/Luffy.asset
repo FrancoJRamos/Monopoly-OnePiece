@@ -20,7 +20,7 @@ MonoBehaviour:
   playerPieceFlag: {fileID: -1296827221, guid: cf411e3cf1855f5468154bcca5141948, type: 3}
   playerPiecePortrait: {fileID: 226678009, guid: 64268db5ce146c84ba52484a611826e6, type: 3}
   playerPieceDescriptionHeader: '"STRAWHAT" MONKEY D. LUFFY'
-  playerPieceDescriptionBody: all around
+  playerPieceDescriptionBody: balanced
   playerPieceHP: 8
   playerPieceATK: 0
   playerPieceDEF: -1

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47de978f64f18f24fb080185627e2c8f, type: 3}
+  m_Name: ReadMe-Combat
+  m_EditorClassIdentifier: 
+  readmeText: "COMBAT\nBeing able to start an encounter with another player if\r\nthe
+    two are on the same space on the board. During an encounter,\r\nthere is an aggressor
+    who is the player with the active turn and\r\na defender who is the other player.
+    The aggressor has a choice of\r\neither initiating an attack or continuing their
+    turn without\r\ntriggering combat\n\nSTATS\n\u2022HP\n\u2022ATK\n\u2022DEF\n\u2022EVADE\n\nRULES\n\u2022The
+    aggressor starts by rolling a die to decide what their\r\nattack value will be
+    based on the value that was found on\r\nthe die, the character\u2019s attack
+    stat is then added onto the\r\nroll determining the final attack value.\n\u2022The
+    defender has a choice of either defending or evading.\r\nDefending rolls a die
+    and after being augmented by the\r\ncharacter\u2019s defense stat will be subtracted
+    from the\r\naggressor\u2019s attack value, but can never be less than 1 and\r\nis
+    subtracted from the defending player\u2019s HP stat. Evading\r\nrolls a die and
+    if that value after being augmented by the\r\ncharacter\u2019s evade stat is
+    higher than the aggressor\u2019s attack\r\nstat then all damage is avoided.\r\n\u2022The
+    defender then has an opportunity to retaliate with an\r\nattack of their own
+    using the same rules and when this is\r\nresolved, combat is over between these
+    two players\r\n\u2022When a player\u2019s health reaches 0, they must pay an
+    amount of\r\nmoney to the player that defeated them equal to a property\r\nof
+    the player\u2019s character that increases the more properties\r\nthat player
+    owns that will be referred to as a bounty.\n\t\u2022If the Aggressor\u2019s health
+    reaches 0, their turn ends,\r\n\tthey must resolve the location effect of that
+    they\r\n\tstopped at to start combat and control is sent to the\r\n\tnext player."

@@ -1,6 +1,4 @@
-using System;
 using System.Collections;
-using Unity.VisualScripting;
 using UnityEngine;
 
 public class Player : MonoBehaviour
@@ -29,11 +27,11 @@ public class Player : MonoBehaviour
     [HideInInspector] public int playerBounty;
 
     [Header("Stats")]
-    public int playerCurrentHP;
-    public int playerMaxHP;
-    public int playerATK;
-    public int playerDEF;
-    public int playerEvade;
+    public int playerCurrentHp;
+    public int playerMaxHp;
+    public int playerAtkAugment;
+    public int playerDefAugment;
+    public int playerEvadeAugment;
 
     [Header("InGame")]
     public ePos pos;
