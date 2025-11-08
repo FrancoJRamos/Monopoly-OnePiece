@@ -36,7 +36,7 @@ public class CombatManager : MonoBehaviour
         Debug.Log("Player 2 is: <color=orange>" + defendingPlayer.so_PlayerPiece.playerPieceName + "</color>");
 
         //TODO: Spawn HUD here.
-        CanvasManager.Instance.ShowCombatCanvas();
+        CanvasManager.Instance.ShowCombatCanvas(engagingPlayer, defendingPlayer);
     }
 
     public void ChangeEnganging(Player _newPlayer)

@@ -1,4 +1,5 @@
 using System.Collections;
+using Unity.VisualScripting.Antlr3.Runtime.Tree;
 using UnityEngine;
 
 public class DiceManager : MonoBehaviour
@@ -12,13 +13,13 @@ public class DiceManager : MonoBehaviour
     [SerializeField] bool areDiceLoaded;
     [SerializeField] int loadedDie1;
     [SerializeField] int loadedDie2;
-    [SerializeField] float diceTiming = 0.5f;
+    public float diceTiming = 0.5f;
     private void Awake()
     {
         Instance = this;
     }
 
-    public int GetDieResult()
+    public int GetDieResultOnBoard()
     {
         int die1 = Random.Range(1,7);
         int die2 = Random.Range(1, 7);
@@ -48,11 +49,26 @@ public class DiceManager : MonoBehaviour
         return die1 + die2;
     }
 
+    public int RoleDiceForCombat()
+    {
+        int dieResult = Random.Range(1,7);
+
+        StartCoroutine(RollDice(dieResult));
+        return dieResult;
+    }
+
     IEnumerator RollDice(int _die1, int _die2)
     {
         AudioManager.Instance.PlayEffect(eEffect.dice);
         yield return new WaitForSeconds(diceTiming);
         CanvasManager.Instance.ShowWidgetDice(_die1, _die2);
+    }
+
+    IEnumerator RollDice (int _die1)
+    {
+        AudioManager.Instance.PlayEffect (eEffect.dice);
+        yield return new WaitForSeconds(diceTiming);
+        CanvasManager.Instance.ShowWidgetDice(_die1);
     }
     public void ResetDice()
     {

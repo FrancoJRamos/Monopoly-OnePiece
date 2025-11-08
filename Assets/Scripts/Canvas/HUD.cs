@@ -52,7 +52,7 @@ public class HUD : MonoBehaviour
     {
         Player curPlayer = PlayerManager.Instance.players[PlayerManager.Instance.curPlayerIndex];
         //AudioManager.Instance.PlayEffect(eEffect.confirm);
-        int diceRoll = DiceManager.Instance.GetDieResult();
+        int diceRoll = DiceManager.Instance.GetDieResultOnBoard();
         curPlayer.MovePlayer(diceRoll);
         CanvasManager.Instance.hud.bottomPanel.SetActive(false);
         //maybe an invoke, waiting to change camera, for when dice animation plays

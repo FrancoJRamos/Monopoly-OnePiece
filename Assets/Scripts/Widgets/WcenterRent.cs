@@ -17,7 +17,7 @@ public class WcenterRent : Wcenter
             //rent is based on die roll * multiplier based on how many shipDocks properties a player owns
             int multiplierIndex = owner.propertyManager.propGroupsOwned[(int)_soSpot.propertyGroup] -1;
             int multiplier = _soSpot.propertyRents[multiplierIndex];
-            rentAmount = DiceManager.Instance.GetDieResult() * multiplier;
+            rentAmount = DiceManager.Instance.GetDieResultOnBoard() * multiplier;
             Debug.Log("<color=yellow>rent amount found is " + multiplier + " * " + (rentAmount / multiplier)+"</color>");
         }
         else if(_soSpot.propertyGroup == ePropertyGroup.worldGovernment)

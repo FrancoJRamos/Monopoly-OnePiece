@@ -5,6 +5,8 @@ public class CanvasManager : MonoBehaviour
     public static CanvasManager Instance;
     public HUD hud;
     public Manage manage;
+    public RectTransform blankTransform;
+
     private void Awake()
     {
         Instance = this;
@@ -118,6 +120,11 @@ public class CanvasManager : MonoBehaviour
         Wdice scr = Instantiate(Resources.Load("Widgets/"+"wDice") as GameObject, hud.panelCenter).GetComponent<Wdice>();
         scr.InitWidget(_result1, _result2);
     }
+    public void ShowWidgetDice(int _result1)
+    {
+        Wdice scr = Instantiate(Resources.Load("Widgets/" + "wDice") as GameObject, blankTransform).GetComponent<Wdice>();
+        scr.InitWidget(_result1);
+    }
 
     public void ShowJailWidget(Player _curPlayer)
     {
@@ -130,8 +137,10 @@ public class CanvasManager : MonoBehaviour
         Instantiate(Resources.Load("Canvas/" + "canvas_HouseRules") as GameObject);
     }
 
-    public void ShowCombatCanvas()
+    public void ShowCombatCanvas(Player agressor, Player defender)
     {
-        Instantiate(Resources.Load("Canvas/"+"Canvas_Combat") as GameObject);
+        Debug.Log("ShowCombatCanvas Called>:(");
+        Combat scr = Instantiate(Resources.Load("Canvas/"+ "Canvas_Combat") as GameObject).GetComponent<Combat>();
+        scr.InitiallizeCanvas(agressor, defender);
     }
 }

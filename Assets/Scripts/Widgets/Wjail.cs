@@ -93,7 +93,7 @@ public class Wjail : Wcenter
         //get die result
         //if the doubles bool is true, move the character
         //else end the turn
-        int dieRoll = DiceManager.Instance.GetDieResult();
+        int dieRoll = DiceManager.Instance.GetDieResultOnBoard();
         yield return new WaitForSeconds(CameraManager.Instance.moveDelay);
         
         if (DiceManager.Instance.isDoubles || player.turnsInJail >= 3)

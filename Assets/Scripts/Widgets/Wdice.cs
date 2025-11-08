@@ -13,6 +13,14 @@ public class Wdice : MonoBehaviour
         Invoke(nameof(DestroySelf),1f);
     }
 
+    public void InitWidget(int _die1)
+    {
+        GetImage(_die1 , imageDie1);
+        imageDie2.gameObject.SetActive(false);
+
+        Invoke (nameof(DestroySelf),1f);
+    }
+
     private void GetImage(int _value, Image _die)
     {
         Sprite spriteResult= Board.Instance.defaultBoardSprite;
